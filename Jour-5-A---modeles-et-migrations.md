@@ -220,4 +220,4 @@ Associations [http://guides.rubyonrails.org/association_basics.html](http://guid
 Validations [http://guides.rubyonrails.org/active_record_validations_callbacks.html](http://guides.rubyonrails.org/active_record_validations_callbacks.html)
 ***
 
-La suite [[B - Controleur and Vues]]
+La suite [[Jour 5 B - Controleur and Vues]]

@@ -180,4 +180,4 @@ HAML [http://haml.info/](http://haml.info/)
 SimpleForm [https://github.com/plataformatec/simple_form](https://github.com/plataformatec/simple_form)
 ***
 
-La suite [[C - Traduction, Routes, Droits et Aide contextuelle]]
+La suite [[Jour 5 C - Traduction, Routes, Droits et Aide contextuelle]]
