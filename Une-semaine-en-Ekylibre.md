@@ -34,31 +34,29 @@ Course en ligne ou exercice
 
 ## Programme
 
-### [[Jour 1 _ Apprendre Ruby]] ‒ 4H
+### Jour 1 ‒ [[Apprendre Ruby|Jour 1 _ Apprendre Ruby]] ‒ 4H
 
 **Validation**
 
 Obtenir le badge
 ![](https://d1ffx7ull4987f.cloudfront.net/images/achievements/large_badge/24/completed-try-ruby-52a63049e195208e72e9343cc6361ea4.png).
 
-### [[Jour 2 _ Apprendre Rails]] ‒ 4H
+### Jour 2 ‒ [[Apprendre Rails|Jour 2 _ Apprendre Rails]] ‒ 4H
 
 **Validation**
 
 Obtenir le badge
 ![](https://d1ffx7ull4987f.cloudfront.net/images/courses/large_badge/18/rails-for-zombies-redux-cb1011b0ed5f8bb98c97e8e97d7faa3e.png).
 
-### [[Jour 3 _ Apprendre l'environnement de développement]] ‒ 4H
+### Jour 3 ‒ [[Apprendre l'environnement de développement|Jour 3 _ Apprendre l'environnement de développement]] ‒ 4H
 
 **Validation**
 
 Obtenir le badge ![](https://d1ffx7ull4987f.cloudfront.net/images/achievements/large_badge/121/completed-try-git-1d5111823aae2bb9d14fbcb663998353.png).
 
-### [[Jour 4 _ Apprendre à formaliser son projet]] ‒ 4H
+### Jour 4 ‒ [[Apprendre à formaliser son projet|Jour 4 _ Apprendre à formaliser son projet]] ‒ 4H
 
-**Validation**
-
-### [[Jour 5 _ Apprendre Ekylibre]] - 8H
+### Jour 5 ‒ [[Apprendre Ekylibre|Jour 5 _ Apprendre Ekylibre]] ‒ 8H
 
 **Validation**
 Réaliser le mini-projet de gestion de troupeau et le livrer sous votre compte GitHub, puis envoyer un mail à un des _Ekylibristes_ ci-dessous pour validation.
