@@ -1,4 +1,4 @@
-Vous connaissez maintenant les [[rudiments en langage Ruby|Jour 1 _ Apprendre Ruby]]. Passons à _Ruby on Rails_ — communément appelé *Rails* — qui est un [framework](http://fr.wikipedia.org/wiki/Framework) Ruby pour le développement d'application web.
+Vous connaissez maintenant les [[rudiments du langage Ruby|Jour 1 _ Apprendre Ruby]]. Passons à _Ruby on Rails_ — communément appelé *Rails* — qui est un [framework](http://fr.wikipedia.org/wiki/Framework) Ruby pour le développement d'application web.
 
 ### Ressources
 
