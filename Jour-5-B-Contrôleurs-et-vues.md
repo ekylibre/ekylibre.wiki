@@ -1,25 +1,25 @@
 ## Introduction
 
-Nous disposons maintenant d'un modele pour nos animaux ainsi que d'une migration.
-Nous allons donc créer un controlleur et les vues associés pour pouvoir interagir enfin avec nos données.
+Nous disposons maintenant d'un modèle pour nos animaux ainsi que d'une migration.
+Nous allons donc créer un contrôleur et les vues associées pour pouvoir interagir enfin avec nos données via une interface web.
 
-## 1 - Ajout d'un controleur standard
+## 1 - Ajout d'un contrôleur standard
 
-Tout ce passe dans le repertoire app/controler
+Tout se passe dans le répertoire `app/controllers`.
 
->>créer un fichier comme ci-dessous
+* Créer un fichier `animals_controller.rb` comme ci-dessous :
 
 ```ruby
-#app/controllers/animals_controller.rb
+# app/controllers/animals_controller.rb
 class AnimalsController < AdminController
   
-# va créer automatiquement les actions (new / edit / update / destroy / create)
+  # Cette méthode va créer automatiquement les actions new, create, edit, update et destroy.
   manage_restfully
   
   # Décrit les champs que nous voulons dans la page d'accueil des animaux
   # url=>{:action=>:show} permet de créer un lien vers la fiche de l'animal
-  #:through=>:animal_group, :url=>true permet de créer un lien vers la catégorie de l'animal (autre modele)
-  #t.action va créer un bouton avec l'option vers la fonction
+  # :through=>:animal_group, :url=>true permet de créer un lien vers la catégorie de l'animal (autre modele)
+  # t.action va créer un bouton avec l'option vers la fonction
   list do |t|
     t.column :identification_number, :url=>{:action=>:show}
     t.column :name, :url=>true
@@ -35,7 +35,7 @@ class AnimalsController < AdminController
     t.action :destroy, :if=>"RECORD.destroyable\?"
   end
   
-  # Montrer une page d'accueil avec une liste d'animaux décrite ci-dessus
+  # Montre une page d'accueil avec une liste d'animaux décrite ci-dessus
   def index
   end
   
@@ -49,34 +49,36 @@ class AnimalsController < AdminController
 end
 ```
 
-Voilà un controleur à minima qui va nous permettre d'afficher nos animaux et de faire du CRUD.
-Comme vous venez de le remarquer, nous avons juste à écrire notre fonction show et les champs voulus dans la partie list
+Voilà un contrôleur à minima qui va nous permettre d'afficher nos animaux et de faire du CRUD.
+Comme vous venez de le remarquer, nous avons juste à écrire notre fonction `show` et les champs voulus dans la partie `list`.
 
-![](https://github.com/ekylibre/ekylibre/raw/master/doc/guides/fra/contribute/images/edit-validated64.png) Controleurs
-* nom de fichier - animals_controller.rb
-* nom de classe - AnimalsController
-* manage_restfully gère (new / edit / update / destroy / create)
-* au minimum une fontion list,index et show
+![](https://github.com/ekylibre/ekylibre/raw/master/doc/guides/fra/contribute/images/edit-validated64.png) Contrôleurs
+* nom de fichier - `animals_controller.rb`
+* nom de classe - `AnimalsController`
+* `manage_restfully` gère `new`, `create`, `edit`, `update` et `destroy`.
+* au minimum une fontion `list`, `index` et `show`.
 
 ***
-###Official Doc
-Controller [http://guides.rubyonrails.org/action_controller_overview.html](http://guides.rubyonrails.org/action_controller_overview.html)
+
+### Documentation officielle (en Anglais)
+* [Controller](http://guides.rubyonrails.org/action_controller_overview.html)
+
 ***
 
 ## 2 - Ajout des vues standards
 
-Tout ce passe dans le repertoire app/views
-nous allons créer un repertoire animals pour nos animaux
-le langage utilisé pour les vues est le langage [HAML](http://haml.info/)
-le composant utilisé pour les formulaires dans les vues est [SimpleForm](https://github.com/plataformatec/simple_form)
+Tout se passe dans le répertoire `app/views`.
+Nous allons créer un répertoire `animals` pour nos animaux.
+Le langage utilisé pour les vues est le langage [HAML](http://haml.info/).
+Le composant utilisé pour les formulaires dans les vues est [SimpleForm](https://github.com/plataformatec/simple_form).
 
->>créer le repertoire animals dans app/views
+* Créer le répertoire `animals` dans `app/views`
 
 ### A - vue index
 
-Nous allons d'abord créer la vue d'accueil de notre partie Animaux
+Nous allons d'abord créer la vue d'accueil de notre partie Animaux.
 
->>créer le fichier `index.html.haml` dans le répertoire `app/views/animals`
+* Créer le fichier `index.html.haml` dans le répertoire `app/views/animals`
 
 ```haml
 =kujaku
@@ -85,20 +87,16 @@ Nous allons d'abord créer la vue d'accueil de notre partie Animaux
 =list
 ```
 
-on appelle une toolbar avec un bouton New puis une "list" (défini dans notre controleur).
-Test de notre application
+On appelle une `toolbar` avec un bouton `New` puis une `list` (comme définie dans notre contrôleur).
 
->>démarrer votre server
-`rails s`
+Pour tester notre application, il faut démarrer votre serveur : `rails server` (ou plus simplement `rails s`)
+En vous rendant sur [http://localhost:3000/animals](http://localhost:3000/animals) vous devriez obtenir une page avec une liste vide.
 
-Si on teste notre application [http://localhost:3000/animals](http://localhost:3000/animals)
-vous devriez obtenir une page avec une liste vide.
+### B - Vue `show`
 
-### B - vue show
+Nous allons ensuite créer la vue permettant de montrer un animal.
 
-Nous allons ensuite créer la vue permettant de montrer un animal
-
->>créer le fichier `show.html.haml` dans le répertoire `app/views/animals`
+* Créer le fichier `show.html.haml` dans le répertoire `app/views/animals`
 
 ```haml
 =toolbar do |t|
@@ -120,12 +118,11 @@ Nous allons ensuite créer la vue permettant de montrer un animal
   -l.attribute :comment
 ```
 
-on appelle une toolbar avec des boutons (actions) Edit,Print et Destroy.
- puis une "list" avec des champs de notre modele animal (:name, etc..)
+On appelle une `toolbar` avec des boutons (actions) `edit`, `print` et `destroy`.
 
-### C - vue _search
+### C - vue `_search` (!!!)
 
-Nous allons ensuite créer la vue permettant de rechercher un animal
+Nous allons ensuite créer la vue permettant de rechercher un animal.
 
 >>créer le fichier `_search.html.haml` dans le répertoire `app/views/animals`
 
@@ -133,13 +130,13 @@ Nous allons ensuite créer la vue permettant de rechercher un animal
 =kujaku(:controller=>:animals, :action=>:index)
 ```
 
-On appelle notre controller pour qu'il renvoit l'action index , cad la liste des animaux
+On appelle notre contrôleur pour qu'il renvoie l'action index , c'est à dire la liste des animaux.
 
-### D - vue _form 
+### D - vue `_form`  (!!!)
 
-Nous allons enfin créer la vue permettant de créer/éditer la fiche d'un animal
+Nous allons enfin créer la vue permettant de créer/éditer la fiche d'un animal :
 
->>créer le fichier `_form.html.haml` dans le répertoire `app/views/animals`
+* Créer le fichier `_form.html.haml` dans le répertoire `app/views/animals`
 
 ```haml
 =field_set(@animal, :general_informations) do |f| # partie info general de l entité animal
@@ -147,37 +144,38 @@ Nous allons enfin créer la vue permettant de créer/éditer la fiche d'un anima
   =f.hint 'Selectionner la catégorie' # affiche une infos
   =f.association :group, :as => :radio_buttons # affiche un menu deroulant construit par la relation group_id vers le champ name de l entité animal_group
   =f.input :name , :hint => "le nom de votre animal"# affiche le champ name de l entité animal avec une infos derriere
-  =f.input :sex, :collection => ["M", "F"], :as => :radio_buttons # affiche le champ sexe sous forme de radio avec une collection de proposition (M ou F) de l entité animal
+  =f.input :sex, :collection => ["M", "F"], :as => :radio_buttons # affiche le champ sexe sous forme de radio avec une collection de proposition (M ou F) de l'entité animal
   =f.input :born_on
   =f.input :identification_number, :placeholder => 'FR + DEPT + 8 chiffres'
   =f.input :comment, :field=>:textarea # affiche le champ comment formaté en zone de texte
 
-=field_set(@animal, :stocks_informations) do |f| # partie entrée sortie de l entité animal
+=field_set(@animal, :stocks_informations) do |f| # partie entrée sortie de l'entité animal
   =f.input :income_on
   =f.input :outgone_on
   =f.input :purchased_on
 ```
 
-On affiche divers champs mis en forme grace aux composants internes dans deux parties distinctes de l'ecran
+On affiche divers champs mis en forme grâce aux composants internes dans deux parties distinctes de l’écran.
+* Tester votre formulaire en vous rendant sur [http://localhost:3000/animals/new](http://localhost:3000/animals/new)
 
->>tester votre formulaire en vous rendant sur [http://localhost:3000/animals/new](http://localhost:3000/animals/new)
+Vous devriez voir cela :
 
-vous devriez voir cela
+![](https://github.com/ekylibre/ekylibre/raw/master/doc/guides/fra/contribute/images/animals_view_edit.png)
 
-![](https://github.com/ekylibre/ekylibre/raw/master/doc/guides/fra/contribute/images/animals_view_edit.png).
-
-A ce stade, vous avez réalisé une migration , un modèle avec deux entités en relations, un controleur et les vues associés.
+À ce stade, vous avez réalisé une migration, un modèle avec deux entités en relations, un contrôleur et les vues associées.
 Vous avez réalisé le plus dur.
 
 ![](https://github.com/ekylibre/ekylibre/raw/master/doc/guides/fra/contribute/images/edit-validated64.png)
 Vues
-* nom du fichier - xxxx.html.haml
-* variable entité - @model
+* nom des fichiers des vues - `app/views/my_models/my_view.html.haml`
+* variable entité - `@my_model`
 
 ***
-### Official Doc
-HAML [http://haml.info/](http://haml.info/)
-SimpleForm [https://github.com/plataformatec/simple_form](https://github.com/plataformatec/simple_form)
+
+### Documentation officielle (en Anglais)
+* [HAML](http://haml.info/)
+* [SimpleForm](https://github.com/plataformatec/simple_form)
+
 ***
 
-La suite [[Jour 5 C - Traduction, Routes, Droits et Aide contextuelle]]
+[[Poursuivre|Jour 5 C Traduction, Routes, Droits et Aide contextuelle]] ou revenir à [[la journée 5|Jour 5 _ Apprendre Ekylibre]].
