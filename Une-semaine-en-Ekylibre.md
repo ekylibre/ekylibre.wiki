@@ -12,7 +12,7 @@ Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.n
 * Comprendre Rails et sa philosophie (MVC / DRY / REST / Convention Over Configuration)
 * Installer un environnement de développement
 * Rédiger des spécifications,cas d'utilisation et dessins d'écrans
-* Coder,tester et Livrer ses spécifications en utilisant le framework Rails à la sauce "Ekylibre"
+* Coder, tester et livrer ses spécifications en utilisant le framework Rails à la sauce "Ekylibre"
 
 ## Pré-requis
 
