@@ -9,4 +9,4 @@
 ### Partie C ‒ [[Traduction, Routes, Droits et Aide contextuelle|Jour 5 C Traduction, Routes, Droits et Aide contextuelle]]
 
 ***
-Retour au [[sommaire|Une semaine en Ekylibre]]
+Retour au [[sommaire|Une semaine en Ekylibre]].
