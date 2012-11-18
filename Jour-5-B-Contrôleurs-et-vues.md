@@ -1,4 +1,4 @@
-## Intro
+## Introduction
 
 Nous disposons maintenant d'un modele pour nos animaux ainsi que d'une migration.
 Nous allons donc créer un controlleur et les vues associés pour pouvoir interagir enfin avec nos données.
