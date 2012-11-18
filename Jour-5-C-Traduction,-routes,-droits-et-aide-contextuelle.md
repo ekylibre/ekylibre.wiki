@@ -1,21 +1,21 @@
-## Intro
+## Introduction
 
-Nous avons maintenant une application avec laquelle nous pouvons interragir mais non finalisée car il manque encore pas mal de chose (les traductions, le routage, les droits et l'aide contextuelle).
+Nous avons maintenant une application avec laquelle nous pouvons interagir mais non finalisée car il manque encore pas mal de choses (les traductions, le routage, les droits et l'aide contextuelle).
 
-## 1 - Ajout d'une traduction Française
+## 1 - Ajout d'une traduction française
 
 ### A - Titre de notre page
 
-Comme vous pouvez le constater, nous n'avons pas de titre à notre page, par contre nous voyons l'indication `fra.actions.animals.index` or nous souhaitons appellée notre page "Gestion des animaux"
+Comme vous pouvez le constater, nous n'avons pas de titre à notre page, par contre nous voyons l'indication `fra.actions.animals.index` or nous souhaitons appeler notre page "Gestion des animaux"
 
-@TODO : voir Brice rake clean local
+@TODO : voir Brice `rake clean:locales`
 
 Dans le fichier `actions.yml` qui se trouve dans `config/locales/fra`, nous allons ajouter les traductions voulues.
 
->> Ajouter les traductions des actions relatives au modele `animals`
+* Ajouter les traductions des actions relatives au modèle `animals`.
 
 ```yaml
-#config/locales/fra/actions.yml
+# config/locales/fra/actions.yml
 fra:
   actions:
     accounts:
@@ -33,35 +33,34 @@ fra:
       edit: "Modifier un animal"
       show: "animal %{name}"
 ```
-
-Nous avons rajouté une traduction pour plusieurs actions , vous remarquerez l'utilisation d'une variable lors de l'action `show`, nous affichons un titre avec en paramétre le nom de l'animal.
+Nous avons rajouté une traduction pour plusieurs actions, vous remarquerez l'utilisation d'une variable lors de l'action `show`, nous affichons un titre avec en paramètre le nom de l'animal.
 
 Nous avons maintenant un titre pour chacune de nos vues.
 
 ![](https://github.com/ekylibre/ekylibre/raw/master/doc/guides/fra/contribute/images/animals_view_list.png).
 
-### B - Etiquettes des champs de nos formulaires
+### B - Étiquettes des champs de nos formulaires
 
 Dans la même logique, nous allons traduire les étiquettes des champs de nos formulaires.
 Il est préférable de garder un ordre alphabétique.
 
 On peut voir à l'ecran "translation missing: fra.activerecord.attributes.animal.sex"
-Nous allons donc ajouter,toujours dans la même logique, nos traductions.
+Nous allons donc ajouter, toujours dans la même logique, nos traductions.
 
->> Ajouter les traductions comme ci-dessous
+* Ajouter les traductions comme ci-dessous
 
 ```ruby
-#config/locales/fra/models.yml
+# config/locales/fra/models.yml
 fra:
   activerecord:
     models:
-       animal: "Animaux" -# ligne 228
+       animal: "Animaux" # ligne 228
     attributes:
-      animal: "Animaux" -# ligne 336
-      identification_number: "Numéro d'identification" -# ligne 592
-      income_on: "entré le" -# ligne 599
-      outgone_on: "sortie le" -# ligne 717
-      sex: "sexe" -# ligne 855
+      animal: "Animaux" # ligne 336
+      identification_number: "Numéro d'identification" # ligne 592
+      income_on: "entré le" # ligne 599
+      outgone_on: "sortie le" # ligne 717
+      sex: "sexe" # ligne 855
 ```
 Nous avons maintenant des étiquettes de champs en français.
 
@@ -74,12 +73,12 @@ Nous avons maintenant des étiquettes de champs en français.
 
 ## 2 - Ajouter des routes
 
-Une route permet de lier une requete HTTP à un controller, cela se situe dans le fichier `routes.rb` du répertoire `config`
+Une route permet de lier une requête HTTP à un contrôleur, cela se situe dans le fichier `routes.rb` du répertoire `config`.
 
->> taper la route de base qui permet d'appeler l'index de votre projet lorque l'on tapera http://localhost/animals
+* Taper la route de base qui permet d'appeler l'index de votre projet lorsque l'on tapera `http://localhost/animals`.
 
 ```ruby
-#config/routes.rb
+# config/routes.rb
   resources :animals do
     collection do
       get :list
@@ -89,10 +88,10 @@ Une route permet de lier une requete HTTP à un controller, cela se situe dans l
 
 ## 3 - Ajouter des droits
 
-@TODO : Brice Systeme de gestion de droits à caler
+@TODO : Brice Système de gestion de droits à caler.
 
 ```ruby
-#config/rights.rb
+# config/rights.rb
 # Consult & create animals
 consult_animals:
   actions:
@@ -104,7 +103,7 @@ consult_animals:
 
 @TODO : Brice Refaire fonctionner l'aide contextuelle
 
->>créer le fichier `animals-index.txt` dans le répertoire `config/locales/fra/help`
+* Vréer le fichier `animals-index.txt` dans le répertoire `config/locales/fra/help`
 
 ```md
 ====== Animaux ======
@@ -120,8 +119,7 @@ Ici, vous pouvez [[>animals/new|créer]], modifier {{theme:icons/edit.png}} ou m
 
 @TODO : Brice Refaire fonctionner les menus et leur logique
 
->>éditer le fichier `menus.yml` dans le répertoire `config` - ligne 672
-et ajouter votre vue index "animals" 
+* Éditer le fichier `menus.yml` dans le répertoire `config` (@ ligne 672) et ajouter votre vue index "animals" 
 
 ```ruby
   - production:
@@ -131,11 +129,11 @@ et ajouter votre vue index "animals"
       - - "land_parcels::index"
 ```
 
-### Official Doc
 
 ***
-retour [[Une semaine en Ekylibre]]
+
+Retour à la [[journée 5|Jour 5 _ Apprendre Ekylibre]] ou au [[sommaire|Une semaine en Ekylibre]].
 
 ***
-Agrilibre - Agricultural ERP project on Ekylibre
-Copyright (C) 2012 - Author : David JOULIN
+Agrilibre — Agricultural ERP project on Ekylibre
+Copyright (C) 2012 — Author : David JOULIN
