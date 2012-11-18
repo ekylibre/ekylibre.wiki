@@ -74,7 +74,7 @@ Le composant utilisé pour les formulaires dans les vues est [SimpleForm](https:
 
 * Créer le répertoire `animals` dans `app/views`
 
-### A - vue index
+### A - Vue `index`
 
 Nous allons d'abord créer la vue d'accueil de notre partie Animaux.
 
@@ -120,7 +120,7 @@ Nous allons ensuite créer la vue permettant de montrer un animal.
 
 On appelle une `toolbar` avec des boutons (actions) `edit`, `print` et `destroy`.
 
-### C - vue `_search` (!!!)
+### C - Vue `_search` (!!!)
 
 Nous allons ensuite créer la vue permettant de rechercher un animal.
 
@@ -132,7 +132,7 @@ Nous allons ensuite créer la vue permettant de rechercher un animal.
 
 On appelle notre contrôleur pour qu'il renvoie l'action index , c'est à dire la liste des animaux.
 
-### D - vue `_form`  (!!!)
+### D - Vue `_form`  (!!!)
 
 Nous allons enfin créer la vue permettant de créer/éditer la fiche d'un animal :
 
