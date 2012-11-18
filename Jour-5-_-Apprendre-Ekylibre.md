@@ -6,7 +6,7 @@
 
 ### Partie B ‒ [[Contrôleurs et vues|Jour 5 B Contrôleurs et vues]]
 
-### Partie C ‒ [[Traduction, Routes, Droits et Aide contextuelle|Jour 5 C - Traduction, Routes, Droits et Aide contextuelle]]
+### Partie C ‒ [[Traduction, Routes, Droits et Aide contextuelle|Jour 5 C Traduction, Routes, Droits et Aide contextuelle]]
 
 ***
 Retour au [[sommaire|Une semaine en Ekylibre]]
