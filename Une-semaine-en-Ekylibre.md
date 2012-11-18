@@ -4,7 +4,7 @@
 
 Ce tutoriel est destiné aux personnes non informaticiennes de formation mais souhaitant quand même s'investir dans le développement du progiciel de gestion agricole libre : Ekylibre.
 Les outils utilisés sont censés être simples et les méthodes pédagogiques.Si ce n'était malheureusement pas votre perception, merci de me faire un retour en ce sens [@ionosphere](mailto:ionosphere.consulting@gmail.com).
-Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.net/projects/markdown/syntax)
+Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.net/projects/markdown/syntax).
 
 ## Objectifs
 
@@ -34,27 +34,27 @@ Course en ligne ou exercice
 
 ## Programme
 
-### [[Jour 1 _ Apprendre Ruby]] - 4H
+### [[Jour 1 _ Apprendre Ruby]] ‒ 4H
 
 **Validation**
 
 Obtenir le badge
 ![](https://d1ffx7ull4987f.cloudfront.net/images/achievements/large_badge/24/completed-try-ruby-52a63049e195208e72e9343cc6361ea4.png).
 
-### [[Jour 2 _ Apprendre Rails]] - 4H
+### [[Jour 2 _ Apprendre Rails]] ‒ 4H
 
 **Validation**
 
 Obtenir le badge
 ![](https://d1ffx7ull4987f.cloudfront.net/images/courses/large_badge/18/rails-for-zombies-redux-cb1011b0ed5f8bb98c97e8e97d7faa3e.png).
 
-### [[Jour 3 _ Apprendre l'environnement de developpement]] - 4H00
+### [[Jour 3 _ Apprendre l'environnement de développement]] ‒ 4H
 
 **Validation**
 
 Obtenir le badge ![](https://d1ffx7ull4987f.cloudfront.net/images/achievements/large_badge/121/completed-try-git-1d5111823aae2bb9d14fbcb663998353.png).
 
-### [[Jour 4 _ Apprendre à formaliser son projet]] - 4H00
+### [[Jour 4 _ Apprendre à formaliser son projet]] ‒ 4H
 
 **Validation**
 
