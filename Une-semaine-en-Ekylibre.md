@@ -1,10 +1,10 @@
 ![](https://www.ekylibre.org/site/local/cache-vignettes/L400xH115/siteon0-9a58d.png).
 
-## A propos
+## À propos
 
-ce tutorial est destiné aux personnes non informaticiennes de formation mais souhaitant quand même s'investir dans le développement du progiciel de gestion agricole libre : Ekylibre.
-Les outils utilisés sont censés être simples et les méthodes pédagogiques.Si ce n'était malheuresement pas votre perception, merci de me faire un retour en ce sens [@ionosphere](mailto:ionosphere.consulting@gmail.com).
-Ce tutorial a été réalisé avec le langage [Markdown](http://daringfireball.net/projects/markdown/syntax)
+Ce tutoriel est destiné aux personnes non informaticiennes de formation mais souhaitant quand même s'investir dans le développement du progiciel de gestion agricole libre : Ekylibre.
+Les outils utilisés sont censés être simples et les méthodes pédagogiques.Si ce n'était malheureusement pas votre perception, merci de me faire un retour en ce sens [@ionosphere](mailto:ionosphere.consulting@gmail.com).
+Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.net/projects/markdown/syntax)
 
 ## Objectifs
 
@@ -23,7 +23,7 @@ Ce tutorial a été réalisé avec le langage [Markdown](http://daringfireball.n
 5. un niveau d'anglais technique
 6. des notions de programmation et de modélisation basique
 
-## Conventions du tutorial
+## Conventions du tutoriel
 
 ![](https://github.com/ekylibre/ekylibre/raw/master/doc/guides/fra/contribute/images/edit-validated64.png) Convention à respecter dans le projet
 
@@ -61,11 +61,11 @@ Obtenir le badge ![](https://d1ffx7ull4987f.cloudfront.net/images/achievements/l
 ### [[Jour 5 _ Apprendre Ekylibre]] - 8H
 
 **Validation**
-Réaliser le mini-projet de gestion de troupeau et le livrer sous votre compte Github, puis envoyer un mail à un des Ekylibreurs ci-dessous pour validation.
+Réaliser le mini-projet de gestion de troupeau et le livrer sous votre compte GitHub, puis envoyer un mail à un des _Ekylibreurs_ ci-dessous pour validation.
 
 ***
 
-### Liste des Ekylibreurs (MAJ du 12/11/2012)
+### Liste des _Ekylibreurs_ (MAJ du 12/11/2012)
 
 * Brice TEXIER [@burisu](https://github.com/burisu)
 * David JOULIN [@ionosphere](https://github.com/ionosphere)
