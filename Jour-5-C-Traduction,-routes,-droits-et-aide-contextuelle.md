@@ -101,9 +101,7 @@ consult_animals:
 
 ## 4 - Ajouter une aide contextuelle
 
-@TODO : Brice Refaire fonctionner l'aide contextuelle
-
-* Vréer le fichier `animals-index.txt` dans le répertoire `config/locales/fra/help`
+* Créer le fichier `animals-index.txt` dans le répertoire `config/locales/fra/help`
 
 ```md
 ====== Animaux ======
