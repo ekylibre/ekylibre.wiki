@@ -32,6 +32,12 @@ Connexion avec l'utilisateur _postgres_ et création d'un utilisateur _ekylibre_
 sudo -u postgres createuser -d -P ekylibre
 ```
 
+### 1.d. Extension Géospatiale Postgis
+
+```
+sudo apt-get install postgis postgresql-9.1-postgis
+```
+
 ## 2. Configuration du projet Ekylibre
 
 ### 2.a. Git
