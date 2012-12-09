@@ -83,6 +83,8 @@ test:
 
 * Lancer la création et la migration de votre base de données : `rake db:create db:migrate`
 
+@TODO : automatiser cela dans Rails
+
 une fois votre base de donnée créée, vous pouvez terminer les réglages pour PostGis
 
 ### Activation du langage PL/SQL sur votre base de données :
