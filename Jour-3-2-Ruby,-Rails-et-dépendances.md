@@ -82,6 +82,23 @@ test:
 ```
 
 * Lancer la création et la migration de votre base de données : `rake db:create db:migrate`
+
+une fois votre base de donnée créée, vous pouvez terminer les réglages pour PostGis
+
+### Activation du langage PL/SQL sur votre base de données :
+
+```
+sudo su postgres
+createlang plpgsql ekylibre_development
+```
+
+### Ajout des fonctions PostGIS dans la base de données :
+
+```
+psql -d ekylibre_development -f /usr/share/postgresql/9.1/contrib/postgis-1.5/postgis.sql
+psql -d ekylibre_development -f /usr/share/postgresql/9.1/contrib/postgis-1.5/spatial_ref_sys.sql
+```
+
 * Lancer votre serveur local : `rails server` (ou `rails s`)
 * Accéder à votre serveur local
 [http://localhost:3000](http://localhost:3000)
