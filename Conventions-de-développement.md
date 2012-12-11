@@ -22,12 +22,46 @@ La plupart de ces mot-clés sont issu du langage Ruby. D'autres sont des mot-cl�
 
 Les tables qui sont des _"types"_ ne peuvent intégrer la mention `type`, pour cette raison, nous utilisons la mention `nature`. Exemple : `sale_nature`, `subscription_nature`...
 
+### Fichiers de traductions
+Les fichiers de traduction se trouvent dans `config/locales/<locale>`. Le code de la `locale` est basé sur le standard [ISO 639-3](http://fr.wikipedia.org/wiki/ISO_639-3).
+Ils sont au format YAML. Pour chaque langue, on retrouve les mêmes fichiers. Ceux qui nous intéressent sont :
+* `action.yml` relatif aux vues et contrôleurs
+* `models.yml` relatif aux modèles 
+
+Pour mettre à jour, les fichiers de traduction, il faut utiliser la commande `rake clean:locales`. Cette procédure parcourt l'application à la recherche des traductions manquantes (sauf celles des vues pour l'instant) et met à jour les fichiers de la langue de référence (l'anglais). Dans un second temps, les fichiers des autres locales sont mis à jour en fonction de cette référence.
+Cette procédure n'est pas destructive, il complète et annote les traductions actuelles :
+* Les lignes précédées de `# ` sont en attente de traduction
+* Les lignes suivies de ` #?` ne sont pas utilisables (sauf dans le cas de la pluralisation)
+
 ### Fichiers d'aide
-Les fichiers d'aides se trouve dans `config/locales/<locale>/help`. Il est possible d'écrire un fichier d'aide pour chaque action (`new`, `create`, `edit`...) de chaque contrôleur. Les fichiers sont alors nommés `<contrôleur>-<action>.txt`. Exemple : `sales-index`, `accounts-mark`...
+Les fichiers d'aides se trouvent dans `config/locales/<locale>/help`. Il est possible d'écrire un fichier d'aide pour chaque action (`new`, `create`, `edit`...) de chaque contrôleur. Les fichiers sont alors nommés `<contrôleur>-<action>.txt`. Exemple : `sales-index`, `accounts-mark`...
 
 En cas, d'absence de fichier d'aide spécifique à l'action, le fichier `<contrôleur>-index.txt` est utilisé par défaut, s'il existe.
 
 Le format des fichiers est inspiré du format [textile](http://fr.wikipedia.org/wiki/Textile_%28langage%29).
 
+
+### Modèles
+Tous les modèles (sauf `Company`) héritent de `CompanyRecord`. Cette convention permet de gérer facilement les comportements communs à l'ensemble des modèles spécifiques à la structure.
+```ruby
+class Event < CompanyRecord
+  ...
+end
+```
+
+### Nommage des clés étrangères
+Si Rails permet facilement de gérer les clés étrangères en les nommant sur la base de la table distante, il faut éviter de le faire si la nom de la clé perd son sens. Il est préférable de rajouter une option `:class_name` pour définir la table :
+```ruby
+class Entity < CompanyRecord
+  ...
+  belongs_to :proposer, :class_name => "Entity"
+  ...
+end
+```
+Dans cet exemple, l'utilisation de `entity` à la place de `proposer` aurait été source d’ambiguïté : Est-ce que `entity` est le parrain, responsable, le créateur ?
+
 ## Conventions au sein du framework Ekylibre
 Le framework suit les conventions Ruby on Rails qui font sa force.
+
+### Thèmes
+### `lib` et gems
