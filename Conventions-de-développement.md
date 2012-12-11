@@ -18,10 +18,12 @@ Seuls les fichiers de localisation (placés dans `config/locales`) contiennent d
 
 ## Conventions des modules métiers
 
-### Maître-mots : Simplicité et clarté
+### Écriture du code
 Pour que tout le monde se comprennent, il faut que le code soit humain en suivant ces principes :
-* Éviter toute forme d’abréviation qui nuisent à la compréhension.
-* Pas de préfixes servant de méta-information
+* Éviter toute forme d’abréviation ou de codification qui ne respectent pas de standards internationalement reconnu et qui de fait, nuisent à la compréhension.
+* Pas de préfixes/suffixes servant de méta-information sur l'objet.
+* Des commentaires pour chaque méthode expliquant son rôle, ses paramètres d'entrées et ses sorties. [YARD](http://rubydoc.info/docs/yard) est recommandé pour toutes ces descriptions car il rend l'information directement lisible sur [RDoc.info](http://rubydoc.info/github/ekylibre/ekylibre/master/frames).
+* Utiliser `rake clean:code` qui supprime les espaces en fin de ligne dans tous les fichiers avant de publier des modifications. 
 
 ### Nommage des classes et méthodes
 Il existe une liste de mot clés à bannir : `alias`, `and`, `break`, `case`, `class`, `def`, `do`, `else`, `elsif`, `ensure`, `false`, `if`, `include`, `location`, `module`, `next`, `nil`, `not`, `or`, `redo`, `require`, `rescue`, `retry`, `return`, `self`, `super`, `then`, `true`, `type`, `undef`, `unless`, `until`, `when`, `while` et `yield`.
