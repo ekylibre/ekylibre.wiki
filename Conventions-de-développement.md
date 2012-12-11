@@ -31,6 +31,18 @@ La plupart de ces mot-clés sont issu du langage Ruby. D'autres sont des mot-cl�
 
 Les tables qui sont des _"types"_ ne peuvent intégrer la mention `type`, pour cette raison, nous utilisons la mention `nature`. Exemple : `sale_nature`, `subscription_nature`...
 
+### Migrations
+Chaque table doit contenir un minimum de colonnes pour le suivi. Pour les ajouter rapidement, il faut utiliser les méthodes `stamps` et `add_stamps_indexes`. Exemple :
+```ruby
+    ...
+    create_table :animals do |t|
+      ...
+      t.stamps
+    end
+    add_stamps_indexes :animals
+    ...
+```
+
 ### Nommage des clés étrangères
 Si Rails permet facilement de gérer les clés étrangères en les nommant sur la base de la table distante, il faut éviter de le faire si la nom de la clé perd son sens. Il est préférable de rajouter une option `:class_name` pour définir la table :
 ```ruby
