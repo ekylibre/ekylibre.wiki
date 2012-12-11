@@ -11,7 +11,7 @@ La langue de développement utilisé est l'anglais. Même si le logiciel est né
 Seuls les fichiers de localisation (placés dans `config/locales`) contiennent d'autres langues. Il existe un utilitaire qui facilitent la traduction dans diverses langues.
 
 ## Conventions des modules métiers
-### Maître-mot : Simplicité, clarté
+### Maître-mots : Simplicité et clarté
 Pour que tout le monde se comprennent, il faut que le code soit humain en suivant ces principes :
 * Éviter toute forme d’abréviation qui nuisent à la compréhension.
 * Pas de préfixes servant de méta-information
@@ -22,6 +22,12 @@ La plupart de ces mot-clés sont issu du langage Ruby. D'autres sont des mot-cl�
 
 Les tables qui sont des _"types"_ ne peuvent intégrer la mention `type`, pour cette raison, nous utilisons la mention `nature`. Exemple : `sale_nature`, `subscription_nature`...
 
+### Fichiers d'aide
+Les fichiers d'aides se trouve dans `config/locales/<locale>/help`. Il est possible d'écrire un fichier d'aide pour chaque action (`new`, `create`, `edit`...) de chaque contrôleur. Les fichiers sont alors nommés `<contrôleur>-<action>.txt`. Exemple : `sales-index`, `accounts-mark`...
+
+En cas, d'absence de fichier d'aide spécifique à l'action, le fichier `<contrôleur>-index.txt` est utilisé par défaut, s'il existe.
+
+Le format des fichiers est inspiré du format [textile](http://fr.wikipedia.org/wiki/Textile_%28langage%29).
 
 ## Conventions au sein du framework Ekylibre
 Le framework suit les conventions Ruby on Rails qui font sa force.
