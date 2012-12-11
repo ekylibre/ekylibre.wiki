@@ -2,7 +2,7 @@
 
 ### Fonctionnalités
 
-[Cartographie des fonctionnalités](http://www.mindmeister.com/233765234#)
+* [Cartographie des fonctionnalités](http://www.mindmeister.com/233765234#)
 
 ### Références
 
