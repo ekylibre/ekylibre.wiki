@@ -6,17 +6,24 @@ Ekylibre est un support pour le développement d'un ERP. En tant que contributeu
 Pour que tout le monde puisse avancer dans le même sens, il y a des conventions et des principes à suivre (mais que du bon sens!) .
 
 ## Conventions générales
-### Langue et internationalisation (I18n)
+
+### Simplicité
+Ekylibre est basé sur l'idée : **Simplicité ⇒ Fiabilité ⇒ Adhésion**. Si Ekylibre, dans son développement comme dans son utilisation, est simple, alors les utilisateurs/développeurs auront plus facilement confiance et donc adhéreront d'autant plus facilement.
+
+Et attention, il est souvent plus compliqué de faire simple qu'il n'est simple de faire compliqué.
+
+### Langue de développement
 La langue de développement utilisé est l'anglais. Même si le logiciel est né en France, pour faciliter les échanges et la compréhension mutuelle, le système est développé dans cette langue.
-Seuls les fichiers de localisation (placés dans `config/locales`) contiennent d'autres langues. Il existe un utilitaire qui facilitent la traduction dans diverses langues.
+Seuls les fichiers de localisation (placés dans `config/locales`) contiennent d'autres langues. Voir ci-dessous pour plus de détails.
 
 ## Conventions des modules métiers
+
 ### Maître-mots : Simplicité et clarté
 Pour que tout le monde se comprennent, il faut que le code soit humain en suivant ces principes :
 * Éviter toute forme d’abréviation qui nuisent à la compréhension.
 * Pas de préfixes servant de méta-information
 
-### Nommage des tables/modèles
+### Nommage des classes et méthodes
 Il existe une liste de mot clés à bannir : `alias`, `and`, `break`, `case`, `class`, `def`, `do`, `else`, `elsif`, `ensure`, `false`, `if`, `include`, `location`, `module`, `next`, `nil`, `not`, `or`, `redo`, `require`, `rescue`, `retry`, `return`, `self`, `super`, `then`, `true`, `type`, `undef`, `unless`, `until`, `when`, `while` et `yield`.
 La plupart de ces mot-clés sont issu du langage Ruby. D'autres sont des mot-clés utilisé par Rails (comme `location`).
 
@@ -71,9 +78,10 @@ En cas, d'absence de fichier d'aide spécifique à l'action, le fichier `<contr�
 
 Le format des fichiers est inspiré du format [textile](http://fr.wikipedia.org/wiki/Textile_%28langage%29).
 
-
 ## Conventions au sein du framework Ekylibre
-Le framework suit les conventions Ruby on Rails qui font sa force.
+Le framework suit les conventions de Ruby on Rails.
 
 ### Thèmes
-### `lib` et gems
+_À venir. En attente de la centralisation des thèmes._
+
+### Entre `lib` et gems
