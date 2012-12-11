@@ -73,6 +73,8 @@ Cette procédure n'est pas destructive, il complète et annote les traductions a
 * Les lignes précédées de `# ` sont en attente de traduction
 * Les lignes suivies de ` #?` ne sont pas utilisables (sauf dans le cas de la pluralisation)
 
+Il est important de **respecter l'orthographe, la grammaire et la typographie de la langue** car ce sont des facteurs directs de la compréhension de l'interface.
+
 ### Aide
 Les fichiers d'aides se trouvent dans `config/locales/<locale>/help`. Il est possible d'écrire un fichier d'aide pour chaque action (`new`, `create`, `edit`...) de chaque contrôleur. Les fichiers sont alors nommés `<contrôleur>-<action>.txt`. Exemple : `sales-index`, `accounts-mark`...
 
