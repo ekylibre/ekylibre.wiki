@@ -55,6 +55,11 @@ end
 ```
 Dans cet exemple, l'utilisation de `entity` à la place de `proposer` aurait été source d’ambiguïté : Est-ce que `entity` est le parrain, responsable, le créateur ?
 
+### Nommage des colonnes/attributs
+Pour les périodes, il est recommandé d'utiliser `started_at` et `stopped_at`.
+
+Toute description d'un modèle destiné à l'utilisateur seulement se met dans une colonne `comment`. Cette information n'a pas apparaitre sur les documents officiels. Dans ces cas-là, il faut nommer la colonne `description`.
+
 ### Modèles
 Tous les modèles (sauf `Company`) héritent de `CompanyRecord`. Cette convention permet de gérer facilement les comportements communs à l'ensemble des modèles spécifiques à la structure.
 ```ruby
