@@ -56,11 +56,10 @@ end
 Dans cet exemple, l'utilisation de `entity` à la place de `proposer` aurait été source d’ambiguïté : Est-ce que `entity` est le parrain, responsable, le créateur ?
 
 ### Nommage et caractéristiques des colonnes/attributs
-Pour les périodes, il est recommandé d'utiliser `started_at` et `stopped_at`.
 
-De manière générale, il est recommandé d'utiliser des `timestamp` ou `datetime` pour les informations temporelles en remplacement des `date` qui manque de précision.
-
-Toute description d'un modèle destiné à l'utilisateur seulement se met dans une colonne `comment`. Cette information n'a pas apparaitre sur les documents officiels. Dans ces cas-là, il faut nommer la colonne `description`.
+* Pour les périodes, il est recommandé d'utiliser `started_at` et `stopped_at` (ou éventuellement `started_on` et `stopped_on` pour des durées en journées entières).
+* De manière générale, il est recommandé d'utiliser des `timestamp` ou `datetime` pour les informations temporelles en remplacement des `date` qui manque de précision.
+* Toute description d'un modèle destiné à l'utilisateur seulement se met dans une colonne `comment`. Cette information n'a pas apparaitre sur les documents officiels. Dans ces cas-là, il faut nommer la colonne `description`.
 
 ### Modèles
 Tous les modèles (sauf `Company`) héritent de `CompanyRecord`. Cette convention permet de gérer facilement les comportements communs à l'ensemble des modèles spécifiques à la structure.
