@@ -64,7 +64,7 @@ Dans cet exemple, l'utilisation de `entity` à la place de `proposer` aurait ét
   * Les colonnes monétaires doivent être du type `decimal(19,4)`.
   * Les colonnes de taux de conversion (monétaires ou non) doivent être du type `decimal(19,10)`.
 * Les colonnes booléennes doivent toujours être obligatoirement renseignées et par défaut à FAUX (`false`).
-* Les colonne booléennes pour spécifier les enregistrements par défaut doivent être intitulées `by_default` (en remplacement de `default` qui est un mot clé)
+* Les colonnes booléennes utilisées pour exprimer la notion _"par défaut"_ doivent être intitulées `by_default` (en remplacement de `default` qui est un mot clé)
 
 ### Modèles
 Tous les modèles (sauf `Company`) héritent de `CompanyRecord`. Cette convention permet de gérer facilement les comportements communs à l'ensemble des modèles spécifiques à la structure.
