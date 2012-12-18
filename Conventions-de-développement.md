@@ -26,8 +26,8 @@ Pour que tout le monde se comprennent, il faut que le code soit humain en suivan
 * Utiliser `rake clean:code` qui supprime les espaces en fin de ligne dans tous les fichiers avant de publier des modifications. 
 
 ### Nommage des classes et méthodes
-Il existe une liste de mot clés à bannir : `alias`, `and`, `break`, `case`, `class`, `def`, `do`, `else`, `elsif`, `ensure`, `false`, `if`, `include`, `location`, `module`, `next`, `nil`, `not`, `or`, `redo`, `require`, `rescue`, `retry`, `return`, `self`, `super`, `then`, `true`, `type`, `undef`, `unless`, `until`, `when`, `while` et `yield`.
-La plupart de ces mot-clés sont issu du langage Ruby. D'autres sont des mot-clés utilisé par Rails (comme `location`).
+Il existe une liste de mot clés à bannir : `alias`, `and`, `break`, `case`, `class`, `def`, `default`, `do`, `else`, `elsif`, `ensure`, `false`, `if`, `include`, `location`, `module`, `next`, `nil`, `not`, `or`, `redo`, `require`, `rescue`, `retry`, `return`, `self`, `super`, `then`, `true`, `type`, `undef`, `unless`, `until`, `when`, `while` et `yield`.
+La plupart de ces mot-clés sont issu du langage Ruby et SQL. D'autres sont des mot-clés utilisé par Rails (comme `location`).
 
 Les tables qui sont des _"types"_ ne peuvent intégrer la mention `type`, pour cette raison, nous utilisons la mention `nature`. Exemple : `sale_nature`, `subscription_nature`...
 
@@ -63,6 +63,8 @@ Dans cet exemple, l'utilisation de `entity` à la place de `proposer` aurait ét
 * Les valeurs décimales sont toutes de type `decimal`, leurs _précision_ et _échelle_ doivent être renseignées :
   * Les colonnes monétaires doivent être du type `decimal(19,4)`.
   * Les colonnes de taux de conversion (monétaires ou non) doivent être du type `decimal(19,10)`.
+* Les colonnes booléennes doivent toujours être obligatoirement renseignées et par défaut à FAUX (`false`).
+* Les colonne booléennes pour spécifier les enregistrements par défaut doivent être intitulées `by_default` (en remplacement de `default` qui est un mot clé)
 
 ### Modèles
 Tous les modèles (sauf `Company`) héritent de `CompanyRecord`. Cette convention permet de gérer facilement les comportements communs à l'ensemble des modèles spécifiques à la structure.
