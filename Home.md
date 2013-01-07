@@ -1,8 +1,18 @@
 ## Wiki français
 
-### User story
+### Histoires, Cas et Spécifications Métiers
 
-* [[6-Production-Menu]]
+* [[1-Relationship-Menu|Module Tiers]]
+
+* [[2-Accountancy-Menu|Module Comptabilité]]
+
+* [[3-Sales-Menu|Module Ventes]]
+
+* [[4-Purchases-Menu|Module Achats]]
+
+* [[5-Stoks-Menu|Module Stocks]]
+
+* [[6-Production-Menu|Module Production]]
 
 ### Fonctionnalités
 
