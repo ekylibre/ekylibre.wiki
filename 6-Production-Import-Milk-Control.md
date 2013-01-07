@@ -13,7 +13,7 @@ Il est necessaire de capitaliser ses informations pour pouvoir les récouper et 
 
 ## 2. User Story
 
-```
+```feature
 Title : Get milking controls results
 
 Tags : production, milk, animal, control, event
