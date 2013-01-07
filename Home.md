@@ -2,17 +2,17 @@
 
 ### Histoires, Cas et Spécifications Métiers
 
-* [[1-Relationship-Menu|Module Tiers]]
+* [[Module Tiers|1-Relationship-Menu]]
 
-* [[2-Accountancy-Menu|Module Comptabilité]]
+* [[Module Comptabilité|2-Accountancy-Menu]]
 
-* [[3-Sales-Menu|Module Ventes]]
+* [[Module Ventes|3-Sales-Menu]]
 
-* [[4-Purchases-Menu|Module Achats]]
+* [[Module Achats|4-Purchases-Menu]]
 
-* [[5-Stoks-Menu|Module Stocks]]
+* [[Module Stocks|5-Stoks-Menu|]]
 
-* [[6-Production-Menu|Module Production]]
+* [[Module Production|6-Production-Menu]]
 
 ### Fonctionnalités
 

@@ -2,11 +2,11 @@
 
 ## 1. General
 
-### Owner : @ionosphere
+*Owner* : [@ionosphere](https://github.com/ionosphere)
 
-### Id : 6-ANIMAL-IMPORT-001
+*Id* : 6-ANIMAL-IMPORT-001
 
-### Description (FR)
+*Description (FR)*
 
 Certaines productions sont contrôlées globalement et/ou par animal. ces résultats sont souvent mis à disposition en ligne.
 Il est necessaire de capitaliser ses informations pour pouvoir les récouper et résoudre les problèmes de productions quand il y en a.
