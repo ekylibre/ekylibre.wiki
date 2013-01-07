@@ -8,5 +8,7 @@
 
 ### Partie C ‒ [[Traduction, Routes, Droits et Aide contextuelle|Jour 5 C Traduction, Routes, Droits et Aide contextuelle]]
 
+### Partie D ‒ [[Impression, Tabbox, Liste, Widgets|Jour 5 D Impression,tabbox,widgets]]
+
 ***
 Retour au [[sommaire|Une semaine en Ekylibre]].
