@@ -1,5 +1,9 @@
 ## Wiki français
 
+### User story
+
+* [[6-Production-Menu]]
+
 ### Fonctionnalités
 
 * [Cartographie des fonctionnalités](http://www.mindmeister.com/233765234#)
