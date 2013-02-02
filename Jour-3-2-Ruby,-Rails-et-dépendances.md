@@ -4,7 +4,7 @@
 
 Dans une console, tapez `sudo apt-get -y update` puis :
 ```
-sudo apt-get -y install build-essential zlib1g-dev libssl-dev libreadline-dev libyaml-dev libcurl4-openssl-dev curl git-core python-software-properties libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison libpq-dev nodejs ruby-dev
+sudo apt-get -y install build-essential zlib1g-dev libssl-dev libreadline-dev libyaml-dev libcurl4-openssl-dev curl git-core python-software-properties libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison libpq-dev nodejs ruby-dev openjdk-7-jdk libsqlite3-dev libspatialite-dev spatialite-gui
 ```
 
 Depuis la version 1.0, une machine virtuelle JAVA est nécessaire pour faire tourner l'application
