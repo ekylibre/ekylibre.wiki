@@ -7,6 +7,15 @@ Dans une console, tapez `sudo apt-get -y update` puis :
 sudo apt-get -y install build-essential zlib1g-dev libssl-dev libreadline-dev libyaml-dev libcurl4-openssl-dev curl git-core python-software-properties libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison libpq-dev nodejs ruby-dev
 ```
 
+Depuis la version 1.0, une machine virtuelle JAVA est nécessaire pour faire tourner l'application
+
+`sudo gedit /etc/environment` ou `sudo kate /etc/environment`
+
+puis rajouter cela à la fin du fichier.
+```
+JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk-amd64
+```
+
 ### 1.b. _Ruby & co_
 
 ALT : pour les personnes voulant tester plusieurs environnements Ruby, vous pouvez passer par [RVM] (https://rvm.io/rvm/install).
