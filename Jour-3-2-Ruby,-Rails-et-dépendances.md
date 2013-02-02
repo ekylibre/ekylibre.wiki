@@ -11,7 +11,8 @@ Depuis la version 1.0, une machine virtuelle JAVA est nécessaire pour faire tou
 
 `sudo gedit /etc/environment` ou `sudo kate /etc/environment`
 
-puis rajouter cela à la fin du fichier.
+puis rajouter le chemin de java sur votre machine à la fin du fichier. Dans mon cas (/usr/lib/jvm/java-1.7.0-openjdk-amd64)
+
 ```
 JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk-amd64
 ```
