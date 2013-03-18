@@ -45,7 +45,11 @@ sudo -u postgres createuser -d -P ekylibre
 ### 1.d. Extension Géospatiale Postgis
 
 ```
-sudo apt-get install postgis postgresql-9.1-postgis
+sudo apt-get install python-software-properties
+sudo apt-add-repository ppa:ubuntugis/ubuntugis-unstable
+sudo apt-get update
+sudo apt-get install libjson0 libjson0-dev
+sudo apt-get install postgis
 ```
 
 ## 2. Configuration du projet Ekylibre
