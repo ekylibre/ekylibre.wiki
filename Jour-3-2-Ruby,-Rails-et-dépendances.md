@@ -52,6 +52,8 @@ sudo apt-get install libjson0 libjson0-dev
 sudo apt-get install postgis
 ```
 
+@TODO : charger l'extension postgis dans la DB
+
 ## 2. Configuration du projet Ekylibre
 
 ### 2.a. Git
@@ -74,6 +76,7 @@ bundle install
 
 * Aller dans le répertoire `/home/ekydev/ekylibre/config` et copier le fichier `database.postgresl.yml` et le renommer en `database.yml` au même endroit.
 * Compléter votre fichier de liaison entre votre application et votre base de données (`config/database.yml`) comme ci-dessous.
+vérifier le chemin de postgis 'script_dir: /usr/share/postgresql/9.1/contrib/postgis-2.0'
 
 ```yml
 development:
@@ -84,6 +87,11 @@ development:
   username: ekylibre
   password: Mon_Mot-D3_p45Se!
   host: 127.0.0.1
+  script_dir: /usr/share/postgresql/9.1/contrib/postgis-2.0
+  postgis_extension: true
+  su_username: ekylibre
+  su_password: ekylibre
+  schema_search_path: public
 
 test:
   adapter: postgresql
@@ -93,27 +101,18 @@ test:
   username: ekylibre
   password: Mon_Mot-D3_p45Se!
   host: 127.0.0.1
+  script_dir: /usr/share/postgresql/9.1/contrib/postgis-2.0
+  postgis_extension: true
+  su_username: ekylibre
+  su_password: ekylibre
+  schema_search_path: public
 ```
 
 * Lancer la création et la migration de votre base de données : `rake db:create db:migrate`
 
-@TODO : automatiser cela dans Rails
+* Lancer le chargement des données de base : `rake db:seed`
 
-une fois votre base de donnée créée, vous pouvez terminer les réglages pour PostGis
-
-### Activation du langage PL/SQL sur votre base de données :
-
-```
-sudo su postgres
-createlang plpgsql ekylibre_development
-```
-
-### Ajout des fonctions PostGIS dans la base de données :
-
-```
-psql -d ekylibre_development -f /usr/share/postgresql/9.1/contrib/postgis-1.5/postgis.sql
-psql -d ekylibre_development -f /usr/share/postgresql/9.1/contrib/postgis-1.5/spatial_ref_sys.sql
-```
+* Lancer le chargement des données de démo : `rake db:demo`
 
 * Lancer votre serveur local : `rails server` (ou `rails s`)
 * Accéder à votre serveur local
