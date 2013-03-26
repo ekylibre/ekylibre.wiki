@@ -98,6 +98,8 @@ end
       create  test/functional/backend/campaigns_controller_test.rb
 ```
 
+Il faut juste veiller à éditer le fichier contenant les routes `route.rb` et repositionner les routes nouvelles au bon endroit.
+
 ### Contrôleurs
 Tous les modèles (de la partie Administration) héritent de `AdminController`. Cette convention permet de gérer facilement le contrôle des accès. Exemple :
 ```ruby
