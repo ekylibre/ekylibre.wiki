@@ -78,6 +78,26 @@ end
 Vous pouvez utiliser les méthodes de scaffolding d'Ekylibre pour gagner du temps
 `rails g backend_scaffold MyModel` où MyModel est le nom de votre modele.
 
+Ex avec le modèle Campaign
+
+```bash
+rails g backend_scaffold Campaign
+       route  resources :campaigns do
+  collection do
+    get :list
+    unroll_all
+  end
+end
+      create  app/models/campaign.rb
+      create  app/controllers/backend/campaigns_controller.rb
+      create  app/views/backend/campaigns/index.html.haml
+      create  app/views/backend/campaigns/show.html.haml
+      create  app/views/backend/campaigns/_form.html.haml
+      create  test/fixtures/campaigns.yml
+      create  test/unit/campaign_test.rb
+      create  test/functional/backend/campaigns_controller_test.rb
+```
+
 ### Contrôleurs
 Tous les modèles (de la partie Administration) héritent de `AdminController`. Cette convention permet de gérer facilement le contrôle des accès. Exemple :
 ```ruby
