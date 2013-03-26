@@ -75,6 +75,9 @@ class Event < CompanyRecord
 end
 ```
 
+Vous pouvez utiliser les méthodes de scaffolding d'Ekylibre pour gagner du temps
+`rails g backend_scaffold MyModel` où MyModel est le nom de votre modele.
+
 ### Contrôleurs
 Tous les modèles (de la partie Administration) héritent de `AdminController`. Cette convention permet de gérer facilement le contrôle des accès. Exemple :
 ```ruby
