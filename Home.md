@@ -2,6 +2,8 @@
 
 ### Histoires, Cas et Spécifications Métiers
 
+* [[Ref Produits|0-Product-Menu]]
+
 * [[Module Tiers|1-Relationship-Menu]]
 
 * [[Module Comptabilité|2-Accountancy-Menu]]
