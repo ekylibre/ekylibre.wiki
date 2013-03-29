@@ -2,7 +2,7 @@
 
 ### Histoires, Cas et Spécifications Métiers
 
-* [[Ref Produits|0-Product-Menu]]
+* [[SFD Produits|0-Product-Menu]]
 
 * [[Module Tiers|1-Relationship-Menu]]
 
