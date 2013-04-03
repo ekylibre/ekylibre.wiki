@@ -52,7 +52,8 @@ sudo apt-get install libjson0 libjson0-dev
 sudo apt-get install postgis
 ```
 
-@TODO : charger l'extension postgis dans la DB
+Vérfier que l'utilisateur postgres possede un mot de passe autrement le changer
+http://obroll.com/how-to-reset-postgres-password-in-postgresql-ubuntu-11-10-oneiric/
 
 ## 2. Configuration du projet Ekylibre
 
@@ -80,7 +81,7 @@ vérifier le chemin de postgis 'script_dir: /usr/share/postgresql/9.1/contrib/po
 
 ```yml
 development:
-  adapter: postgresql
+  adapter: postgis
   encoding: unicode
   database: ekylibre_development
   pool: 5
@@ -94,7 +95,7 @@ development:
   schema_search_path: public
 
 test:
-  adapter: postgresql
+  adapter: postgis
   encoding: unicode
   database: ekylibre_test
   pool: 5
