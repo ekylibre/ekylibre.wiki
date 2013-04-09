@@ -14,16 +14,16 @@ Il est necessaire de capitaliser ses informations pour pouvoir les récouper et 
 ## 2. User Story
 
 ```feature
-Title : Get milking controls results
+Title : Récupérer les résultats d'analyse du lait
 
 Tags : production, milk, animal, control, event
  
 Narrative:
-As a farmer
-I want to get my milking result as soon as possible
-So that i could save money by solving issues quickly
+En tant qu'agriculteur 
+Je veux récupérer mes résultats d'analyse de lait et les analyser
+Afin de résoudre rapidement les problèmes et économiser du temps et de l'argent.
 
-Scenario 1: Check my result
+Scenario 1: Vérifier mes résultats
 Given I am a dairy farmer with credidentials (a login and a password given by my dairy collecter)
   And I am a user with a minimum role "worker" on "production" module
   And I have some animals in "VL" group and in "production" state during "the current month"
