@@ -6,7 +6,7 @@ MAJ du 27/04/2013 sous Xubuntu 13.04 x64
 
 Dans une console, tapez `sudo apt-get -y update` puis :
 ```
-sudo apt-get -y install build-essential wget zlib1g-dev libssl-dev libreadline-dev libyaml-dev libcurl4-openssl-dev curl git-core python-software-properties libxml2-dev libxslt-dev autoconf libc6-dev libncurses5-dev automake libtool bison nodejs ruby-dev openjdk-7-jdk libmagic-dev tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa graphicsmagick pdftk libreoffice poppler-utils poppler-data ghostscript libgdal1-dev
+sudo apt-get -y install build-essential wget zlib1g-dev libssl-dev libreadline-dev libyaml-dev libcurl4-openssl-dev curl git-core python-software-properties libxml2-dev libxslt-dev autoconf libc6-dev libncurses5-dev automake libtool bison nodejs ruby-dev openjdk-7-jdk libmagic-dev tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa graphicsmagick pdftk libreoffice poppler-utils poppler-data ghostscript libgdal1-dev graphviz
 ```
 
 Depuis la version 1.0, une machine virtuelle JAVA est nécessaire pour faire tourner l'application
@@ -51,10 +51,13 @@ cf http://obroll.com/how-to-reset-postgres-password-in-postgresql-ubuntu-11-10-o
 
 Connexion avec l'utilisateur _postgres_ et création d'un utilisateur _ekylibre_ qui pourra créer des bases de données (on vous demande de taper un mot de passe 'Mon_Mot-D3_p45Se!')
 ```
-sudo -u postgres createuser -d -P ekylibre
+sudo -i -u postgres
+createuser -P <nom_utilisateur>
 ```
 
 ### 1.d. Extension Géospatiale Postgis
+
+#### Méthode 1 automatique
 
 ```
 sudo apt-get install python-software-properties
@@ -62,6 +65,23 @@ sudo apt-add-repository ppa:ubuntugis/ubuntugis-unstable
 sudo apt-get update
 sudo apt-get install libjson0 libjson0-dev
 sudo apt-get install postgis
+```
+
+#### Méthode 2 manuelle
+
+installer Geos (~> 3.3.8) depuis trac.osgeo.org/geos:
+```
+wget http://download.osgeo.org/geos/geos-3.3.8.tar.bz2 && tar xjvf geos-3.3.8.tar.bz2 && cd geos-3.3.8 && ./configure && make && sudo make install
+```
+
+installer Proj4 (~> 4.8) depuis trac.osgeo.org/proj:
+```
+wget http://download.osgeo.org/proj/proj-4.8.0.tar.gz && tar xzvf proj-4.8.0.tar.gz && cd proj-4.8.0 && ./configure && make && sudo make install
+```
+
+installer PostGIS (~> 2.0) depuis postgis.net:
+```
+wget http://download.osgeo.org/postgis/source/postgis-2.0.3.tar.gz && tar xzvf postgis-2.0.3.tar.gz && cd postgis-2.0.3 && ./configure && make && sudo make install
 ```
 
 ### 1.e. Base de données Sqlite
