@@ -1,15 +1,17 @@
 ## 1. Installation des outils _Ruby & co_
 
+MAJ du 27/04/2013 sous Xubuntu 13.04 x64
+
 ### 1.a. Dépendances
 
 Dans une console, tapez `sudo apt-get -y update` puis :
 ```
-sudo apt-get -y install build-essential zlib1g-dev libssl-dev libreadline-dev libyaml-dev libcurl4-openssl-dev curl git-core python-software-properties libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison libpq-dev nodejs ruby-dev openjdk-7-jdk libsqlite3-dev libspatialite-dev spatialite-gui libmagic-dev
+sudo apt-get -y install build-essential wget zlib1g-dev libssl-dev libreadline-dev libyaml-dev libcurl4-openssl-dev curl git-core python-software-properties libxml2-dev libxslt-dev autoconf libc6-dev libncurses5-dev automake libtool bison nodejs ruby-dev openjdk-7-jdk libmagic-dev tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa graphicsmagick pdftk libreoffice poppler-utils poppler-data ghostscript libgdal1-dev
 ```
 
 Depuis la version 1.0, une machine virtuelle JAVA est nécessaire pour faire tourner l'application
 
-`sudo gedit /etc/environment` ou `sudo kate /etc/environment`
+`sudo gedit /etc/environment` ou `sudo kate /etc/environment` ou `sudo mousepad /etc/environment`
 
 puis rajouter le chemin de java sur votre machine à la fin du fichier. Dans mon cas (/usr/lib/jvm/java-1.7.0-openjdk-amd64)
 
@@ -23,9 +25,15 @@ ALT : pour les personnes voulant tester plusieurs environnements Ruby, vous pouv
 ```
 curl -L https://get.rvm.io | bash -s stable --ruby
 ```
+ou
+```
+sudo apt-get -y install ruby1.9.1 ruby1.9.1-dev
+```
+
 Pour les autres, Ruby sera normalement déjà installé. 
 
 Une fois Ruby installé, il ne reste qu'à installer les _gems_ ci-dessous :
+
 ```
 sudo gem install bundler
 ```
@@ -34,8 +42,12 @@ sudo gem install bundler
 
 Installation du serveur PostgreSQL et de l'application d'administration PgAdmin (accepter les paquets supplémentaires).
 ```
-sudo apt-get install postgresql pgadmin3
+sudo apt-get install postgresql-9.1 postgresql-server-dev-9.1 libpq-dev pgadmin3
 ```
+
+ne pas oublié de mettre un mot de passe à l'utilisateur postgres ou de créer un utilisateur ayant des droits d'admin (utile pour installer postgis)
+cf http://doc.ubuntu-fr.org/postgresql
+cf http://obroll.com/how-to-reset-postgres-password-in-postgresql-ubuntu-11-10-oneiric/
 
 Connexion avec l'utilisateur _postgres_ et création d'un utilisateur _ekylibre_ qui pourra créer des bases de données (on vous demande de taper un mot de passe 'Mon_Mot-D3_p45Se!')
 ```
@@ -52,8 +64,12 @@ sudo apt-get install libjson0 libjson0-dev
 sudo apt-get install postgis
 ```
 
-Vérfier que l'utilisateur postgres possede un mot de passe autrement le changer
-http://obroll.com/how-to-reset-postgres-password-in-postgresql-ubuntu-11-10-oneiric/
+### 1.e. Base de données Sqlite
+
+pour ceux qui souhaite un environnement Sqlite
+```
+sudo apt-get install libsqlite3-dev libspatialite-dev spatialite-gui
+```
 
 ## 2. Configuration du projet Ekylibre
 
