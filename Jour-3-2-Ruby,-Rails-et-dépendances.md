@@ -6,7 +6,7 @@ MAJ du 27/04/2013 sous Xubuntu 13.04 x64
 
 Dans une console, tapez `sudo apt-get -y update` puis :
 ```
-sudo apt-get -y install build-essential wget zlib1g-dev libssl-dev libreadline-dev libyaml-dev libcurl4-openssl-dev curl git-core python-software-properties libxml2-dev libxslt-dev autoconf libc6-dev libncurses5-dev automake libtool bison nodejs ruby-dev openjdk-7-jdk libmagic-dev tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa graphicsmagick pdftk libreoffice poppler-utils poppler-data ghostscript libgdal1-dev graphviz imagemagick qt5-default libqt5webkit5-dev
+sudo apt-get -y install build-essential wget zlib1g-dev libssl-dev libreadline-dev libyaml-dev libcurl4-openssl-dev curl git-core python-software-properties libxml2-dev libxslt-dev autoconf libc6-dev libncurses5-dev automake libtool bison nodejs ruby-dev openjdk-7-jdk libmagic-dev tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa graphicsmagick pdftk libreoffice poppler-utils poppler-data ghostscript libgdal1-dev graphviz imagemagick qt4-default libqt4-dev
 ```
 
 Depuis la version 1.0, une machine virtuelle JAVA est nécessaire pour faire tourner l'application
