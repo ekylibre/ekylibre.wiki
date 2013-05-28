@@ -109,9 +109,13 @@ consult_animals:
 ===== Définition =====
 
 ===== Utilisation =====
-Ici, vous pouvez [[>animals/new|créer]], modifier {{theme:icons/edit.png}} ou même supprimer {{theme:icons/destroy.png}} des animaux.
+Ici, vous pouvez [[>backend/animals#new|créer &plus;]], modifier ou même supprimer des animaux.
 
 ```
+
+L'affichage d'une icône dans l'aide contextuelle se fait se cette façon &"nom de l'icone";
+Le nom des icônes est définis dans le fichier `/config/icones.yml`
+
 
 ## 5 - Ajouter une entrée de menu
 
