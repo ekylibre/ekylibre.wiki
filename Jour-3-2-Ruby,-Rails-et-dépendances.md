@@ -106,7 +106,7 @@ Nous pouvons maintenant configurer notre projet :
 * Taper dans une console :
 ```
 cd /home/ekydev/ekylibre
-bundle install
+sudo bundle install
 ```
 
 ### 2.c. Configuration de la base de données du projet
