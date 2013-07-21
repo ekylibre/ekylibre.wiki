@@ -21,7 +21,7 @@ JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk-amd64
 
 ### 1.b. _Ruby & co_
 
-ALT : pour les personnes voulant tester plusieurs environnements Ruby, vous pouvez passer par [RVM] (https://rvm.io/rvm/install).
+ALT : pour les personnes voulant tester plusieurs environnements Ruby, vous pouvez passer par [RVM] (https://rvm.io/rvm/install) ou [RBENV](https://github.com/sstephenson/rbenv).
 ```
 curl -L https://get.rvm.io | bash -s stable --ruby
 ```
