@@ -64,7 +64,7 @@ sudo apt-get install python-software-properties
 sudo apt-add-repository ppa:ubuntugis/ubuntugis-unstable
 sudo apt-get update
 sudo apt-get install libjson0 libjson0-dev
-sudo apt-get install postgis
+sudo apt-get install postgis postgresql-9.1-postgis-2.0
 ```
 
 #### Méthode 2 manuelle
@@ -149,7 +149,7 @@ test:
 
 * Lancer le chargement des données de base : `rake db:seed`
 
-* Lancer le chargement des données de démo : `rake db:demo`
+* Lancer le chargement des données de démo (le paramètre max permet de limiter le nombre d'élèment à importer) : `rake db:demo max=5`
 
 * Lancer votre serveur local : `rails server` (ou `rails s`)
 * Accéder à votre serveur local
