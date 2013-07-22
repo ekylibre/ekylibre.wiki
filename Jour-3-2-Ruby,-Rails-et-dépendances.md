@@ -19,26 +19,7 @@ puis rajouter le chemin de java sur votre machine à la fin du fichier. Dans mon
 JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk-amd64
 ```
 
-### 1.b. _Ruby & co_
-
-ALT : pour les personnes voulant tester plusieurs environnements Ruby, vous pouvez passer par [RVM] (https://rvm.io/rvm/install) ou [RBENV](https://github.com/sstephenson/rbenv).
-```
-curl -L https://get.rvm.io | bash -s stable --ruby
-```
-ou
-```
-sudo apt-get -y install ruby1.9.1 ruby1.9.1-dev
-```
-
-Pour les autres, Ruby sera normalement déjà installé. 
-
-Une fois Ruby installé, il ne reste qu'à installer les _gems_ ci-dessous :
-
-```
-sudo gem install bundler
-```
-
-### 1.c. Base de données PostgreSQL
+### 1.b. Base de données PostgreSQL
 
 Installation du serveur PostgreSQL et de l'application d'administration PgAdmin (accepter les paquets supplémentaires).
 ```
@@ -55,7 +36,7 @@ sudo -i -u postgres
 createuser -P <nom_utilisateur>
 ```
 
-### 1.d. Extension Géospatiale Postgis
+### 1.c. Extension Géospatiale Postgis
 
 #### Méthode 1 automatique
 
@@ -84,11 +65,31 @@ installer PostGIS (~> 2.0) depuis postgis.net:
 wget http://download.osgeo.org/postgis/source/postgis-2.0.3.tar.gz && tar xzvf postgis-2.0.3.tar.gz && cd postgis-2.0.3 && ./configure && make && sudo make install
 ```
 
-### 1.e. Base de données Sqlite
+### 1.d. Base de données Sqlite
 
 pour ceux qui souhaite un environnement Sqlite
 ```
 sudo apt-get install libsqlite3-dev libspatialite-dev spatialite-gui
+```
+
+
+### 1.e. _Ruby & co_
+
+ALT : pour les personnes voulant tester plusieurs environnements Ruby, vous pouvez passer par [RVM] (https://rvm.io/rvm/install) ou [RBENV](https://github.com/sstephenson/rbenv).
+```
+curl -L https://get.rvm.io | bash -s stable --ruby
+```
+ou
+```
+sudo apt-get -y install ruby1.9.1 ruby1.9.1-dev
+```
+
+Pour les autres, Ruby sera normalement déjà installé. 
+
+Une fois Ruby installé, il ne reste qu'à installer les _gems_ ci-dessous :
+
+```
+sudo gem install bundler
 ```
 
 ## 2. Configuration du projet Ekylibre
