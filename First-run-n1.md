@@ -10,7 +10,7 @@ Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.n
 
 * Comprendre l'aborescence des dossiers et le nommage des fichiers
 * Etre capable de récupérer ses données provenant de diverses sources et via divers moyens
-* Lancer le first_run et interpréter les erreurs
+* Lancer le first_run
 
 ## Pré-requis
 
@@ -26,13 +26,13 @@ Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.n
 
 ## Programme
 
-### Partie 1 ‒ [[Fonctionnement et Arborescence | Fonctionnement first_run]]
+### Partie 1 ‒ [[ Fonctionnement et Arborescence | Fonctionnement first_run]]
 
-### Partie 2 ‒ [[Catalogues et nomenclatures | Catalogue first_run]]
+### Partie 2 ‒ [[ Informations de base | Base first_run]]
 
-### Partie 3 ‒ [[Construction de vos données |Construction first_run]]
+### Partie 3 ‒ [[ Parcellaire | Parcellaire first_run]]
 
-### Partie 4 ‒ [[Validation et lancement | Lancement first_run]]
+### Fin ‒ [[ Validation et lancement | Lancement first_run ]]
 
 **Validation**
 Construiser votre dossier de first_run, zipper-le , puis envoyer un mail à un des _Ekylibristes_ ci-dessous pour validation.

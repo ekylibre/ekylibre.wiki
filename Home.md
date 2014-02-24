@@ -28,5 +28,6 @@
 
 * [[Une semaine en Ekylibre]] _(ou encore [[Ekylibre en une semaine|Une semaine en Ekylibre]])_
 
-* [[First run]] _(ou encore [[Comment préparer le chargement de ses données|First run]])_
+* [[First run n1]] _(ou encore [[Comment préparer le chargement de ses données|First run n1]])_
 
+Il s'agit du tutoriel de niveau 1 (import des informations de bases + parcellaires + stocks)
