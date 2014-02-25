@@ -1,7 +1,6 @@
-
 Après avoir transcris vos données de base, nous allons centraliser les informations concernant vos parcelles.
 
-### avec Telepac
+## A. avec Telepac
 
 Si vous avez déjà télédéclaré vos productions, il vous suffit de vous connecter à [telepac](https://www3.telepac.agriculture.gouv.fr) et récupérer vos îlots et/ou parcelles dans la partie "Exports Données" puis "Export îlots et parcelles (shape)".
 
@@ -11,9 +10,9 @@ Si vous avez déjà télédéclaré vos productions, il vous suffit de vous conn
 
 * Dézipper vos fichiers dans le répertoire `telepac`.
 
-### sans Telepac
+## B. sans Telepac
 
-#### création des parcelles
+### 1. création des parcelles
 
 Si vous souhaitez importer votre parcellaire automatiquement,il faut diposer du ou des fichiers shape correspondant ou les faire vous-même.
 Si vous souhaitez les faire, vous pouvez utiliser [QGIS](http://www.qgis.org/fr/site/)
@@ -28,21 +27,24 @@ Si vous souhaitez les faire, vous pouvez utiliser [QGIS](http://www.qgis.org/fr/
 Vous pouvez vous aider de l'exemple ci-dessous
 EXEMPLE [içi](https://github.com/ekylibre/ekylibre/tree/master/db/first_runs/demo/alamano/zones)
 
-#### création du fichiers de correspondances
+### 2. création du fichiers de correspondances
 
 Il faut ensuite créer un fichier de correspondance entre vos contours de parcelles et leur informations.
 
 La colonne `Shape Number` permet de mentionner la shape qui correspond à la parcelle concernée.
 
-Name = Nom de la parcelle
-Nature = Code du type d'objet dans la nomenclature (Parcelle, Zone cultivable...)
-Code = Numéro de travail
-Shape Number = Code d'identification de la forme dans le fichier `cultivable_zones.shp`
-Ilot code = Code de l'ilôt
-Code Place = Numéro de travail de l'objet dans lequel se trouve l'objet courant (LP01 = Ma Zone cultivable est dans la parcelle LP01)
-Description = Zone libre
+Nom | Définition
+--- | ---
+Name | Nom de la parcelle
+Nature | Code du type d'objet dans la nomenclature (Parcelle, Zone cultivable...)
+Code | Numéro de travail
+Shape Number | Code d'identification de la forme dans le fichier `cultivable_zones.shp`
+Ilot code | Code de l'ilôt
+Code Place | Numéro de travail de l'objet dans lequel se trouve l'objet courant (LP01 = Ma Zone cultivable est dans la parcelle LP01)
+Description | Zone libre
+
+* Récupérer le fichier [EXEMPLE](https://github.com/ekylibre/ekylibre/blob/master/db/first_runs/demo/alamano/cultivable_zones.csv) et adapter le à votre cas.
+
+* Sauvegarder votre fichiers dans le répertoire `alamano`.
 
 >> votre fichier doit s'appeller `cultivable_zones.csv` et doit garder ses colonnes de bases
-
-Vous pouvez vous aider de l'exemple ci-dessous
-EXEMPLE [içi](https://github.com/ekylibre/ekylibre/blob/master/db/first_runs/demo/alamano/cultivable_zones.csv)
