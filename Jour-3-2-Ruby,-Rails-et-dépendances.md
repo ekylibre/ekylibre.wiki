@@ -17,6 +17,7 @@ puis rajouter le chemin de java sur votre machine à la fin du fichier. Dans mon
 
 ```
 JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk-amd64
+NOKOGIRI_USE_SYSTEM_LIBRARIES=1
 ```
 
 ### 1.b. Base de données PostgreSQL
@@ -45,31 +46,24 @@ sudo apt-get install python-software-properties
 sudo apt-add-repository ppa:ubuntugis/ubuntugis-unstable
 sudo apt-get update
 sudo apt-get install libjson0 libjson0-dev
-sudo apt-get install postgis postgresql-9.1-postgis-2.0
+sudo apt-get install postgis postgresql-9.1-postgis-2.1
 ```
 
 #### Méthode 2 manuelle
 
-installer Geos (~> 3.3.8) depuis trac.osgeo.org/geos:
+installer Geos (~> 3.4.2) depuis trac.osgeo.org/geos:
 ```
-wget http://download.osgeo.org/geos/geos-3.3.8.tar.bz2 && tar xjvf geos-3.3.8.tar.bz2 && cd geos-3.3.8 && ./configure && make && sudo make install
+wget http://download.osgeo.org/geos/geos-3.4.2.tar.bz2 && tar xjvf geos-3.4.2.tar.bz2 && cd geos-3.4.2 && ./configure && make && sudo make install
 ```
 
-installer Proj4 (~> 4.8) depuis trac.osgeo.org/proj:
+installer Proj4 (~> 4.8.0) depuis trac.osgeo.org/proj:
 ```
 wget http://download.osgeo.org/proj/proj-4.8.0.tar.gz && tar xzvf proj-4.8.0.tar.gz && cd proj-4.8.0 && ./configure && make && sudo make install
 ```
 
-installer PostGIS (~> 2.0) depuis postgis.net:
+installer PostGIS (~> 2.1.0) depuis postgis.net:
 ```
-wget http://download.osgeo.org/postgis/source/postgis-2.0.3.tar.gz && tar xzvf postgis-2.0.3.tar.gz && cd postgis-2.0.3 && ./configure && make && sudo make install
-```
-
-### 1.d. Base de données Sqlite
-
-pour ceux qui souhaite un environnement Sqlite
-```
-sudo apt-get install libsqlite3-dev libspatialite-dev spatialite-gui
+wget http://download.osgeo.org/postgis/source/postgis-2.1.0.tar.gz && tar xzvf postgis-2.1.0.tar.gz && cd postgis-2.1.0 && ./configure && make && sudo make install
 ```
 
 
@@ -114,43 +108,39 @@ sudo bundle install
 
 * Aller dans le répertoire `/home/ekydev/ekylibre/config` et copier le fichier `database.postgresl.yml` et le renommer en `database.yml` au même endroit.
 * Compléter votre fichier de liaison entre votre application et votre base de données (`config/database.yml`) comme ci-dessous.
-vérifier le chemin de postgis 'script_dir: /usr/share/postgresql/9.1/contrib/postgis-2.0'
+vérifier le chemin de postgis 'script_dir: /usr/share/postgresql/9.1/contrib/postgis-2.1'
 
 ```yml
 development:
   adapter: postgis
+  host: 127.0.0.1
   encoding: unicode
   database: ekylibre_development
   pool: 5
   username: ekylibre
-  password: Mon_Mot-D3_p45Se!
-  host: 127.0.0.1
-  script_dir: /usr/share/postgresql/9.1/contrib/postgis-2.0
+  password: ekylibre
   postgis_extension: true
   su_username: ekylibre
   su_password: ekylibre
-  schema_search_path: public
+  schema_search_path: public,postgis
 
 test:
   adapter: postgis
+  host: 127.0.0.1
   encoding: unicode
   database: ekylibre_test
   pool: 5
   username: ekylibre
-  password: Mon_Mot-D3_p45Se!
-  host: 127.0.0.1
-  script_dir: /usr/share/postgresql/9.1/contrib/postgis-2.0
+  password: ekylibre
   postgis_extension: true
   su_username: ekylibre
   su_password: ekylibre
-  schema_search_path: public
+  schema_search_path: public,postgis
 ```
 
 * Lancer la création et la migration de votre base de données : `rake db:create db:migrate`
 
-* Lancer le chargement des données de base : `rake db:seed`
-
-* Lancer le chargement des données de démo (le paramètre max permet de limiter le nombre d'élèment à importer) : `rake db:demo max=5`
+* Lancer le chargement des données de démo (le paramètre max permet de limiter le nombre d'élèment à importer) : `rake first_run max=50`
 
 * Lancer votre serveur local : `rails server` (ou `rails s`)
 * Accéder à votre serveur local
