@@ -26,13 +26,17 @@ Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.n
 
 ## Programme
 
-### Partie 1 ‒ [[ Fonctionnement et Arborescence | Fonctionnement first_run]]
+### Partie 1 ‒ [[ Fonctionnement et Arborescence | Fonctionnement first_run]] 5 min
 
-### Partie 2 ‒ [[ Informations de base | Base first_run]]
+### Partie 2 ‒ [[ Informations de base | Base first_run]] 10 min
 
-### Partie 3 ‒ [[ Parcellaire | Parcellaire first_run]]
+### Partie 3 ‒ [[ Parcellaire | Parcellaire first_run]] 10 à 60 min
 
-### Fin ‒ [[ Validation et lancement | Lancement first_run ]]
+### Partie 4 ‒ [[ Zone, Bâtiment... | Zone first_run]] 10 à 60 min
+
+### Partie 5 ‒ [[ Stock | Stock first_run]] 10 min
+
+### Fin ‒ [[ Validation et lancement | Lancement first_run ]] 5 min
 
 **Validation**
 Construiser votre dossier de first_run, zipper-le , puis envoyer un mail à un des _Ekylibristes_ ci-dessous pour validation.
