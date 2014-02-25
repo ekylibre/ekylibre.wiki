@@ -17,9 +17,7 @@ This a short explanation on installation steps for developers:
       make
       sudo make install
 ```
-
-    Or in one line:
-
+Or in one line:
      ` wget http://download.osgeo.org/geos/geos-3.4.2.tar.bz2 && tar xjvf geos-3.4.2.tar.bz2 && cd geos-3.4.2 && ./configure && make && sudo make install`
 
   * Download and install Proj4 (≥ 4.8) from http://trac.osgeo.org/proj:
@@ -32,8 +30,7 @@ This a short explanation on installation steps for developers:
       make
       sudo make install
 ```
-
-    Or in one line:
+Or in one line:
 
       `wget http://download.osgeo.org/proj/proj-4.8.0.tar.gz && tar xzvf proj-4.8.0.tar.gz && cd proj-4.8.0 && ./configure && make && sudo make install`
 
@@ -47,8 +44,7 @@ This a short explanation on installation steps for developers:
       make
       sudo make install
 ```
-
-    Or in one line:
+Or in one line:
   
       `wget http://download.osgeo.org/postgis/source/postgis-2.1.0.tar.gz && tar xzvf postgis-2.1.0.tar.gz && cd postgis-2.1.0 && ./configure && make && sudo make install`
 
@@ -58,7 +54,7 @@ This a short explanation on installation steps for developers:
 
    ` sudo apt-get install ruby1.9.1 ruby1.9.1-dev`
 
-  Or compile it from source. In one line:
+Or compile it from source. In one line:
 
     `wget ftp://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p353.tar.gz && tar xzvf ruby-2.0.0-p353.tar.gz && cd ruby-2.0.0-p353 && ./configure && make && sudo make install`
 
