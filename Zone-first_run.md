@@ -14,7 +14,7 @@ Si vous souhaitez les faire, vous pouvez utiliser [QGIS](http://www.qgis.org/fr/
 
 Vous pouvez vous aider de l'[EXEMPLE](https://github.com/ekylibre/ekylibre/tree/master/db/first_runs/demo/alamano/zones)
 
-### 2. création du fichiers de correspondances
+### 2. création du fichier de correspondances
 
 Il faut ensuite créer un fichier de correspondance entre vos contours de zones et leur informations.
 
