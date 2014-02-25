@@ -20,9 +20,9 @@ Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.n
 
 ## Conventions du tutoriel
 
-![](https://github.com/ekylibre/ekylibre/raw/master/doc/guides/fra/contribute/images/edit-validated64.png) Convention à respecter dans le projet
+* Action à faire
 
-![](https://raw.github.com/ekylibre/ekylibre/master/doc/guides/fra/contribute/images/file-info64.png) Informations à retenir
+>> Informations à retenir
 
 ## Programme
 
@@ -34,7 +34,7 @@ Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.n
 
 ### Partie 4 ‒ [[ Zone, Bâtiment... | Zone first_run]] 10 à 60 min
 
-### Partie 5 ‒ [[ Stock | Stock first_run]] 10 min
+### Partie 5 ‒ [[ Stock | Stock first_run]] 10 à 20 min
 
 ### Fin ‒ [[ Validation et lancement | Lancement first_run ]] 5 min
 
