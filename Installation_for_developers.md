@@ -9,12 +9,16 @@ This a short explanation on installation steps for developers:
 
 * Install PostGIS (≥= 2.1) from source:
   * Download and install Geos (≥ 3.4) from http://trac.osgeo.org/geos:
+
+```cmd
       wget http://download.osgeo.org/geos/geos-3.4.2.tar.bz2
       tar xjvf geos-3.4.2.tar.bz2
       cd geos-3.4.2
       ./configure
       make
       sudo make install
+```
+
     Or in one line:  
       wget http://download.osgeo.org/geos/geos-3.4.2.tar.bz2 && tar xjvf geos-3.4.2.tar.bz2 && cd geos-3.4.2 && ./configure && make && sudo make install
   * Download and install Proj4 (≥ 4.8) from http://trac.osgeo.org/proj:
