@@ -1,8 +1,9 @@
 This a short explanation on installation steps for developers:
 
-### 1. General
+### 1. Dependencies
 
 * Before all, install all distribution dependencies:
+
     `sudo apt-get install postgresql-9.1 postgresql-server-dev-9.1 libpq-dev libqtwebkit-dev libmagic-dev libxml2-dev libxslt1-dev libgdal1-dev libjson0-dev zlib1g-dev build-essential wget openjdk-7-jdk graphicsmagick tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa pdftk libreoffice poppler-utils poppler-data ghostscript`
 
 * Install PostGIS (≥= 2.1) from source:
@@ -17,7 +18,8 @@ This a short explanation on installation steps for developers:
       sudo make install
 ```
 
-    Or in one line:  
+    Or in one line:
+
      ` wget http://download.osgeo.org/geos/geos-3.4.2.tar.bz2 && tar xjvf geos-3.4.2.tar.bz2 && cd geos-3.4.2 && ./configure && make && sudo make install`
 
   * Download and install Proj4 (≥ 4.8) from http://trac.osgeo.org/proj:
@@ -32,6 +34,7 @@ This a short explanation on installation steps for developers:
 ```
 
     Or in one line:
+
       `wget http://download.osgeo.org/proj/proj-4.8.0.tar.gz && tar xzvf proj-4.8.0.tar.gz && cd proj-4.8.0 && ./configure && make && sudo make install`
 
   * Download and install PostGIS (≥= 2.1) from http://postgis.net:
@@ -45,13 +48,21 @@ This a short explanation on installation steps for developers:
       sudo make install
 ```
 
-    Or in one line:  
+    Or in one line:
+  
       `wget http://download.osgeo.org/postgis/source/postgis-2.1.0.tar.gz && tar xzvf postgis-2.1.0.tar.gz && cd postgis-2.1.0 && ./configure && make && sudo make install`
 
+### 2. Ruby
+
 * Install Ruby 1.9.3 or later. If your distribution isn't up-to-date, see [RVM]([https://rvm.io) or [RBenv](https://github.com/sstephenson/rbenv) to install the good version, else:
+
    ` sudo apt-get install ruby1.9.1 ruby1.9.1-dev`
+
   Or compile it from source. In one line:
+
     `wget ftp://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p353.tar.gz && tar xzvf ruby-2.0.0-p353.tar.gz && cd ruby-2.0.0-p353 && ./configure && make && sudo make install`
+
+### 3. Configuration
 
 * Configure a normal user for DB and an admin user for PostgreSQL which can add PostGIS extension and updates config/database.yml
 
@@ -59,6 +70,7 @@ This a short explanation on installation steps for developers:
     `gem install bundler`
 
 * Move to Ekylibre directory root and install gems with bundler:
+    `cd /home/toto/ekylibre`
     `JAVA_HOME=/usr/lib/jvm/java-7-openjdk NOKOGIRI_USE_SYSTEM_LIBRARIES=1 bundle install`
 
 * Create and migrate database:
@@ -70,4 +82,4 @@ This a short explanation on installation steps for developers:
 * Launch server:
     `rails server`
 
-* Open your web browser and go to http://localhost:3000!
+* Open your web browser and go to http://localhost:3000
