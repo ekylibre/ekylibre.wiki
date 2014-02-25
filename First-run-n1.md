@@ -16,7 +16,7 @@ Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.n
 
 1. une adresse email *propre*
 2. des outils de bureautique classique [Libre Office](https://fr.libreoffice.org/)
-3. avoir sous la main les informations de sa société (N° de SIREN, SIRET, PACAGE,...)
+3. avoir sous la main les informations de sa société (N° de SIREN, SIRET, PACAGE,...), ses identifiants métiers (logins et mots de passe) ainsi qu'un inventaire récent des équipements, stocks et autres bâtiments de son exploitation.
 
 ## Conventions du tutoriel
 
