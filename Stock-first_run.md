@@ -1,8 +1,8 @@
 Après avoir transcris vos données de base, nous allons centraliser les informations concernant vos stocks.
 
-## Ajout manuel
+## A. Ajout manuel
 
-### création des stocks de matières
+### 1. création des stocks de matières
 
 Afin de pouvoir utiliser vos produits, il faut les enregistrer dans Ekylibre via un tableur.
 
@@ -27,7 +27,7 @@ prix unitaire | Prix pour une unité de population
 
 * Sauvegarder votre fichier dans le répertoire `alamano`.
 
-### création des équipements
+### 2. création des équipements
 
 Afin de pouvoir utiliser vos outils, il faut les enregistrer dans Ekylibre via un tableur.
 
