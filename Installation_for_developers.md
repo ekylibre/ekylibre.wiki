@@ -1,5 +1,3 @@
-## Introduction
-
 This a short explanation on installation steps for developers:
 
 ### 1. General
@@ -20,38 +18,56 @@ This a short explanation on installation steps for developers:
 ```
 
     Or in one line:  
-      wget http://download.osgeo.org/geos/geos-3.4.2.tar.bz2 && tar xjvf geos-3.4.2.tar.bz2 && cd geos-3.4.2 && ./configure && make && sudo make install
+     ` wget http://download.osgeo.org/geos/geos-3.4.2.tar.bz2 && tar xjvf geos-3.4.2.tar.bz2 && cd geos-3.4.2 && ./configure && make && sudo make install`
+
   * Download and install Proj4 (≥ 4.8) from http://trac.osgeo.org/proj:
+
+```cmd
       wget http://download.osgeo.org/proj/proj-4.8.0.tar.gz
       tar xzvf proj-4.8.0.tar.gz
       cd proj-4.8.0
       ./configure
       make
       sudo make install
+```
+
     Or in one line:
-      wget http://download.osgeo.org/proj/proj-4.8.0.tar.gz && tar xzvf proj-4.8.0.tar.gz && cd proj-4.8.0 && ./configure && make && sudo make install
+      `wget http://download.osgeo.org/proj/proj-4.8.0.tar.gz && tar xzvf proj-4.8.0.tar.gz && cd proj-4.8.0 && ./configure && make && sudo make install`
+
   * Download and install PostGIS (≥= 2.1) from http://postgis.net:
+
+```cmd
       wget http://download.osgeo.org/postgis/source/postgis-2.1.0.tar.gz
       tar xzvf postgis-2.1.0.tar.gz
       cd postgis-2.1.0
       ./configure
       make
       sudo make install
+```
+
     Or in one line:  
-      wget http://download.osgeo.org/postgis/source/postgis-2.1.0.tar.gz && tar xzvf postgis-2.1.0.tar.gz && cd postgis-2.1.0 && ./configure && make && sudo make install
-* Install Ruby 1.9.3 or later. If your distribution isn't up-to-date, see {RVM}[https://rvm.io] or {RBenv}[https://github.com/sstephenson/rbenv] to install the good version, else:
-    sudo apt-get install ruby1.9.1 ruby1.9.1-dev
+      `wget http://download.osgeo.org/postgis/source/postgis-2.1.0.tar.gz && tar xzvf postgis-2.1.0.tar.gz && cd postgis-2.1.0 && ./configure && make && sudo make install`
+
+* Install Ruby 1.9.3 or later. If your distribution isn't up-to-date, see [RVM]([https://rvm.io) or [RBenv](https://github.com/sstephenson/rbenv) to install the good version, else:
+   ` sudo apt-get install ruby1.9.1 ruby1.9.1-dev`
   Or compile it from source. In one line:
-    wget ftp://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p247.tar.gz && tar xzvf ruby-2.0.0-p247.tar.gz && cd ruby-2.0.0-p247 && ./configure && make && sudo make install
+    `wget ftp://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p353.tar.gz && tar xzvf ruby-2.0.0-p353.tar.gz && cd ruby-2.0.0-p353 && ./configure && make && sudo make install`
+
 * Configure a normal user for DB and an admin user for PostgreSQL which can add PostGIS extension and updates config/database.yml
+
 * Install bundler with rubygems:
-    gem install bundler
+    `gem install bundler`
+
 * Move to Ekylibre directory root and install gems with bundler:
-    JAVA_HOME=/usr/lib/jvm/java-7-openjdk NOKOGIRI_USE_SYSTEM_LIBRARIES=1 bundle install
+    `JAVA_HOME=/usr/lib/jvm/java-7-openjdk NOKOGIRI_USE_SYSTEM_LIBRARIES=1 bundle install`
+
 * Create and migrate database:
-    rake db:create db:migrate
+    `rake db:create db:migrate`
+
 * Optionally, it's possible to load anonymized data of a real (french polycultural-cattling) farm :
-    rake first_run max=50
+    `rake first_run max=50`
+
 * Launch server:
-    rails server
+    `rails server`
+
 * Open your web browser and go to http://localhost:3000!
