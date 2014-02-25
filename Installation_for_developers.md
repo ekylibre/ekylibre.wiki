@@ -31,7 +31,6 @@ Or in one line:
       sudo make install
 ```
 Or in one line:
-
       `wget http://download.osgeo.org/proj/proj-4.8.0.tar.gz && tar xzvf proj-4.8.0.tar.gz && cd proj-4.8.0 && ./configure && make && sudo make install`
 
   * Download and install PostGIS (≥= 2.1) from http://postgis.net:
@@ -45,17 +44,14 @@ Or in one line:
       sudo make install
 ```
 Or in one line:
-  
       `wget http://download.osgeo.org/postgis/source/postgis-2.1.0.tar.gz && tar xzvf postgis-2.1.0.tar.gz && cd postgis-2.1.0 && ./configure && make && sudo make install`
 
 ### 2. Ruby
 
 * Install Ruby 1.9.3 or later. If your distribution isn't up-to-date, see [RVM]([https://rvm.io) or [RBenv](https://github.com/sstephenson/rbenv) to install the good version, else:
-
    ` sudo apt-get install ruby1.9.1 ruby1.9.1-dev`
 
 Or compile it from source. In one line:
-
     `wget ftp://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p353.tar.gz && tar xzvf ruby-2.0.0-p353.tar.gz && cd ruby-2.0.0-p353 && ./configure && make && sudo make install`
 
 ### 3. Configuration
