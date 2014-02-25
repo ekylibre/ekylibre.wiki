@@ -19,6 +19,7 @@ Vous pouvez vous aider de l'[EXEMPLE](https://github.com/ekylibre/ekylibre/tree/
 Il faut ensuite créer un fichier de correspondance entre vos contours de zones et leur informations.
 
 La colonne `Shape Number` permet de mentionner la shape qui correspond à la parcelle concernée.
+
 Nom | Définition
 --- | ---
 Name | Nom de la zone
