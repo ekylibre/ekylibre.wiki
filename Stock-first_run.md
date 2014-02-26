@@ -52,3 +52,6 @@ indicateur de prix | indicateur d'unité de prix (les indicateurs disponibles so
 * Récupérer l'[EXEMPLE](https://github.com/ekylibre/ekylibre/blob/master/db/first_runs/demo/alamano/equipments.csv) et modifier le à votre guise.
 
 * Sauvegarder votre fichier dans le répertoire `alamano`.
+
+***
+Retour au [[sommaire|First run n1]].

@@ -17,3 +17,6 @@ Le but est de construire une arborescence de fichiers qui seront ensuite import�
 * Etape 2 : Créer un sous-dossier "alamano" (ex : gaecjoulin/alamano)
 
 Ce dossier va servir à stocker toutes vos données personnalisées ( tableur,...)
+
+***
+Retour au [[sommaire|First run n1]].
