@@ -10,6 +10,8 @@ Si vous avez déjà télédéclaré vos productions, il vous suffit de vous conn
 
 * Dézipper vos fichiers dans le répertoire `telepac`.
 
+>> Dans ce cas, les activités, les productions et l'assolement sont créées automatiquement.
+
 ## B. sans Telepac
 
 ### 1. création des parcelles
@@ -48,6 +50,9 @@ Description | Zone libre
 * Sauvegarder votre fichiers dans le répertoire `alamano`.
 
 >> votre fichier doit s'appeller `cultivable_zones.csv` et doit garder ses colonnes de bases
+
+>> Dans ce cas, les activités et les productions ne sont pas créées automatiquement.
+[[créer ses activités, son assolement et ses productions|Activite first_run]].
 
 ***
 Retour au [[sommaire|First run n1]].
