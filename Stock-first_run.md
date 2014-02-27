@@ -21,7 +21,9 @@ nom du propriétaire | Propriétaire
 notes | description
 prix unitaire | Prix pour une unité de population
 
->> votre fichier doit s'appeller `matters.csv` et doit garder ses colonnes de bases
+>> votre fichier doit s'appeller `matters.csv` et doit garder ses colonnes de bases.
+
+>> Vous pouvez sauter des lignes pour plus de clarté, les lignes qui possède leur première colonne vide ne sont pas prise en compte dans le processus d'import.
 
 * Récupérer l'[EXEMPLE](https://github.com/ekylibre/ekylibre/blob/master/db/first_runs/demo/alamano/matters.csv) et modifier le à votre guise.
 
@@ -47,7 +49,9 @@ indicateurs | Couple clef/valeur séparé par ; (les indicateurs disponibles son
 prix unitaire | Prix pour une unité d'indicateur de prix
 indicateur de prix | indicateur d'unité de prix (les indicateurs disponibles sont visibles dans la _nomenclature_ )
 
->> votre fichier doit s'appeller `equipments.csv` et doit garder ses colonnes de bases
+>> votre fichier doit s'appeller `equipments.csv` et doit garder ses colonnes de bases.
+
+>> Vous pouvez sauter des lignes pour plus de clarté, les lignes qui possède leur première colonne vide ne sont pas prise en compte dans le processus d'import.
 
 * Récupérer l'[EXEMPLE](https://github.com/ekylibre/ekylibre/blob/master/db/first_runs/demo/alamano/equipments.csv) et modifier le à votre guise.
 
