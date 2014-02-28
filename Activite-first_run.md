@@ -8,18 +8,19 @@ Afin de pouvoir utiliser les interventions correctement, il faut paramétrer dan
 
 Nom                 | Définition
 ---                 | ---
-**Nom**             | Nom de votre produit
-**Variant**         | Code du type d'objet dans la [nomenclature](http://open-nomenclature.org/nomenclatures/product_nature_variants) (Blé, Paille, Vin...)
-Code emplacement    | Numéro de travail de l'objet dans lequel se trouve l'objet courant (LP00 = Mon objet est dans l'objet qui porte le code LP00)
-**Né le**           | Date de naissance/production
-Variété             | Code de la variété dans la nomenclature.
-Dérivé de           | Code de la variété de **dérivation** dans la nomenclature. Exemple : Pour le *lait de vache*, la variété de dérivation est **vache**.
-Propriétaire        | Nom du propriétaire
-**Indicateurs**     | Couple clef/valeur séparés par des point-virgules ";" (les indicateurs disponibles sont visibles dans la nomenclature) il faut au moins la présence de l'indicateur _population_
-Notes               | Description
-Prix unitaire       | Prix pour une unité de population
+**code_activite**   | Code du type d'activité dans la [nomenclature](http://open-nomenclature.org/nomenclatures/production_natures)
+nom activité       | Nom personnalisé de votre activité (prend celui de la nomenclature autrement)
+**code variant support**    | Code du type de produit dans la [nomenclature](http://open-nomenclature.org/nomenclatures/product_nature_variants)
 
-> Votre fichier doit s’appeler `matters.csv` et doit garder ces colonnes dans l'ordre. Les colonnes suivantes ne seront pas prise en compte.
+type_activite       | Type d'activité (taper auxiliary pour une activité secondaire)
+**campagne**     | Campagne de production (année de récolte pour les productions végétales)
+code support        | Code du produit support de la production (code de la parcelle si production végétale, code d'un groupe d'animaux si production animale)
+**date début**  | Date de début de la période de production au format AAAA-MM-JJ
+**date fin**  | Date de fin de la période de production au format AAAA-MM-JJ
+Indicateurs de rendement pour une production végétale | Couple clef/valeur séparés par des point-virgules ";" voir [nomenclature des indicateurs](http://open-nomenclature.org/nomenclatures/indicators) et [nomenclature des unités de mesure](http://open-nomenclature.org/nomenclatures/units)
+Indicateurs d'une production    | Couple clef/valeur séparés par des point-virgules ";" voir [nomenclature des indicateurs](http://open-nomenclature.org/nomenclatures/indicators) et [nomenclature des unités de mesure](http://open-nomenclature.org/nomenclatures/units)
+
+> Votre fichier doit s’appeler `activities.csv` et doit garder ces colonnes dans l'ordre. Les lignes dont les premières colonnes sont vides ne seront pas prisent en compte.
 
 * Récupérez l'[exemple](https://github.com/ekylibre/ekylibre/blob/master/db/first_runs/demo/alamano/activities.csv) et modifiez le à votre guise.
 
