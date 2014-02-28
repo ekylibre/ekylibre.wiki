@@ -1,35 +1,36 @@
-Après avoir transcris vos données de base, nous allons centraliser les informations concernant vos stocks.
+Après avoir transcrit vos données de base, nous allons centraliser les informations concernant vos stocks.
 
 ## A. Ajout manuel
 
-### 1. création des stocks de matières
+### 1. Création des stocks de matières
 
-Afin de pouvoir utiliser vos produits, il faut les enregistrer dans Ekylibre via un tableur.
+Afin de pouvoir utiliser vos produits, il faut les enregistrer dans **Ekylibre** via un tableur.
 
-le renseignement des colonnes **obligatoires** est en gras
+Les colonnes à renseigner **obligatoirement** sont en gras.
 
-Nom | Définition
---- | ---
-**nom** | Nom de votre produit
-**variant_nomen** | Code du type d'objet dans la [nomenclature](http://open-nomenclature.org/nomenclatures/product_nature_variants) (Blé, Paille, Vin...)
-code place | Numéro de travail de l'objet dans lequel se trouve l'objet courant (LP00 = Mon objet est dans l'objet qui porte le code LP00)
-**date naissance** | Date de naissance
-variété | Code de la variété dans la [nomenclature](http://open-nomenclature.org/nomenclatures/varieties).
-derivé | Code du dérivé de la variété dans la [nomenclature](http://open-nomenclature.org/nomenclatures/varieties).
-nom du propriétaire | Propriétaire
-**indicateurs** | Couple clef/valeur séparé par ; (les indicateurs disponibles sont visibles dans la [nomenclature](http://open-nomenclature.org/nomenclatures/indicators) ) il faut au moins la présence de l'indicateur population
-notes | description
-prix unitaire | Prix pour une unité de population
 
->> votre fichier doit s'appeller `matters.csv` et doit garder ses colonnes de bases.
+Nom                 | Définition
+---                 | ---
+**Nom**             | Nom de votre produit
+**Variant**         | Code du type d'objet dans la [nomenclature](http://open-nomenclature.org/nomenclatures/product_nature_variants) (Blé, Paille, Vin...)
+Code emplacement    | Numéro de travail de l'objet dans lequel se trouve l'objet courant (LP00 = Mon objet est dans l'objet qui porte le code LP00)
+**Né le**           | Date de naissance/production
+Variété             | Code de la variété dans la nomenclature.
+Dérivé de           | Code de la variété de **dérivation** dans la nomenclature. Exemple : Pour le *lait de vache*, la variété de dérivation est **vache**.
+Propriétaire        | Nom du propriétaire
+**Indicateurs**     | Couple clef/valeur séparés par des point-virgules ";" (les indicateurs disponibles sont visibles dans la nomenclature) il faut au moins la présence de l'indicateur _population_
+Notes               | Description
+Prix unitaire       | Prix pour une unité de population
 
->> Vous pouvez sauter des lignes pour plus de clarté, les lignes qui possède leur première colonne vide ne sont pas prise en compte dans le processus d'import.
+> votre fichier doit s’appeler `matters.csv` et doit garder ses colonnes de bases.
 
-* Récupérer l'[EXEMPLE](https://github.com/ekylibre/ekylibre/blob/master/db/first_runs/demo/alamano/matters.csv) et modifier le à votre guise.
+> Vous pouvez sauter des lignes pour plus de clarté, les lignes qui possèdent leur première cellule vide ne sont pas prise en compte dans le processus d'import.
 
-* Sauvegarder votre fichier dans le répertoire `alamano`.
+* Récupérez l'[exemple](https://github.com/ekylibre/ekylibre/blob/master/db/first_runs/demo/alamano/matters.csv) et modifiez-le à votre guise.
 
-### 2. création des équipements
+* Sauvegardez votre fichier dans le répertoire `alamano`.
+
+### 2. Création des équipements
 
 Afin de pouvoir utiliser vos outils, il faut les enregistrer dans Ekylibre via un tableur.
 
@@ -49,13 +50,13 @@ indicateurs | Couple clef/valeur séparé par ; (les indicateurs disponibles son
 prix unitaire | Prix pour une unité d'indicateur de prix
 indicateur de prix | indicateur d'unité de prix (les indicateurs disponibles sont visibles dans la [nomenclature](http://open-nomenclature.org/nomenclatures/indicators) )
 
->> votre fichier doit s'appeller `equipments.csv` et doit garder ses colonnes de bases.
+>> Votre fichier doit s’appeler `equipments.csv` et doit garder ses colonnes de bases.
 
 >> Vous pouvez sauter des lignes pour plus de clarté, les lignes qui possède leur première colonne vide ne sont pas prise en compte dans le processus d'import.
 
-* Récupérer l'[EXEMPLE](https://github.com/ekylibre/ekylibre/blob/master/db/first_runs/demo/alamano/equipments.csv) et modifier le à votre guise.
+* Récupérez l'[exemple](https://github.com/ekylibre/ekylibre/blob/master/db/first_runs/demo/alamano/equipments.csv) et modifiez-le à votre guise.
 
-* Sauvegarder votre fichier dans le répertoire `alamano`.
+* Sauvegardez votre fichier dans le répertoire `alamano`.
 
 ***
-Retour au [[sommaire|First run n1]] ou allez à [[Etape Lancement|Lancement first_run]]
+Retour au [[sommaire|First run n1]] ou allez à l'étape [[Lancement|Lancement first_run]]
