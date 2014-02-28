@@ -11,13 +11,13 @@ le renseignement des colonnes **obligatoires** est en gras
 Nom | Définition
 --- | ---
 **nom** | Nom de votre produit
-**variant_nomen** | Code du type d'objet dans la _nomenclature_ (Blé, Paille, Vin...)
+**variant_nomen** | Code du type d'objet dans la [nomenclature](http://open-nomenclature.org/nomenclatures/product_nature_variants) (Blé, Paille, Vin...)
 code place | Numéro de travail de l'objet dans lequel se trouve l'objet courant (LP00 = Mon objet est dans l'objet qui porte le code LP00)
 **date naissance** | Date de naissance
-variété | Code de la variété dans la _nomenclature_.
-derivé | Code du dérivé de la variété dans la _nomenclature_.
+variété | Code de la variété dans la [nomenclature](http://open-nomenclature.org/nomenclatures/varieties).
+derivé | Code du dérivé de la variété dans la [nomenclature](http://open-nomenclature.org/nomenclatures/varieties).
 nom du propriétaire | Propriétaire
-**indicateurs** | Couple clef/valeur séparé par ; (les indicateurs disponibles sont visibles dans la _nomenclature_ ) il faut au moins la présence de l'indicateur population
+**indicateurs** | Couple clef/valeur séparé par ; (les indicateurs disponibles sont visibles dans la [nomenclature](http://open-nomenclature.org/nomenclatures/indicators) ) il faut au moins la présence de l'indicateur population
 notes | description
 prix unitaire | Prix pour une unité de population
 
@@ -38,16 +38,16 @@ le renseignement des colonnes **obligatoires** est en gras
 Nom | Définition
 --- | ---
 **nom** | Nom de votre outil
-**variant_nomen** | Code du type d'objet dans la _nomenclature_ (Tracteur, Charrue, ...)
+**variant_nomen** | Code du type d'objet dans la [nomenclature](http://open-nomenclature.org/nomenclatures/product_nature_variants) (Tracteur, Charrue, ...)
 code | Numéro de travail
 code place | Numéro de travail de l'objet dans lequel se trouve l'objet courant (LP00 = Mon objet est dans l'objet qui porte le code LP00)
 **date naissance** | Date de naissance
 marque | Marque de l'équipement
 modèle | Modèle de l'équipement
 nom du propriétaire | Propriétaire
-indicateurs | Couple clef/valeur séparé par ; (les indicateurs disponibles sont visibles dans la _nomenclature_ )
+indicateurs | Couple clef/valeur séparé par ; (les indicateurs disponibles sont visibles dans la [nomenclature](http://open-nomenclature.org/nomenclatures/indicators) )
 prix unitaire | Prix pour une unité d'indicateur de prix
-indicateur de prix | indicateur d'unité de prix (les indicateurs disponibles sont visibles dans la _nomenclature_ )
+indicateur de prix | indicateur d'unité de prix (les indicateurs disponibles sont visibles dans la [nomenclature](http://open-nomenclature.org/nomenclatures/indicators) )
 
 >> votre fichier doit s'appeller `equipments.csv` et doit garder ses colonnes de bases.
 
