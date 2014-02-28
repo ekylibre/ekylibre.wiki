@@ -18,4 +18,4 @@ Le but est de construire une arborescence de fichiers qui seront ensuite import�
 Ce dossier va servir à stocker toutes vos données personnalisées (tableur...)
 
 ***
-Retour au [[sommaire|First run n1]] ou allez à [[Etape Base|Base first_run]]
+Retour au [[sommaire|First run n1]] ou allez à [[étape base|Base first_run]].
