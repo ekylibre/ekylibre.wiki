@@ -20,6 +20,7 @@ Si vous souhaitez les faire, vous pouvez utiliser [QGIS](http://www.qgis.org/fr/
 * Dessinez vos parcelles avec [QGIS](http://www.qgis.org/fr/site/) en prenant soin de créer un attribut 'number' qui représentera votre clef d'identification avec votre fichier de correspondance.
 
 > Le SRID de votre couche doit être en 4326 ([WGS84](http://fr.wikipedia.org/wiki/WGS_84)) et votre fichier doit s'appeler `cultivable_zones.shp`.
+
 > Nous vous conseillons d'ajouter un fond de carte de type "satellite" pour vous aider.
 
 * Sauvegardez vos fichiers dans le répertoire `alamano/zones`.
