@@ -1,4 +1,3 @@
-
 ## Données de base
 
 Avant toute chose, Ekylibre doit connaître certaines informations de base.
@@ -8,7 +7,9 @@ Ces informations sont stockés dans un fichier au format [YAML](http://fr.wikipe
 
 * ouvrer ce fichier et personnaliser le selon votre cas.
 
-Attention à bien respecter les indentations
+>> Attention à bien respecter les indentations
+
+>> La liste des codes ou des references sont visibles sur le projet [open-nomenclature.org](http://open-nomenclature.org)
 
 ```ruby
 currency: EUR 							#code monnaie
