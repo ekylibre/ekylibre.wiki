@@ -21,8 +21,8 @@ rake first_run folder=gaecjoulin
 
 Vous devez compresser votre dossier avec un outil comme [7-zip](http://www.7-zip.org/) par exemple et le transmettre par mail à l'adresse suivante: first-run@ekylibre.org.
 
-***
-Retour au [[sommaire|First run n1]].
-
 ### Validation
 Vos données seront vérifiées en vue de l'import. Un fois importées, nous vous enverrons un lien pour accéder à votre application avec vos données.
+
+***
+Retour au [[sommaire|First run n1]].
