@@ -1,17 +1,16 @@
 ## Données de base
 
-Avant toute chose, Ekylibre doit connaître certaines informations de base.
-Ces informations sont stockés dans un fichier au format [YAML](http://fr.wikipedia.org/wiki/YAML)
+Avant toute chose, **Ekylibre** doit connaître certaines informations de base.
+Ces informations sont stockés dans un fichier au format [YAML](http://fr.wikipedia.org/wiki/YAML).
 
-* à la racine de votre dossier , créer un fichier `manifest.yml` ou bien récupérer celui qui est sur le [dépôt](https://raw.github.com/ekylibre/ekylibre/master/db/first_runs/demo/manifest.yml).
+* à la racine de votre dossier, créer un fichier `manifest.yml` ou bien récupérer celui qui est sur le [dépôt](https://raw.github.com/ekylibre/ekylibre/master/db/first_runs/demo/manifest.yml).
+* ouvrez ce fichier et personnaliser le selon votre cas.
 
-* ouvrer ce fichier et personnaliser le selon votre cas.
+> Attention à bien respecter les indentations
 
->> Attention à bien respecter les indentations
+> La liste des codes ou des références sont visibles sur le projet [open-nomenclature.org](http://open-nomenclature.org)
 
->> La liste des codes ou des references sont visibles sur le projet [open-nomenclature.org](http://open-nomenclature.org)
-
-```ruby
+```yaml
 currency: EUR 							#code monnaie
 country: fr 							#code pays
 language: fra 							#code langue
@@ -87,7 +86,7 @@ identifiers:							#identifiants
   cattling_number: FR17387001
 ```
 
-ce fichier doit ensuite se trouver à la racine de votre dossier comme on peut le voir [içi](https://github.com/ekylibre/ekylibre/tree/master/db/first_runs/demo)
+Ce fichier doit ensuite se trouver à la racine de votre dossier comme on peut le voir [ici](https://github.com/ekylibre/ekylibre/tree/master/db/first_runs/demo).
 
 ***
-Retour au [[sommaire|First run n1]] ou allez à [[Etape Parcellaire|Parcellaire first_run]]
+Retour au [[sommaire|First run n1]] ou allez à [[étape parcellaire|Parcellaire first_run]]
