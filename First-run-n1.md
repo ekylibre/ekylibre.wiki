@@ -2,27 +2,27 @@
 
 ## À propos
 
-Ce tutoriel est destiné aux personnes non informaticiennes mais ayant des connaissances minimales en informatiques sur les fichiers et les données rencontrées dans le monde agricole.
-Les outils utilisés sont censés être simples et les méthodes pédagogiques.Si ce n'était malheureusement pas votre perception, merci de me faire un retour en ce sens [@ionosphere](mailto:ionosphere.consulting@gmail.com).
+Ce tutoriel est destiné aux personnes non informaticiennes mais ayant des connaissances minimales en informatique sur les fichiers et les données rencontrées dans le monde agricole.
+Les outils utilisés sont censés être simples et les méthodes pédagogiques. Si ce n'était malheureusement pas votre perception, merci de me faire un retour en ce sens [@ionosphere](mailto:ionosphere.consulting@gmail.com).
 Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.net/projects/markdown/syntax).
 
 ## Objectifs
 
-* Comprendre l'aborescence des dossiers et le nommage des fichiers
-* Etre capable de récupérer ses données provenant de diverses sources et via divers moyens
-* Lancer le first_run
+* Comprendre l'arborescence des dossiers et le nommage des fichiers
+* Être capable de récupérer ses données provenant de diverses sources et via divers moyens
+* Lancer le *first_run*
 
 ## Pré-requis
 
-1. une adresse email *propre*
-2. des outils de bureautique classique [Libre Office](https://fr.libreoffice.org/)
-3. avoir sous la main les informations de sa société (N° de SIREN, SIRET, PACAGE,...), ses identifiants métiers (logins et mots de passe) ainsi qu'un inventaire récent des équipements, stocks et autres bâtiments de son exploitation.
+1. une adresse e-mail *propre*
+2. des outils de bureautique classique [Libre Office](https://fr.libreoffice.org)
+3. avoir sous la main les informations de sa société (N° de SIREN, SIRET, PACAGE,...), ses identifiants métiers (noms d'utilisateur et mots de passe) ainsi qu'un inventaire récent des équipements, stocks et autres bâtiments de son exploitation.
 
 ## Conventions du tutoriel
 
 * Action à faire
 
->> Informations à retenir
+> Informations à retenir
 
 ## Programme
 
@@ -39,7 +39,7 @@ Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.n
 ### Fin ‒ [[ Validation et lancement | Lancement first_run ]] 5 min
 
 **Validation**
-Construiser votre dossier de first_run, zipper-le , puis envoyer un mail à un des _Ekylibristes_ ci-dessous pour validation.
+Construisez votre dossier de first_run, zippez-le , puis envoyer-le par mail à un des _Ekylibristes_ ci-dessous pour validation via l'adresse e-mail first-run@ekylibre.org.
 ***
 
 ### Liste des _Ekylibristes_ (MAJ du 19/02/2014)
