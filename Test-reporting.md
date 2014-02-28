@@ -42,7 +42,6 @@ pour la [version 1.0](https://ekylibre.org/forum/forumdisplay.php?fid=18)
 
 ## Liens utiles
 
-[Forum](https://ekylibre.org/forum/)
-
-[Email pour le reporting des tests](mailto:test@ekylibre.org)
+* [Forum](https://ekylibre.org/forum/)
+* [Email pour le reporting des tests](mailto:test@ekylibre.org)
 
