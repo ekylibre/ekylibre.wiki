@@ -1,6 +1,6 @@
 ## Test
 
-Dès que votre _first_run_ a été réalisé, vous avez la possibilité d'accéder à votre instance de test.
+Dès que votre *first_run* a été réalisé, vous avez la possibilité d'accéder à votre instance de test.
 
 Les identifiants de connexion sont ceux que vous avez mentionné lors du [[paramétrage de votre instance|Base first_run]].
 
