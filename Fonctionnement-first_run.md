@@ -6,9 +6,9 @@ Ce concept a été mis en place pour palier à la complexité connu des ERP qui 
 
 Plusieurs cas peuvent se présenter :
 
-> la source de vos données est connue (coopérative, télépac...), les données seront récupérées puis déposées dans un dossier au nom de la source.
+> La source de vos données est connue (coopérative, télépac...), les données seront récupérées puis déposées dans un dossier au nom de la source.
   
-> la source de vos données est inconnue ou non normalisée, les données seront saisies dans un tableur puis déposées dans un dossier du répertoire `alamano`.
+> La source de vos données est inconnue ou non normalisée, les données seront saisies dans un tableur puis déposées dans un dossier du répertoire `alamano`.
 
 Le but est de construire une arborescence de fichiers qui seront ensuite importés par Ekylibre.
 
