@@ -88,5 +88,11 @@ identifiers:                                     # Identifiants
 
 Ce fichier doit ensuite se trouver à la racine de votre dossier comme on peut le voir [ici](https://github.com/ekylibre/ekylibre/tree/master/db/first_runs/demo).
 
+### Dossier
+À ce stade, votre dossier doit être structuré comme ci-dessous :
+* gaecjoulin/
+  * alamano/
+  * manifest.yml
+
 ***
 Retour au [[sommaire|First run n1]] ou allez à l'étape [[Parcellaire|Parcellaire first_run]].
