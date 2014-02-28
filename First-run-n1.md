@@ -25,16 +25,10 @@ Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.n
 > Informations à retenir
 
 ## Programme
-
-### Partie 1 ‒ [[ Fonctionnement et Arborescence | Fonctionnement first_run]] 5 min
-
-### Partie 2 ‒ [[ Informations de base | Base first_run]] 10 min
-
-### Partie 3 ‒ [[ Parcellaire | Parcellaire first_run]] 10 à 60 min
-
-### Partie 4 ‒ [[ Zone, Bâtiment... | Zone first_run]] 10 à 60 min
-
-### Partie 5 ‒ [[ Stock | Stock first_run]] 10 à 20 min
-
-### Fin ‒ [[ Validation et lancement | Lancement first_run ]] 5 min
+1. [[ Fonctionnement et arborescence | Fonctionnement first_run]] 5 min
+2. [[ Informations de base | Base first_run]] 10 min
+3. [[ Parcellaire | Parcellaire first_run]] 10 à 60 min
+4. [[ Zone, bâtiment... | Zone first_run]] 10 à 60 min
+5. [[ Stock | Stock first_run]] 10 à 20 min
+6. [[ Validation et lancement | Lancement first_run ]] 5 min
 
