@@ -38,11 +38,11 @@ En plus du niveau de base,
 
 ## Liens utiles
 
-[Email pour l'envoi du first_run](first_run@ekylibre.org)
+[Email pour l'envoi du first_run](mailto:first_run@ekylibre.org)
 
 [Forum](https://ekylibre.org/forum/)
 
-[Email pour le reporting des tests](test@ekylibre.org)
+[Email pour le reporting des tests](mailto:test@ekylibre.org)
 
 [Chaine YouTube Ekylibre](http://www.youtube.com/channel/UC_yYJGkq-aqC-So8DlXtM5g)
 
