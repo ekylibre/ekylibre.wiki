@@ -20,7 +20,7 @@ Les bugs ou remarques **identifiés clairement** doivent être remontés par **e
 
 Le message doit contenir, au minimum :
 
-titre | description
+Titre | Description
 --- | ---
 Le type du ticket | BUG / AMELIORATION
 La description du ticket | Texte libre expliquant le pourquoi du comment.
