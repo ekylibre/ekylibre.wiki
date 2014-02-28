@@ -14,6 +14,8 @@
 
 #### pour nos contributeurs
 
+* [[Devenir testeur | Devenir testeur ekylibre]]
+
 * [[Une semaine en Ekylibre]] _(ou encore [[Ekylibre en une semaine|Une semaine en Ekylibre]])_
 
 * [[Installation d'un poste pour le developpement ENG | Installation_for_developers]]
