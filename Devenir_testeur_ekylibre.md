@@ -30,11 +30,11 @@ En plus du niveau de base,
 
 ## Etapes
 
-### Partie 1 ‒ [Inscriptions sur la liste des testeurs](http://ekylibre.org/forum) 5 min (liste ouverte 2 mois avant chaque version)
+### Partie 1 ‒ [Inscriptions sur la liste des testeurs](http://ekylibre.org/forum) 5 minutes (liste ouverte 2 mois avant chaque version)
 
-### Partie 2 ‒ [[ Rassembler vos données et préparer le first_run | First run n1]] 4 Heures
+### Partie 2 ‒ [[ Rassembler vos données et préparer le first_run | First run n1]] 30 minutes minimum
 
-### Partie 3 ‒ [[ Test de l'application et reporting | Test reporting]] durant 1 mois à votre rythme
+### Partie 3 ‒ [[ Test de l'application et reporting | Test reporting]] pendant 1 mois à votre rythme
 
 ## Liens utiles
 
