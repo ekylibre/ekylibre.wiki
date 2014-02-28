@@ -58,4 +58,4 @@ indicateur de prix | indicateur d'unité de prix (les indicateurs disponibles so
 * Sauvegarder votre fichier dans le répertoire `alamano`.
 
 ***
-Retour au [[sommaire|First run n1]].
+Retour au [[sommaire|First run n1]] ou allez à [[Etape Lancement|Lancement first_run]
