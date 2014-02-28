@@ -26,6 +26,6 @@
 
 * [Présentation de la saisie d'une intervention d'amendement](http://www.youtube.com/watch?v=_NMZMo7FtAk)
 
-* [[First run n1]] _(ou encore [[Comment préparer le chargement de ses données|First run n1]])_
+* [[Comment préparer le chargement de ses données|First run n1]] (*First run*)
 
 Il s'agit du tutoriel de niveau 1 (import des informations de bases + parcellaires + stocks et équipements)
