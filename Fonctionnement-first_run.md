@@ -2,7 +2,7 @@
 
 Le *first_run* est une méthode qui est appelée pour charger des données existantes et les transcoder avant de les enregistrer dans la base de données.
 
-Ce concept a été mis en place pour palier à la complexité connu des ERP qui d'habitude, nécessite de longues journées de paramétrages et de saisies avant de pouvoir s'en servir.
+Ce concept a été mis en place pour palier à la complexité connu des ERP qui d'habitude, nécessitent de longues journées de paramétrage et de saisie avant de pouvoir s'en servir.
 
 2 cas peuvent se présenter :
 
@@ -11,8 +11,11 @@ Ce concept a été mis en place pour palier à la complexité connu des ERP qui 
 
 Le but est de construire une arborescence de fichiers qui seront ensuite importés dans **Ekylibre**.
 
-1. Créer un dossier du nom de votre structure ou équivalent (ex : gaecjoulin)
-2. Créer un sous-dossier "alamano" (ex : gaecjoulin/alamano)
+### Préparer son dossier
+Pour commencer voici les premières actions à entreprendre :
+
+* Créer un dossier du nom de votre structure ou équivalent (ex : gaecjoulin)
+* Créer un sous-dossier "alamano" (ex : gaecjoulin/alamano)
 
 Ce dossier va servir à stocker toutes vos données personnalisées (tableurs...).
 
