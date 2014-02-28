@@ -11,7 +11,6 @@ Nom                 | Définition
 **code_activite**   | Code du type d'activité dans la [nomenclature](http://open-nomenclature.org/nomenclatures/production_natures)
 nom activité       | Nom personnalisé de votre activité (prend celui de la nomenclature autrement)
 **code variant support**    | Code du type de produit dans la [nomenclature](http://open-nomenclature.org/nomenclatures/product_nature_variants)
-
 type_activite       | Type d'activité (taper auxiliary pour une activité secondaire)
 **campagne**     | Campagne de production (année de récolte pour les productions végétales)
 code support        | Code du produit support de la production (code de la parcelle si production végétale, code d'un groupe d'animaux si production animale)
