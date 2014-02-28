@@ -7,11 +7,11 @@ Le first_run est une méthode qui est appelée pour charger les données de votr
 
 * options [ folder | max ]
   * folder : le nom du dossier racine
-  * max : fixe une limite pour chaque partie du first_run ( 50 enregistrements pour chaque )
+  * max : fixe une limite pour chaque partie du first_run (50 enregistrements pour chaque)
 
 ```cmd
 cd /../../ekylibre
-rake first_run folder=gaecjoulin max=50
+rake first_run folder=gaecjoulin
 ```
 
 **Validation**
