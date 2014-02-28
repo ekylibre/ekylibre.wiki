@@ -23,7 +23,7 @@ La colonne `Shape Number` permet de mentionner la shape qui correspond à la par
 Nom | Définition
 --- | ---
 Name | Nom de la zone
-Nature | Code du type d'objet dans la nomenclature (Parcelle, Installation...)
+Nature | Code du type d'objet dans la [nomenclature](http://open-nomenclature.org/nomenclatures/product_nature_variants) (Parcelle, Installation...)
 Code | Code d'identification de la forme dans le fichier `zones.shp`
 Code Place | Numéro de travail de l'objet dans lequel se trouve l'objet courant (LP00 = Mon bâtiment est dans la parcelle LP00)
 Description | Zone libre
