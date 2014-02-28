@@ -6,19 +6,19 @@ Ce tutoriel est destiné aux personnes non informaticiennes mais ayant des conna
 Les outils utilisés sont censés être simples et les méthodes pédagogiques. Si ce n'était malheureusement pas votre perception, merci de me faire un retour en ce sens [@ionosphere](mailto:ionosphere.consulting@gmail.com).
 Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.net/projects/markdown/syntax).
 
-## Objectifs
+### Objectifs
 
 * Comprendre l'arborescence des dossiers et le nommage des fichiers
 * Être capable de récupérer ses données provenant de diverses sources et via divers moyens
 * Lancer le *first_run*
 
-## Pré-requis
+### Pré-requis
 
 1. une adresse e-mail valide,
 2. des outils de bureautique classique comme [Libre Office](https://fr.libreoffice.org),
 3. avoir sous la main les informations de sa société (N° de SIREN, SIRET, PACAGE,...), ses identifiants métiers (noms d'utilisateur et mots de passe) ainsi qu'un inventaire récent des équipements, stocks et autres bâtiments de son exploitation.
 
-## Conventions du tutoriel
+### Conventions du tutoriel
 
 * Action à faire
 
