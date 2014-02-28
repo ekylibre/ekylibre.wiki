@@ -26,4 +26,3 @@ Retour au [[sommaire|First run n1]].
 
 ### Validation
 Vos données seront vérifiées en vue de l'import. Un fois importées, nous vous enverrons un lien pour accéder à votre application avec vos données.
-***
