@@ -36,4 +36,4 @@ Description | Zone libre
 >> vous devez commencer votre liste par les zones de bas niveau et terminer par les zones de haut niveau
 
 ***
-Retour au [[sommaire|First run n1]] ou allez à [[Etape Stock|Stock run n1]]
+Retour au [[sommaire|First run n1]] ou allez à [[Etape Stock|Stock first_run]]
