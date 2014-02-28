@@ -8,7 +8,7 @@ Si vous avez déjà télédéclaré vos productions, il vous suffit de vous conn
 * Récupérez vos fichiers au format zippé depuis le site de [telepac](https://www3.telepac.agriculture.gouv.fr).
 * Dézipper vos fichiers dans le répertoire `telepac`.
 
->> Dans ce cas, les activités, les productions et l'assolement sont créées automatiquement.
+> Dans ce cas, les activités, les productions et l'assolement sont créées automatiquement.
 
 ## B. Sans TéléPAC
 
@@ -19,8 +19,8 @@ Si vous souhaitez les faire, vous pouvez utiliser [QGIS](http://www.qgis.org/fr/
 
 * Dessinez vos parcelles avec [QGIS](http://www.qgis.org/fr/site/) en prenant soin de créer un attribut 'number' qui représentera votre clef d'identification avec votre fichier de correspondance.
 
->> Le SRID de votre couche doit être en 4326 ([WGS84](http://fr.wikipedia.org/wiki/WGS_84)) et votre fichier doit s'appeler `cultivable_zones.shp`.
->> Nous vous conseillons d'ajouter un fond de carte de type "satellite" pour vous aider.
+> Le SRID de votre couche doit être en 4326 ([WGS84](http://fr.wikipedia.org/wiki/WGS_84)) et votre fichier doit s'appeler `cultivable_zones.shp`.
+> Nous vous conseillons d'ajouter un fond de carte de type "satellite" pour vous aider.
 
 * Sauvegardez vos fichiers dans le répertoire `alamano/zones`.
 
