@@ -52,4 +52,4 @@ Description  | Zone libre
 [[créer vous-même|Activite first_run]] avec l'assolement et les productions.
 
 ***
-Retour au [[sommaire|First run n1]] ou allez à [[étape Zone|Zone first_run]].
+Retour au [[sommaire|First run n1]] ou allez à l'étape [[Zone|Zone first_run]].
