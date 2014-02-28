@@ -38,12 +38,3 @@ Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.n
 
 ### Fin ‒ [[ Validation et lancement | Lancement first_run ]] 5 min
 
-**Validation**
-Construisez votre dossier de first_run, zippez-le , puis envoyer-le par mail à un des _Ekylibristes_ ci-dessous pour validation via l'adresse e-mail first-run@ekylibre.org.
-***
-
-### Liste des _Ekylibristes_ (MAJ du 19/02/2014)
-
-* Brice TEXIER [@burisu](https://github.com/burisu)
-* David JOULIN [@ionosphere](https://github.com/ionosphere)
-
