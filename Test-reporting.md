@@ -1,4 +1,3 @@
-
 ## Test
 
 Dès que votre first_run a été réalisé, vous avez la possibilité d'accéder à votre instance de test.
@@ -15,7 +14,7 @@ Afin de faciliter le traitement des tickets et l'exploitation des résultats, no
 
 1 REMARQUE = 1 MAIL ou 1 SUJET SUR LE FORUM
 
-### [Ticket email](test@ekylibre.org)
+### [Ticket email](mailto:test@ekylibre.org)
 
 Les bugs ou remarques **identifiés clairement** doivent être remontés par **email**.
 
@@ -43,5 +42,5 @@ pour la [version 1.0](https://ekylibre.org/forum/forumdisplay.php?fid=18)
 
 [Forum](https://ekylibre.org/forum/)
 
-[Email pour le reporting des tests](test@ekylibre.org)
+[Email pour le reporting des tests](mailto:test@ekylibre.org)
 
