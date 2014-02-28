@@ -20,10 +20,12 @@ Les bugs ou remarques **identifiés clairement** doivent être remontés par **e
 
 Le message doit contenir, au minimum :
 
+titre | description
+--- | ---
 Le type du ticket | BUG / AMELIORATION
 La description du ticket | Texte libre expliquant le pourquoi du comment.
-Copie d'écran | en pièce jointe, réalisé avec la touche `imprécr` en haut à droite de votre clavier.
-URL | en faisant un copier/coller de la barre d'adresse de votre navigateur.
+Copie d'écran | Fichier image en pièce jointe, réalisé avec la touche `imprécr` en haut à droite de votre clavier.
+URL | url en faisant un copier/coller de la barre d'adresse de votre navigateur.
 
 ### [Forum](https://ekylibre.org/forum/)
 
