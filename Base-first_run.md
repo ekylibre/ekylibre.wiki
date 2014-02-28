@@ -8,7 +8,7 @@ Ces informations sont stockés dans un fichier au format [YAML](http://fr.wikipe
 
 > Attention à bien respecter les indentations
 
-> La liste des codes ou des références sont visibles sur le projet [open-nomenclature.org](http://open-nomenclature.org)
+> La liste des codes ou des références sont visibles sur le projet [open-nomenclature.org](http://open-nomenclature.org).
 
 ```yaml
 currency: EUR 							#code monnaie
