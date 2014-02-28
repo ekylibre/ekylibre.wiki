@@ -24,6 +24,6 @@ Vous devez compresser votre dossier avec un outil comme [7-zip](http://www.7-zip
 ***
 Retour au [[sommaire|First run n1]].
 
-**Validation**
+### Validation
 Vos données seront vérifiées en vue de l'import. Un fois importées, nous vous enverrons un lien pour accéder à votre application avec vos données.
 ***
