@@ -26,8 +26,7 @@ Si vous souhaitez les faire, vous pouvez utiliser [QGIS](http://www.qgis.org/fr/
 
 * Sauvegarder vos fichiers dans le répertoire `alamano/zones`.
 
-Vous pouvez vous aider de l'exemple ci-dessous
-EXEMPLE [içi](https://github.com/ekylibre/ekylibre/tree/master/db/first_runs/demo/alamano/zones)
+Vous pouvez vous aider de l'[EXEMPLE](https://github.com/ekylibre/ekylibre/tree/master/db/first_runs/demo/alamano/zones)
 
 ### 2. création du fichiers de correspondances
 
@@ -38,7 +37,7 @@ La colonne `Shape Number` permet de mentionner la shape qui correspond à la par
 Nom | Définition
 --- | ---
 Name | Nom de la parcelle
-Nature | Code du type d'objet dans la nomenclature (Parcelle, Zone cultivable...)
+Nature | Code du type d'objet dans la [nomenclature](http://open-nomenclature.org/nomenclatures/product_nature_variants) (Parcelle, Zone cultivable...)
 Code | Numéro de travail
 Shape Number | Code d'identification de la forme dans le fichier `cultivable_zones.shp`
 Ilot code | Code de l'ilôt
