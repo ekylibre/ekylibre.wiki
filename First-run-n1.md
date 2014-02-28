@@ -25,6 +25,8 @@ Ce tutoriel a été réalisé avec le langage [Markdown](http://daringfireball.n
 > Informations à retenir
 
 ## Programme
+Retrouvez ci-dessous les étapes vous permettant de préparer vos données à importer :
+
 1. [[ Fonctionnement et arborescence | Fonctionnement first_run]] ~ 5 min
 2. [[ Informations de base | Base first_run]] ~ 10 min
 3. [[ Parcellaire | Parcellaire first_run]] 10 à 60 min
