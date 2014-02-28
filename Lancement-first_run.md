@@ -14,9 +14,8 @@ cd /../../ekylibre
 rake first_run folder=gaecjoulin
 ```
 
-**Validation**
+### Validation
 À la fin de la commande, vous devez lancer votre serveur puis accéder à l'URL http://localhost:3000.
-***
 
 ## Lancement en mode SaaS / mode de test hébergé
 
