@@ -14,7 +14,7 @@
 
 #### pour nos contributeurs
 
-* [[Devenir testeur | Devenir testeur ekylibre]]
+* [[Devenir testeur | Devenir_testeur_ekylibre]]
 
 * [[Une semaine en Ekylibre]] _(ou encore [[Ekylibre en une semaine|Une semaine en Ekylibre]])_
 
