@@ -1,6 +1,6 @@
 ## 1. Installation des outils _Ruby & co_
 
-MAJ du 21/07/2013 sous Xubuntu 13.04 x64
+MAJ du 01/02/2014 sous Xubuntu 13.10 x64
 
 ### 1.a. Dépendances
 
