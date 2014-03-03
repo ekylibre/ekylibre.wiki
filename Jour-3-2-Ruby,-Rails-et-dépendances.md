@@ -6,7 +6,7 @@ MAJ du 21/07/2013 sous Xubuntu 13.04 x64
 
 Dans une console, tapez `sudo apt-get -y update` puis :
 ```
-sudo apt-get -y install build-essential wget zlib1g-dev libssl-dev libreadline-dev libyaml-dev libcurl4-openssl-dev curl git-core python-software-properties libxml2-dev libxslt-dev autoconf libc6-dev libncurses5-dev automake libtool bison nodejs ruby-dev openjdk-7-jdk tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa graphicsmagick pdftk libreoffice poppler-utils poppler-data ghostscript graphviz imagemagick qt4-default libqt4-dev libmagic1 libmagic-dev
+sudo apt-get install postgresql-9.1 postgresql-server-dev-9.1 libpq-dev libqtwebkit-dev libmagic-dev libxml2-dev libxslt1-dev libgdal1-dev libjson0-dev zlib1g-dev build-essential wget openjdk-7-jdk graphicsmagick tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa pdftk libreoffice poppler-utils poppler-data ghostscript
 ```
 
 Depuis la version 1.0, une machine virtuelle JAVA est nécessaire pour faire tourner l'application
@@ -22,12 +22,12 @@ NOKOGIRI_USE_SYSTEM_LIBRARIES=1
 
 ### 1.b. Base de données PostgreSQL
 
-Installation du serveur PostgreSQL et de l'application d'administration PgAdmin (accepter les paquets supplémentaires).
+Installation de l'application d'administration PgAdmin (accepter les paquets supplémentaires).
 ```
-sudo apt-get install postgresql-9.1 postgresql-server-dev-9.1 libpq-dev pgadmin3
+sudo apt-get install pgadmin3
 ```
 
-ne pas oublié de mettre un mot de passe à l'utilisateur postgres ou de créer un utilisateur ayant des droits d'admin (utile pour installer postgis)
+ne pas oublier de mettre un mot de passe à l'utilisateur postgres ou de créer un utilisateur ayant des droits d'admin (utile pour installer postgis)
 cf http://doc.ubuntu-fr.org/postgresql
 cf http://obroll.com/how-to-reset-postgres-password-in-postgresql-ubuntu-11-10-oneiric/
 
@@ -39,17 +39,7 @@ createuser -P <nom_utilisateur>
 
 ### 1.c. Extension Géospatiale Postgis
 
-#### Méthode 1 automatique
-
-```
-sudo apt-get install python-software-properties
-sudo apt-add-repository ppa:ubuntugis/ubuntugis-unstable
-sudo apt-get update
-sudo apt-get install libjson0 libjson0-dev
-sudo apt-get install postgis postgresql-9.1-postgis-2.1
-```
-
-#### Méthode 2 manuelle
+#### Méthode manuelle
 
 installer Geos (~> 3.4.2) depuis trac.osgeo.org/geos:
 ```
