@@ -98,7 +98,6 @@ sudo bundle install
 
 * Aller dans le répertoire `/home/ekydev/ekylibre/config` et copier le fichier `database.postgresl.yml` et le renommer en `database.yml` au même endroit.
 * Compléter votre fichier de liaison entre votre application et votre base de données (`config/database.yml`) comme ci-dessous.
-vérifier le chemin de postgis 'script_dir: /usr/share/postgresql/9.1/contrib/postgis-2.1'
 
 ```yml
 development:
