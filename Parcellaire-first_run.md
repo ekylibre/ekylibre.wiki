@@ -11,8 +11,6 @@ Si vous avez déjà télédéclaré vos productions, il vous suffit de vous conn
 * Dézipper vos fichiers dans le répertoire `telepac`.
 * renommer vos fichiers en parcelle.* et/ou ilot.*
 
-> Dans ce cas, les activités, les productions et l'assolement sont créées automatiquement.
-
 ### B. Sans récupération via TéléPAC
 
 Si vous souhaitez importer votre parcellaire automatiquement,il faut disposer du ou des fichiers _shape_ correspondants ou les faire vous-même.
