@@ -2,17 +2,20 @@ Après avoir transcrit vos données de base, nous allons centraliser les informa
 
 ## A. Avec TéléPAC
 
+### 1. Création des formes des parcelles
+
 Si vous avez déjà télédéclaré vos productions, il vous suffit de vous connecter à [télépac](https://www3.telepac.agriculture.gouv.fr) et récupérer vos îlots et/ou parcelles dans la partie "Exports Données" puis "Export îlots et parcelles (shape)".
 
 * Créer un dossier `telepac` à la racine de votre dossier. 
-* Récupérez vos fichiers au format zippé depuis le site de [telepac](https://www3.telepac.agriculture.gouv.fr).
+* Récupérez vos fichiers parcelles et/ou ilôts au format zippé depuis le site de [telepac](https://www3.telepac.agriculture.gouv.fr).
 * Dézipper vos fichiers dans le répertoire `telepac`.
+* renommer vos fichiers en parcelle.* et/ou ilot.*
 
 > Dans ce cas, les activités, les productions et l'assolement sont créées automatiquement.
 
 ## B. Sans TéléPAC
 
-### 1. Création des parcelles
+### 1. Création des formes des parcelles
 
 Si vous souhaitez importer votre parcellaire automatiquement,il faut disposer du ou des fichiers _shape_ correspondants ou les faire vous-même.
 Si vous souhaitez les faire, vous pouvez utiliser [QGIS](http://www.qgis.org/fr/site/).
@@ -27,7 +30,7 @@ Si vous souhaitez les faire, vous pouvez utiliser [QGIS](http://www.qgis.org/fr/
 
 Vous pouvez vous aider de l'[exemple](https://github.com/ekylibre/ekylibre/tree/master/db/first_runs/demo/alamano/zones) de la démonstration.
 
-### 2. Création du fichiers de correspondance
+### 2. Création du fichiers d'informations complémentaires sur vos parcelles
 
 Il faut ensuite créer un fichier de correspondance entre vos contours de parcelles et leur informations.
 
