@@ -2,6 +2,8 @@ Après avoir transcrit vos données de base, nous allons centraliser les informa
 
 ## 1. Création de la liste des activités
 
+>> Etape facultative si vous avez utilisé les fichiers `parcelle` de TéléPAC et si vous avez renseigné l'option `create_activities_from_telepac: true`
+
 Afin de pouvoir utiliser les interventions correctement, il faut paramétrer dans **Ekylibre**, via un tableur, vos activités, campagnes, assolements.
 
 > Le renseignement des colonnes **obligatoires** est en gras.
