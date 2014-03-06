@@ -4,10 +4,10 @@ Après avoir transcrit vos données de base, nous allons centraliser les informa
 
 ### A. Avec récupération via TéléPAC
 
-Si vous avez déjà télédéclaré vos productions, il vous suffit de vous connecter à [télépac](https://www3.telepac.agriculture.gouv.fr) et récupérer vos îlots et/ou parcelles dans la partie "Exports Données" puis "Export îlots et parcelles (shape)".
+Si vous avez déjà télédéclaré vos productions, il vous suffit de vous connecter à [TéléPAC](https://www3.telepac.agriculture.gouv.fr) et récupérer vos îlots et/ou parcelles dans la partie "Exports Données" puis "Export îlots et parcelles (shape)".
 
 * Créer un dossier `telepac` à la racine de votre dossier. 
-* Récupérez vos fichiers parcelles et/ou ilôts au format zippé depuis le site de [telepac](https://www3.telepac.agriculture.gouv.fr).
+* Récupérez vos fichiers parcelles et/ou ilôts au format zippé depuis le site de [TéléPAC](https://www3.telepac.agriculture.gouv.fr).
 * Dézipper vos fichiers dans le répertoire `telepac`.
 * renommer vos fichiers en parcelle.* et/ou ilot.*
 
@@ -62,20 +62,16 @@ La colonne `Shape Number` permet de mentionner la _shape_ qui correspond à la p
 Nom          | Définition
 ---          | ---
 Name         | Nom de la parcelle
-Nature       | Code du type d'objet dans la [nomenclature](http://open-nomenclature.org/nomenclatures/product_nature_variants) (Parcelle, Zone cultivable...)
-Code         | Numéro de travail
+Nature       | Code du type d'objet dans la [nomenclature](http://open-nomenclature.org/nomenclatures/product_nature_variants) (par défault cultivable_zone)
+Code         | Numéro de travail (ZC1, ZC1-1...)
 Shape Number | Code d'identification de la forme dans le fichier `cultivable_zones.shp`
-Ilot code    | Code de l’îlot
-Code Place   | Numéro de travail de l'objet dans lequel se trouve l'objet courant (LP01 = Ma Zone cultivable est dans la parcelle LP01)
-Description  | Zone libre
+codes parcelles membres    | Liste des codes de parcelles membres de la zone séparée par une , (LP1-1,LP1-2)
+
 
 * Récupérez le fichier [exemple](https://github.com/ekylibre/ekylibre/blob/master/db/first_runs/demo/alamano/cultivable_zones.csv) et adaptez-le à votre cas.
 * Sauvegardez vos fichiers dans le répertoire `alamano`.
 
 > Votre fichier doit s’appeler `cultivable_zones.csv` et doit garder ses colonnes de bases.
-
-> Dans ce cas, les activités et les productions ne sont pas créées automatiquement, mais vous pouvez les
-[[créer vous-même|Activite first_run]] avec l'assolement et les productions.
 
 ***
 Retour au [[sommaire|First run n1]] ou allez à l'étape [[Zone|Zone first_run]].
