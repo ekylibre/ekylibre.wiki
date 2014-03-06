@@ -28,4 +28,4 @@ Indicateurs d'une production | Couple clef/valeur séparés par des point-virgul
 * Sauvegardez votre fichier dans le répertoire `alamano`.
 
 ***
-Retour au [[sommaire|First run n1]].
+Retour au [[sommaire|First run n1]] ou passer à l'étape [[ Validation et lancement | Lancement first_run ]].
