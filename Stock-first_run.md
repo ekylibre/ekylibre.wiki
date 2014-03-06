@@ -59,4 +59,4 @@ indicateur de prix | indicateur d'unité de prix (les indicateurs disponibles so
 * Sauvegardez votre fichier dans le répertoire `alamano`.
 
 ***
-Retour au [[sommaire|First run n1]] ou allez à l'étape [[Lancement|Lancement first_run]].
+Retour au [[sommaire|First run n1]] ou allez à l'étape [[Activités|Activite first_run]].
