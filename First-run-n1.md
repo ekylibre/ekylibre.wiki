@@ -33,5 +33,6 @@ Retrouvez ci-dessous les étapes vous permettant de préparer vos données à im
 4. [[ Zone, bâtiment... | Zone first_run]] 10 à 60 min
 5. [[ Stock | Stock first_run]] 10 à 20 min
 6. [[ Activités | Activite first_run]] 10 à 20 min
-7. [[ Validation et lancement | Lancement first_run ]] ~ 5 min
+7. [[ Cultures | Culture first_run]] 10 à 20 min
+8. [[ Validation et lancement | Lancement first_run ]] ~ 5 min
 
