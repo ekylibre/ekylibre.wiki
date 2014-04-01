@@ -33,7 +33,7 @@ This a short explanation on installation steps for developers:
       make
       sudo make install
     Or in one line:
-      wget http://download.osgeo.org/postgis/source/postgis-2.1.0.tar.gz && tar xzvf postgis-2.1.0.tar.gz && cd postgis-2.1.0 && ./configure && make && sudo make install
+      wget http://download.osgeo.org/postgis/source/postgis-2.1.1.tar.gz && tar xzvf postgis-2.1.1.tar.gz && cd postgis-2.1.1 && ./configure && make && sudo make install
 
 === 2. Ruby
 
