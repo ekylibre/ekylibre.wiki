@@ -1,13 +1,11 @@
-# vISU
+# Description générale
 
-## Description générale
+# Développeur
+## Dépendances
+## API
 
-## Développeur
-### Dépendances
-### API
+# Utilisateur
+## Rappel des besoins 
+## Utilisation / Mode d'emploi
 
-## Utilisateur
-### Rappel des besoins 
-### Utilisation / Mode d'emploi
-
-## Définitions
+# Définitions
