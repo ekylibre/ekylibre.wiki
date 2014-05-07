@@ -18,6 +18,7 @@ Type activité            | Type d'activité (taper auxiliary pour une activité
 Code support             | Code du produit support de la production (code de la parcelle si production végétale, code d'un groupe d'animaux si production animale)
 **Date de début**        | Date de début de la période de production au format AAAA-MM-JJ
 **Date de fin**          | Date de fin de la période de production au format AAAA-MM-JJ
+Irrigué          | Indiquer 1 si le support est irrigué
 Indicateurs de rendement pour une production végétale | Couple clef/valeur séparés par des point-virgules ";" voir [nomenclature des indicateurs](http://open-nomenclature.org/nomenclatures/indicators) et [nomenclature des unités de mesure](http://open-nomenclature.org/nomenclatures/units)
 Indicateurs d'une production | Couple clef/valeur séparés par des point-virgules ";" voir [nomenclature des indicateurs](http://open-nomenclature.org/nomenclatures/indicators) et [nomenclature des unités de mesure](http://open-nomenclature.org/nomenclatures/units)
 
