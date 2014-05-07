@@ -6,6 +6,10 @@ Après avoir transcrit vos données de base, nous allons centraliser les informa
 
 Afin de pouvoir utiliser les interventions correctement, il faut paramétrer dans **Ekylibre**, via un tableur, vos activités, campagnes, assolements.
 
+>> Productions végétales : une activité comporte une ou plusieurs productions par campagne avec un ou plusieurs supports (parcelles) : Activité = Blé > Production 1 = Blé tendre (Campagne 2014) > Support 1 = Zone Champ Bousseau ZC01
+
+>> Productions animales : une activité comporte une ou plusieurs productions avec un ou plusieurs supports (zones de bâtiment) : Activité = Vache Laitière > Production 1 = Vache Laitière (Campagne 2014) > Support 1 = Stabulation S05_D05
+
 > Le renseignement des colonnes **obligatoires** est en gras.
 
 Nom                      | Définition
@@ -15,7 +19,7 @@ Nom activité             | Nom personnalisé de votre activité (prend celui de
 **code variant support** | Code du type de produit dans la [nomenclature](http://open-nomenclature.org/nomenclatures/product_nature_variants)
 Type activité            | Type d'activité (taper auxiliary pour une activité secondaire)
 **Campagne**             | Campagne de production (année de récolte pour les productions végétales)
-Code support             | Code du produit support de la production (code de la parcelle si production végétale, code d'un groupe d'animaux si production animale)
+Code support             | Code du produit support de la production (code de la parcelle si production végétale, code d'une zone de bâtiment si production animale)
 **Date de début**        | Date de début de la période de production au format AAAA-MM-JJ
 **Date de fin**          | Date de fin de la période de production au format AAAA-MM-JJ
 Irrigué          | Indiquer 1 si le support est irrigué
