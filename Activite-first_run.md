@@ -23,6 +23,8 @@ Code support             | Code du produit support de la production (code de la 
 **Date de début**        | Date de début de la période de production au format AAAA-MM-JJ
 **Date de fin**          | Date de fin de la période de production au format AAAA-MM-JJ
 Irrigué          | Indiquer 1 si le support est irrigué
+Nature de la culture | Indiquer secondary pour une culture 'secondaire' ou nitrate_trap pour une culture 'piège à nitrate'. La valeur par défaut est main pour une culture 'principale'
+Usage          | Indiquer fodder pour une production de fourrage, seed pour une production de semence. La valeur par défaut est grain pour une production de grain
 Indicateurs de rendement pour une production végétale | Couple clef/valeur séparés par des point-virgules ";" voir [nomenclature des indicateurs](http://open-nomenclature.org/nomenclatures/indicators) et [nomenclature des unités de mesure](http://open-nomenclature.org/nomenclatures/units)
 Indicateurs d'une production | Couple clef/valeur séparés par des point-virgules ";" voir [nomenclature des indicateurs](http://open-nomenclature.org/nomenclatures/indicators) et [nomenclature des unités de mesure](http://open-nomenclature.org/nomenclatures/units)
 
