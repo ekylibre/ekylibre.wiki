@@ -9,6 +9,11 @@ Dans une console, tapez `sudo apt-get -y update` puis :
 sudo apt-get install postgresql-9.1 postgresql-server-dev-9.1 libpq-dev libqtwebkit-dev libmagic-dev libxml2-dev libxslt1-dev libgdal1-dev libjson0-dev zlib1g-dev build-essential wget openjdk-7-jdk graphicsmagick tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa pdftk libreoffice poppler-utils poppler-data ghostscript
 ```
 
+variante avec ubuntu 14.04 x64 (postgresql 9.3)
+```
+sudo apt-get install postgresql postgresql-server-dev-all libpq-dev libqtwebkit-dev libmagic-dev libxml2-dev libxslt1-dev libgdal1-dev libjson0-dev zlib1g-dev build-essential wget openjdk-7-jdk graphicsmagick tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa pdftk libreoffice poppler-utils poppler-data ghostscript
+```
+
 Depuis la version 1.0, une machine virtuelle JAVA est nécessaire pour faire tourner l'application
 
 `sudo gedit /etc/environment` ou `sudo kate /etc/environment` ou `sudo mousepad /etc/environment`
