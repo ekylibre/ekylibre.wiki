@@ -78,7 +78,7 @@ Pour les autres, Ruby sera normalement déjà installé.
 Une fois Ruby installé, il ne reste qu'à installer les _gems_ ci-dessous :
 
 ```
-sudo gem install bundler
+sudo apt-get install bundler
 ```
 
 ## 2. Configuration du projet Ekylibre
