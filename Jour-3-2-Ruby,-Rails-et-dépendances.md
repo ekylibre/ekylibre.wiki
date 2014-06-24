@@ -1,17 +1,18 @@
 ## 1. Installation des outils _Ruby & co_
 
-MAJ du 01/02/2014 sous Xubuntu 13.10 x64
+MAJ du 26/06/2014
 
 ### 1.a. Dépendances
 
+Pour ubuntu 13.10 x64
 Dans une console, tapez `sudo apt-get -y update` puis :
 ```
 sudo apt-get install postgresql-9.1 postgresql-server-dev-9.1 libpq-dev libqtwebkit-dev libmagic-dev libxml2-dev libxslt1-dev libgdal1-dev libjson0-dev zlib1g-dev build-essential wget openjdk-7-jdk graphicsmagick tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa pdftk libreoffice poppler-utils poppler-data ghostscript
 ```
 
-variante avec ubuntu 14.04 x64 (postgresql 9.3)
+variante pour ubuntu 14.04 x64 (postgresql 9.3)
 ```
-sudo apt-get install postgresql postgresql-server-dev-all libpq-dev libqtwebkit-dev libmagic-dev libxml2-dev libxslt1-dev libgdal1-dev libjson0-dev zlib1g-dev build-essential wget openjdk-7-jdk graphicsmagick tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa pdftk libreoffice poppler-utils poppler-data ghostscript
+sudo apt-get install postgresql postgresql-server-dev-all libpq-dev libqtwebkit-dev libmagic-dev libxml2-dev libxslt1-dev libgdal1-dev libjson0-dev zlib1g-dev build-essential wget openjdk-7-jdk graphicsmagick tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng tesseract-ocr-spa pdftk libreoffice poppler-utils poppler-data ghostscript libreadline-dev
 ```
 
 Depuis la version 1.0, une machine virtuelle JAVA est nécessaire pour faire tourner l'application
@@ -65,12 +66,19 @@ wget http://download.osgeo.org/postgis/source/postgis-2.1.0.tar.gz && tar xzvf p
 ### 1.e. _Ruby & co_
 
 ALT : pour les personnes voulant tester plusieurs environnements Ruby, vous pouvez passer par [RVM] (https://rvm.io/rvm/install) ou [RBENV](https://github.com/sstephenson/rbenv).
+
 ```
 curl -L https://get.rvm.io | bash -s stable --ruby
 ```
 ou
 ```
 sudo apt-get -y install ruby1.9.1 ruby1.9.1-dev
+```
+
+si vous utilisez RBENV, il faut installer Ruby avec l'option suivante pour pouvoir lancer le mode console
+
+```
+CONFIGURE_OPTS="--with-readline-dir=/usr/include/readline" rbenv install 2.0.0-p481
 ```
 
 Pour les autres, Ruby sera normalement déjà installé. 
