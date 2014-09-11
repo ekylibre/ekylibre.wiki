@@ -1,0 +1,61 @@
+## 1. Installation des briques logicielles
+
+Pour ubuntu 14.04 x86_64:
+
+1) Installer la clé du dépôt Ekylibre
+```bash
+wget -q http://apt.ekylibre.com/ekylibre-keyring.gpg -O- | sudo apt-key add -
+```
+2) Créer le fichier du dépôt: **/etc/apt/sources.list.d/ekylibre.list**:
+```bash
+# ekylibre
+deb http://apt.ekylibre.com trusty main
+```
+3) Installer les paquets nécessaires:
+```bash
+sudo apt-get install ekylibre postgresql-9.3 postgresql-9.3-postgis-scripts imagemagick nginx 
+```
+
+## 2. Configuration des dépendances
+
+
+
+## 3. Configuration du projet Ekylibre
+
+1) Renseigner votre configuration de base de données (`/etc/ekylibre/database.yml`):
+```yml
+production:
+  adapter: postgis
+  host: 127.0.0.1
+  encoding: unicode
+  database: ekylibre_development
+  pool: 5
+  username: ekylibre
+  password: ekylibre
+  postgis_extension: true
+  su_username: ekylibre
+  su_password: ekylibre
+  schema_search_path: public,postgis
+```
+2) Créer et charger la base de données 
+```bash
+cd /usr/share/ekylibre
+sudo -u www-data RAILS_ENV=production rake2.0 db:create db:schema:load
+```
+
+3) En option: Déployer les données de démo (le paramètre max permet de limiter le nombre d'élèment à importer) : 
+```bash
+sudo -u www-data RAILS_ENV=production rake2.0 first_run max=50 target=demo
+````
+4) Lancer le service ekylibre et le service nginx:
+```bash
+sudo service ekylibre restart
+sudo service nginx restart
+````
+5) Accéder à votre serveur:
+[http://localhost](http://localhost)
+
+Vous devriez voir l'écran de connexion d'Ekylibre. Si c'est le cas, c'est gagné !
+
+***
+Retour à [[la journée 3|Jour 3 _ apprendre l'environnement de développement]] ou au [[sommaire|Une semaine en Ekylibre]].
