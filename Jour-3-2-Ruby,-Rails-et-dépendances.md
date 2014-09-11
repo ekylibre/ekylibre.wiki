@@ -2,7 +2,7 @@
 
 Pour ubuntu 14.04 x86_64:
 
-1) Installer la clé du dépôt Ekylibre
+1) Installer la clé GPG publique du dépôt Ekylibre:
 ```bash
 wget -q http://apt.ekylibre.com/ekylibre-keyring.gpg -O- | sudo apt-key add -
 ```
