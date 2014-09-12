@@ -27,6 +27,12 @@ sudo apt-get install ekylibre postgresql-9.3 postgresql-9.3-postgis-scripts ngin
  CREATE DATABASE 'ekylibre' WITH OWNER 'ekylibre' ENCODING 'UTF8';
 ```
 
+2) Configurer le serveur relais nginx
+```bash
+cp -a /usr/share/doc/ekylibre/examples/nginx.conf /etc/nginx/sites-available/ekylibre.conf
+ln -sf /etc/nginx/sites-available/ekylibre.conf /etc/nginx/sites-enabled/ekylibre.conf
+```
+
 ## 3. Configuration du projet Ekylibre
 
 1) Renseigner votre configuration de base de données (`/etc/ekylibre/database.yml`):
