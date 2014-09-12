@@ -50,7 +50,7 @@ production:
   su_password: ekylibre
   schema_search_path: public,postgis
 ```
-2) Créer et charger la base de données 
+2) Charger le schéma de base de données, incluant les extensions postgis
 ```bash
 cd /usr/share/ekylibre
 sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
