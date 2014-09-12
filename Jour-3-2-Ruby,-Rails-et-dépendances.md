@@ -18,10 +18,14 @@ sudo apt-get install ekylibre postgresql-9.3 postgresql-9.3-postgis-scripts ngin
 
 ## 2. Configuration des dépendances
 1) Configurer le serveur de bases de données Postgres
+```bash
  sudo -u postgres psql 
- > CREATE GROUP 'ekylibre' NOLOGIN;
- > CREATE ROLE 'ekylibre' PASSWORD 'ekylibre' LOGIN NOCREATEROLE NOCREATEDB NOSUPERUSER CONNECTION LIMIT -1;
- > CREATE DATABASE 'ekylibre' WITH OWNER 'ekylibre' ENCODING 'UTF8';
+```
+```sql
+ CREATE GROUP 'ekylibre' NOLOGIN;
+ CREATE ROLE 'ekylibre' PASSWORD 'ekylibre' LOGIN NOCREATEROLE NOCREATEDB NOSUPERUSER CONNECTION LIMIT -1;
+ CREATE DATABASE 'ekylibre' WITH OWNER 'ekylibre' ENCODING 'UTF8';
+```
 
 ## 3. Configuration du projet Ekylibre
 
