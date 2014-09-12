@@ -17,8 +17,11 @@ sudo apt-get install ekylibre postgresql-9.3 postgresql-9.3-postgis-scripts ngin
 ```
 
 ## 2. Configuration des dépendances
-
-
+1) Configurer le serveur de bases de données Postgres
+sudo -u postgres psql 
+> CREATE GROUP 'ekylibre' NOLOGIN;
+> CREATE ROLE 'ekylibre' PASSWORD 'ekylibre' LOGIN NOCREATEROLE NOCREATEDB NOSUPERUSER CONNECTION LIMIT -1;
+> CREATE DATABASE 'ekylibre' WITH OWNER 'ekylibre' ENCODING 'UTF8';
 
 ## 3. Configuration du projet Ekylibre
 
@@ -40,7 +43,7 @@ production:
 2) Créer et charger la base de données 
 ```bash
 cd /usr/share/ekylibre
-sudo -u www-data RAILS_ENV=production rake2.0 db:create db:schema:load
+sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
 ```
 
 3) En option: Déployer les données de démo (le paramètre max permet de limiter le nombre d'élèment à importer) : 
