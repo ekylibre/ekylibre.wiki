@@ -28,7 +28,7 @@ production:
   adapter: postgis
   host: 127.0.0.1
   encoding: unicode
-  database: ekylibre_development
+  database: ekylibre
   pool: 5
   username: ekylibre
   password: ekylibre
