@@ -13,7 +13,7 @@ deb http://apt.ekylibre.com trusty main
 ```
 3) Installer les paquets nécessaires:
 ```bash
-sudo apt-get install ekylibre postgresql-9.3 postgresql-9.3-postgis-scripts imagemagick nginx 
+sudo apt-get install ekylibre postgresql-9.3 postgresql-9.3-postgis-scripts nginx 
 ```
 
 ## 2. Configuration des dépendances
