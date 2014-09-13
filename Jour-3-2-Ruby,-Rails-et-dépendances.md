@@ -22,7 +22,7 @@ sudo apt-get install ekylibre postgresql-9.3 postgresql-9.3-postgis-scripts ngin
  sudo -u postgres psql 
 ```
 ```sql
- CREATE GROUP 'ekylibre' NOLOGIN;
+ ALTER USER postgres PASSWORD 'ekylibre';
  CREATE ROLE 'ekylibre' PASSWORD 'ekylibre' LOGIN NOCREATEROLE NOCREATEDB NOSUPERUSER CONNECTION LIMIT -1;
  CREATE DATABASE 'ekylibre' WITH OWNER 'ekylibre' ENCODING 'UTF8';
 ```
