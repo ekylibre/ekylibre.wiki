@@ -46,14 +46,14 @@ production:
   username: ekylibre
   password: ekylibre
   postgis_extension: true
-  su_username: ekylibre
+  su_username: postgres
   su_password: ekylibre
   schema_search_path: public,postgis
 ```
 2) Charger le schéma de base de données, incluant les extensions postgis
 ```bash
 cd /usr/share/ekylibre
-sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
+sudo -u www-data RAILS_ENV=production rake2.0 db:drop db:create db:schema:load
 ```
 
 3) En option: Déployer les données de démo (le paramètre max permet de limiter le nombre d'élèment à importer) : 
