@@ -1,5 +1,7 @@
 ## Wiki français
 
+* [[Installation Ekylibre]]
+
 ### Fonctionnalités
 
 * [Cartographie des fonctionnalités](http://www.mindmeister.com/233765234#)
