@@ -7,9 +7,9 @@ Deux cas se présentent :
 1. soit vous disposez d'un système d'exploitation Linux (de préférence Debian/Ubuntu) : *vous pouvez directement passer à l'étape 2*,
 2. soit vous disposez d'un système d'exploitation autres (Windows / Mac) : *nous vous conseillons d'utiliser VirtualBox avec une distribution Ubuntu fontionnelle ou notre machine virtuelle pré-configurée (disponible dans notre malette ⇒ demander le DVD à un Ekylibriste)*.
 
-## 2 - [[Ruby, Rails et dépendances|Jour 3 2 Ruby, Rails et Dépendances]]
+## 2 - [[Jour 3 2 Installation Ekylibre|Installation Ekylibre]]
 
-Dans cette [[partie|Jour 3 2 Ruby, Rails et Dépendances]], nous allons installer sur notre système tout ce qu'il faut pour faire tourner Ekylibre.
+Dans cette [[partie|Installation Ekylibre]], nous allons installer sur notre système tout ce qu'il faut pour faire tourner Ekylibre.
 
 ## 3 - Aptana
 
