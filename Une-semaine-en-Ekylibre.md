@@ -59,12 +59,8 @@ Obtenir le badge ![](https://d1ffx7ull4987f.cloudfront.net/images/achievements/l
 ### Jour 5 ‒ [[Apprendre Ekylibre|Jour 5 _ Apprendre Ekylibre]] ‒ 8H
 
 **Validation**
-Réaliser le mini-projet de gestion de troupeau et le livrer sous votre compte GitHub, puis envoyer un mail à un des _Ekylibristes_ ci-dessous pour validation.
+Réaliser le mini-projet de gestion de troupeau et le livrer sous votre compte GitHub, puis envoyer un mail à un des _Ekylibristes_.
 
 ***
 
-### Liste des _Ekylibristes_ (MAJ du 12/11/2012)
-
-* Brice TEXIER [@burisu](https://github.com/burisu)
-* David JOULIN [@ionosphere](https://github.com/ionosphere)
 
