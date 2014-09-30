@@ -39,16 +39,18 @@ ln -sf /etc/nginx/sites-available/ekylibre.conf /etc/nginx/sites-enabled/ekylibr
 ```yml
 production:
   adapter: postgis
-  host: 127.0.0.1
+  host: localhost
   encoding: unicode
   database: ekylibre
   pool: 5
   username: ekylibre
   password: ekylibre
-  postgis_extension: true
+  postgis_extension: []
+  schema_search_path: public,postgis
+  min_messages: warning
   su_username: postgres
   su_password: ekylibre
-  schema_search_path: public,postgis
+
 ```
 2) Charger le schéma de base de données, incluant les extensions postgis
 ```bash
