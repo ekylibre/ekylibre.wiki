@@ -55,7 +55,7 @@ production:
 2) Charger le schéma de base de données, incluant les extensions postgis
 ```bash
 cd /usr/share/ekylibre
-sudo -u www-data RAILS_ENV=production rake2.0 db:drop db:create db:schema:load
+sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
 ```
 
 3) En option: Déployer les données de démo (le paramètre max permet de limiter le nombre d'élèment à importer) : 
