@@ -48,9 +48,6 @@ production:
   postgis_extension: []
   schema_search_path: public,postgis
   min_messages: warning
-  su_username: postgres
-  su_password: ekylibre
-
 ```
 2) Charger le schéma de base de données, incluant les extensions postgis
 ```bash
