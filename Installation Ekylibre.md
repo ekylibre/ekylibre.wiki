@@ -23,7 +23,7 @@ sudo apt-get install ekylibre postgresql-9.3 postgresql-9.3-postgis-scripts ngin
 ```
 ```sql
  ALTER USER postgres PASSWORD 'ekylibre';
- CREATE ROLE 'ekylibre' PASSWORD 'ekylibre' LOGIN NOCREATEROLE NOCREATEDB NOSUPERUSER CONNECTION LIMIT -1;
+ CREATE ROLE 'ekylibre' PASSWORD 'ekylibre' LOGIN NOCREATEROLE CREATEDB SUPERUSER CONNECTION LIMIT -1;
  CREATE DATABASE 'ekylibre' WITH OWNER 'ekylibre' ENCODING 'UTF8';
 ```
 
