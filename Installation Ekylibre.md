@@ -22,9 +22,11 @@ sudo apt-get install ekylibre postgresql-9.3 postgresql-9.3-postgis-scripts ngin
  sudo -u postgres psql 
 ```
 ```sql
- ALTER USER postgres PASSWORD 'ekylibre';
- CREATE ROLE ekylibre PASSWORD 'ekylibre' LOGIN NOCREATEROLE CREATEDB SUPERUSER CONNECTION LIMIT -1;
- CREATE DATABASE ekylibre WITH OWNER ekylibre ENCODING 'UTF8';
+ CREATE USER ekylibre WITH PASSWORD 'ekylibre' NOCREATEROLE CREATEDB CONNECTION LIMIT -1;
+ CREATE DATABASE ekylibre WITH OWNER ekylibre ENCODING 'UTF8'; 
+ GRANT ALL PRIVILEGES ON DATABASE ekylibre to ekylibre;
+ \c ekylibre
+ ekylibre=# CREATE EXTENSION postgis;
 ```
 
 2) Configurer le serveur relais nginx
