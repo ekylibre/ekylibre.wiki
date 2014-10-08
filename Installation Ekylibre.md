@@ -61,12 +61,17 @@ sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
 ```bash
 sudo -u www-data RAILS_ENV=production rake2.0 first_run max=50 target=demo
 ````
-4) Lancer le service ekylibre et le service nginx:
+4) En option: Passer ekylibre en mode mono-instance, en ajoutant à la fin du fichier **/etc/ekylibre/production.rb**:
+```ruby
+require 'apartment/elevators/host_hash'
+Rails.application.config.middleware.use 'Apartment::Elevators::HostHash', {'localhost' => 'public'}
+```
+5) Lancer le service ekylibre et le service nginx:
 ```bash
 sudo service ekylibre restart
 sudo service nginx restart
 ````
-5) Accéder à votre serveur:
+6) Accéder à votre serveur:
 [http://localhost](http://localhost)
 
 Vous devriez voir l'écran de connexion d'Ekylibre. Si c'est le cas, c'est gagné !
