@@ -58,7 +58,7 @@ cd /usr/share/ekylibre
 sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
 ```
 
-3) En option: Déployer les données de démo (le paramètre max permet de limiter le nombre d'élèment à importer) : 
+3) En option: Déployer les données de [demo](https://github.com/ekylibre/first_run-demo) (le paramètre max permet de limiter le nombre d'élèment à importer) : 
 ```bash
 sudo -u www-data RAILS_ENV=production rake2.0 first_run max=50 target=demo
 ````
