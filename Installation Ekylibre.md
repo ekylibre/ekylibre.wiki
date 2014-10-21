@@ -28,7 +28,7 @@ sudo apt-get install ekylibre postgresql-9.3 postgresql-9.3-postgis-scripts ngin
  \c ekylibre
  CREATE SCHEMA IF NOT EXISTS postgis AUTHORIZATION ekylibre;
  CREATE EXTENSION IF NOT EXISTS postgis SCHEMA postgis;
- ALTER TABLE spatial_ref_sys OWNER TO ekylibre;
+ ALTER TABLE postgis.spatial_ref_sys OWNER TO ekylibre;
 ```
 
 2) Configurer le serveur relais nginx
