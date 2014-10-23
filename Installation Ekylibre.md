@@ -91,6 +91,7 @@ Dans le cas contraire, tous les journaux sont dans **/var/log/ekylibre/**
 
 6) En option: Déployer les données de [demo](https://github.com/ekylibre/first_run-demo) (le paramètre max permet de limiter le nombre d'élèment à importer) : 
 ```bash
+cd /usr/share/ekylibre
 sudo service ekylibre stop
 sudo wget https://github.com/ekylibre/first_run-demo/archive/master.zip 
 sudo mkdir db/first_runs && sudo chown www-data:www-data db/first_runs
