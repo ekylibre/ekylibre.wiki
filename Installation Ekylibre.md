@@ -56,17 +56,28 @@ production:
 2) Charger le schéma de base de données, incluant les extensions postgis
 ```bash
 cd /usr/share/ekylibre
+sudo service ekylibre stop
 sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
 ```
 
 3) En option: Déployer les données de [demo](https://github.com/ekylibre/first_run-demo) (le paramètre max permet de limiter le nombre d'élèment à importer) : 
 ```bash
+sudo wget https://github.com/ekylibre/first_run-demo/archive/master.zip 
+sudo mkdir db/first_runs && sudo chown www-data:www-data db/first_runs
+sudo -u www-data unzip -d db/first_runs master.zip
 sudo -u www-data RAILS_ENV=production rake2.0 first_run max=50 target=demo
+sudo rm -rf master.zip db/first_runs/demo
 ````
-4) En option: Passer ekylibre en mode mono-instance, en ajoutant à la fin du fichier **/etc/ekylibre/production.rb**:
+4) En option: Passer ekylibre en mode mono-instance, à la fin du fichier **/etc/ekylibre/production.rb**:
 ```ruby
-require 'apartment/elevators/host_hash'
-Rails.application.config.middleware.use 'Apartment::Elevators::HostHash', {'localhost' => 'public'}
+  # Configure Nginx integration. Don't choose both.
+  #   1) Sub domain
+  # require 'apartment/elevators/subdomain'
+  # config.middleware.use 'Apartment::Elevators::Subdomain'
+
+  # OR 2) Host Hash
+  require 'apartment/elevators/host_hash'
+  config.middleware.use 'Apartment::Elevators::HostHash', {'localhost' => 'demo'}
 ```
 5) Lancer le service ekylibre et le service nginx:
 ```bash
@@ -77,6 +88,8 @@ sudo service nginx restart
 [http://localhost](http://localhost)
 
 Vous devriez voir l'écran de connexion d'Ekylibre. Si c'est le cas, c'est gagné !
+
+Dans le cas contraire, tous les journaux sont dans **/var/log/ekylibre/**
 
 ***
 Retour à [[la journée 3|Jour 3 _ apprendre l'environnement de développement]] ou au [[sommaire|Une semaine en Ekylibre]].
