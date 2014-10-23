@@ -98,6 +98,7 @@ sudo apt-get install -y unzip
 sudo wget https://github.com/ekylibre/first_run-demo/archive/master.zip 
 sudo mkdir db/first_runs && sudo chown www-data:www-data db/first_runs
 sudo -u www-data unzip -d db/first_runs master.zip
+sudo mv db/first_runs/first_run-demo-master db/first_runs/demo
 sudo -u www-data RAILS_ENV=production rake2.0 first_run max=50 target=demo
 sudo rm -rf master.zip db/first_runs/demo
 ```
