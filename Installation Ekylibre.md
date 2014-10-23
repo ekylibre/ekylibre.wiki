@@ -92,6 +92,7 @@ Dans le cas contraire, tous les journaux sont dans **/var/log/ekylibre/**, et ce
 
 ## 4. Déploiement des données de démonstration
 En option: Déployer les données de [demo](https://github.com/ekylibre/first_run-demo) (le paramètre max permet de limiter le nombre d'élèment à importer) : 
+1) Télécharger et charger les données
 ```bash
 cd /usr/share/ekylibre
 sudo service ekylibre stop
@@ -103,7 +104,7 @@ sudo mv db/first_runs/first_run-demo-master db/first_runs/demo
 sudo -u www-data RAILS_ENV=production rake2.0 first_run max=50 target=demo
 sudo rm -rf master.zip db/first_runs/demo
 ```
-Remplacer _public_ par le nom de l'instance que l'on vient de créer, _demo_.
+2) Si l'on n'est pas dans l'approche _SubDomain_, préciser le nom d'instance que l'on vient de créer.
 Dans **/etc/ekylibre/production.rb**, remplacer les lignes:
 ```ruby
   require 'apartment/elevators/host_hash'
