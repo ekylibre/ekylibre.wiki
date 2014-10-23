@@ -72,7 +72,7 @@ sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
 ```
 devient 
 ```ruby
-  # Configure Nginx integration. Don't choose both.
+  # Configure Nginx integration.
   require 'apartment/elevators/host_hash'
   config.middleware.use 'Apartment::Elevators::HostHash', {'localhost' => 'public'}
 ```
