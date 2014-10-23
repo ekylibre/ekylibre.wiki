@@ -90,7 +90,8 @@ Vous devriez voir l'écran de connexion d'Ekylibre. Si c'est le cas, c'est gagn�
 
 Dans le cas contraire, tous les journaux sont dans **/var/log/ekylibre/**, et ceux de nginx dans **/var/log/nginx/**
 
-6) En option: Déployer les données de [demo](https://github.com/ekylibre/first_run-demo) (le paramètre max permet de limiter le nombre d'élèment à importer) : 
+## 4. Déploiement des données de démonstration
+En option: Déployer les données de [demo](https://github.com/ekylibre/first_run-demo) (le paramètre max permet de limiter le nombre d'élèment à importer) : 
 ```bash
 cd /usr/share/ekylibre
 sudo service ekylibre stop
