@@ -59,8 +59,8 @@ cd /usr/share/ekylibre
 sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
 ```
 
-3) En option: Si on ne souhaite pas avoir les instances sous la forme _instance_.domaine.com, il faut préciser que l'on souhaite passer ekylibre en mode mono-instance.
-Ça se fait à la fin du fichier **/etc/ekylibre/production.rb**:
+3) En option: 
+Mode mono-instance(recommandée pour une première installation). À la fin du fichier **/etc/ekylibre/production.rb**:
 ```ruby
   # Configure Nginx integration. Don't choose both.
   #   1) Sub domain
@@ -81,7 +81,7 @@ Pour obtenir une instance nommée _public_ et accessible sur [http://localhost](
 
 4) Lancer le service ekylibre et le service nginx:
 ```bash
-sudo service ekylibre restart
+sudo service ekylibre start
 sudo service nginx restart
 ````
 5) Accéder à votre serveur:
@@ -105,7 +105,7 @@ sudo mv db/first_runs/first_run-demo-master db/first_runs/demo
 sudo -u www-data RAILS_ENV=production rake2.0 first_run max=50 target=demo
 sudo rm -rf master.zip db/first_runs/demo
 ```
-2) Si l'on n'est pas dans l'approche _SubDomain_, préciser le nom d'instance que l'on vient de créer.
+2) Si l'on n'est pas dans l'approche par _sous-domaine_, il faut préciser le nom d'instance que l'on vient de créer.
 Dans **/etc/ekylibre/production.rb**, remplacer les lignes:
 ```ruby
   require 'apartment/elevators/host_hash'
