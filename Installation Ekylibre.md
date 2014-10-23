@@ -56,7 +56,6 @@ production:
 2) Charger le schéma de base de données, incluant les extensions postgis
 ```bash
 cd /usr/share/ekylibre
-sudo service ekylibre stop
 sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
 ```
 
