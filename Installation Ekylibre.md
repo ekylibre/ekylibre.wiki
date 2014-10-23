@@ -59,7 +59,7 @@ cd /usr/share/ekylibre
 sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
 ```
 
-3) En option: Si on ne souhaite pas avoir les instances sous la forme _instance.domaine.com_, il faut préciser que l'on souhaite passer ekylibre en mode mono-instance.
+3) En option: Si on ne souhaite pas avoir les instances sous la forme _instance_.domaine.com, il faut préciser que l'on souhaite passer ekylibre en mode mono-instance.
 Ça se fait à la fin du fichier **/etc/ekylibre/production.rb**:
 ```ruby
   # Configure Nginx integration. Don't choose both.
@@ -77,6 +77,7 @@ devient
   require 'apartment/elevators/host_hash'
   config.middleware.use 'Apartment::Elevators::HostHash', {'localhost' => 'public'}
 ```
+Pour obtenir une instance nommée _public_ et accessible sur [http://localhost](http://localhost) 
 
 4) Lancer le service ekylibre et le service nginx:
 ```bash
