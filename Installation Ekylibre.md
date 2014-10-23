@@ -73,11 +73,6 @@ sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
 devient 
 ```ruby
   # Configure Nginx integration. Don't choose both.
-  #   1) Sub domain
-  # require 'apartment/elevators/subdomain'
-  # config.middleware.use 'Apartment::Elevators::Subdomain'
-
-  # OR 2) Host Hash
   require 'apartment/elevators/host_hash'
   config.middleware.use 'Apartment::Elevators::HostHash', {'localhost' => 'public'}
 ```
@@ -103,12 +98,13 @@ sudo -u www-data unzip -d db/first_runs master.zip
 sudo -u www-data RAILS_ENV=production rake2.0 first_run max=50 target=demo
 sudo rm -rf master.zip db/first_runs/demo
 ```
-Remplacer _public_ par le nom de l'instance que l'on vient de créer, _demo_, dans production.rb:
+Remplacer _public_ par le nom de l'instance que l'on vient de créer, _demo_.
+Dans **/etc/ekylibre/production.rb**, remplacer les lignes:
 ```ruby
   require 'apartment/elevators/host_hash'
   config.middleware.use 'Apartment::Elevators::HostHash', {'localhost' => 'public'}
 ```
-Devient 
+Par 
 ```ruby
   require 'apartment/elevators/host_hash'
   config.middleware.use 'Apartment::Elevators::HostHash', {'localhost' => 'demo'}
