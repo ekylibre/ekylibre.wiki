@@ -59,7 +59,8 @@ cd /usr/share/ekylibre
 sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
 ```
 
-3) En option: Préciser que l'on souhaite passer ekylibre en mode mono-instance, à la fin du fichier **/etc/ekylibre/production.rb**:
+3) En option: Si on ne souhaite pas avoir les instances sous la forme _instance.domaine.com_, il faut préciser que l'on souhaite passer ekylibre en mode mono-instance.
+Ça se fait à la fin du fichier **/etc/ekylibre/production.rb**:
 ```ruby
   # Configure Nginx integration. Don't choose both.
   #   1) Sub domain
