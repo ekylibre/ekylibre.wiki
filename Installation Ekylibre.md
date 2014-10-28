@@ -6,7 +6,7 @@ Pour ubuntu 14.04 amd64 ou i386:
 ```bash
 wget -q http://apt.ekylibre.com/ekylibre-keyring.gpg -O- | sudo apt-key add -
 ```
-2) Créer le fichier du dépôt: **/etc/apt/sources.list.d/ekylibre.list**:
+2) Créer le fichier du dépôt dédié Ekylibre:
 ```bash
 cat <<-EOF | sudo tee /etc/apt/sources.list.d/ekylibre.list
 # ekylibre
