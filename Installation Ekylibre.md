@@ -8,8 +8,11 @@ wget -q http://apt.ekylibre.com/ekylibre-keyring.gpg -O- | sudo apt-key add -
 ```
 2) Créer le fichier du dépôt: **/etc/apt/sources.list.d/ekylibre.list**:
 ```bash
+cat <<-EOF | sudo tee /etc/apt/sources.list.d/ekylibre.list
 # ekylibre
 deb http://apt.ekylibre.com trusty main
+EOF
+sudo apt-get update
 ```
 3) Installer les paquets nécessaires:
 ```bash
@@ -19,44 +22,26 @@ sudo apt-get install ekylibre postgresql-9.3 postgresql-9.3-postgis-scripts ngin
 ## 2. Configuration des dépendances
 1) Configurer le serveur de bases de données Postgres
 ```bash
- sudo -u postgres psql 
+ sudo -i -u postgres psql -f /usr/share/doc/ekylibre/examples/ekylibre.psql
 ```
-```sql
- CREATE USER ekylibre WITH PASSWORD 'ekylibre' NOCREATEROLE CREATEDB CONNECTION LIMIT -1;
- CREATE DATABASE ekylibre WITH OWNER ekylibre ENCODING 'UTF8'; 
- GRANT ALL PRIVILEGES ON DATABASE ekylibre to ekylibre;
- \c ekylibre
- CREATE SCHEMA IF NOT EXISTS postgis AUTHORIZATION ekylibre;
- CREATE EXTENSION IF NOT EXISTS postgis SCHEMA postgis;
- ALTER TABLE postgis.spatial_ref_sys OWNER TO ekylibre;
-```
-
 2) Configurer le serveur relais nginx
 ```bash
 sudo cp -a /usr/share/doc/ekylibre/examples/nginx.conf /etc/nginx/sites-available/ekylibre.conf
 sudo ln -sf /etc/nginx/sites-available/ekylibre.conf /etc/nginx/sites-enabled/ekylibre.conf
+sudo rm /etc/nginx/sites-enabled/default
 ```
 
 ## 3. Configuration du projet Ekylibre
 
 1) Renseigner votre configuration de base de données (`/etc/ekylibre/database.yml`):
-```yml
-production:
-  adapter: postgis
-  host: localhost
-  encoding: unicode
-  database: ekylibre
-  pool: 5
-  username: ekylibre
-  password: ekylibre
-  postgis_extension: []
-  schema_search_path: public,postgis
-  min_messages: warning
+```bash
+sudo cp /usr/share/doc/ekylibre/examples/database.yml /etc/ekylibre/
 ```
+
 2) Charger le schéma de base de données, incluant les extensions postgis
 ```bash
 cd /usr/share/ekylibre
-sudo -u www-data RAILS_ENV=production rake2.0 db:schema:load
+sudo -u www-data RAILS_ENV=production ./bin/rake db:schema:load
 ```
 
 3) En option: 
