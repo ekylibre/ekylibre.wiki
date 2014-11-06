@@ -30,7 +30,7 @@ En plus du niveau de base,
 
 ## Etapes
 
-1. [Inscriptions sur la liste des testeurs](http://ekylibre.com/enterprise/#contact) et [Inscriptions sur le forum](http://forum.ekylibre.org)
+1. [Inscriptions sur la newsletter](http://ekylibre.com/enterprise/#contact) et [Inscriptions sur le forum](http://forum.ekylibre.org)
 
 2. [Inscriptions pour la formation de premier niveau sur Ekylibre ERP](http://ekylibre.com/)
 
