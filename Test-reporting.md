@@ -16,7 +16,7 @@ Afin de faciliter le traitement des tickets et l'exploitation des résultats, no
 
 ### [Ticket email](mailto:test@ekylibre.org)
 
-Les bugs ou remarques **identifiés clairement** doivent être remontés par **email**.
+Les bugs ou remarques **identifiés clairement** doivent être remontés dans une issue sur GitHub.
 
 Le message doit contenir, au minimum :
 
