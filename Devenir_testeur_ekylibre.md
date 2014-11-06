@@ -32,7 +32,9 @@ En plus du niveau de base,
 
 1. [Inscriptions sur la liste des testeurs](http://ekylibre.com/enterprise/#contact) et [Inscriptions sur le forum](http://forum.ekylibre.org)
 
-2. [[ Rassembler vos données et préparer le first_run | First run n1]] 30 minutes minimum
+2. [Inscriptions pour la formation de premier niveau sur Ekylibre ERP](http://ekylibre.com/)
+
+3. Durant la formation, réalisation des éléments nécessaire à la création d'une instance correspondant à votre exploitation (_first_run_)
 
 3. [[ Test de l'application et reporting | Test reporting]] à votre rythme
 
