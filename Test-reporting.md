@@ -36,10 +36,8 @@ Le message doit contenir, au minimum :
 * Un titre clair 
 * Une problématique identifiée
 
-Un partie du forum dédiée aux tests est prévue pour la [version 1.0](https://ekylibre.org/forum/forumdisplay.php?fid=18).
-
 ## Liens utiles
 
 * [Forum](https://ekylibre.org/forum/)
-* [Email pour le reporting des tests](mailto:test@ekylibre.org)
+* [Issues](https://github.com/ekylibre/erp/issues)
 
