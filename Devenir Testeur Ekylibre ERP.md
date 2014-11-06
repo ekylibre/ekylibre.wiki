@@ -13,15 +13,7 @@ Vous devez avoir accès à internet avec un ordinateur qui dispose au moins d'un
 * Mettre son exploitation dans Ekylibre ERP avec ses données
 * Naviguer dans l'application et remonter les bugs et/ou améliorations
 
-## Compétences nécessaires
-
-### Niveau Base
-
-1. Utilisation d'un outil de messagerie, d'un forum
-2. Utilisation d'un tableur (niveau basique) comme [Libre Office](https://fr.libreoffice.org/)
-3. Utilisation d'un navigateur internet
-
-## Etapes
+## Étapes
 
 1. [Inscriptions sur la newsletter](http://ekylibre.com/enterprise/#contact) et [Inscriptions sur le forum](http://forum.ekylibre.org)
 
