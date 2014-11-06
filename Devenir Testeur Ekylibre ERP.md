@@ -10,7 +10,7 @@ Vous devez avoir accès à internet avec un ordinateur qui dispose au moins d'un
 
 ## Objectifs
 
-* Réaliser un first_run avec ses données
+* Mettre son exploitation dans Ekylibre ERP avec ses données
 * Naviguer dans l'application et remonter les bugs et/ou améliorations
 
 ## Compétences nécessaires
@@ -20,13 +20,6 @@ Vous devez avoir accès à internet avec un ordinateur qui dispose au moins d'un
 1. Utilisation d'un outil de messagerie, d'un forum
 2. Utilisation d'un tableur (niveau basique) comme [Libre Office](https://fr.libreoffice.org/)
 3. Utilisation d'un navigateur internet
-
-### Niveau Intermédiaire 
-
-En plus du niveau de base,
-
-4. Utilisation d'un outil de cartographie comme [QGIS](http://www.qgis.org/fr/site/)
-
 
 ## Etapes
 
