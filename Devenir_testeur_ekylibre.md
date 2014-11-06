@@ -2,7 +2,7 @@
 
 ## À propos
 
-Cette fiche est une synthèse pour les personnes qui souhaitent être testeur dans le projet Ekylibre et ainsi participer à son developpement.Les tests sont réalisés avec les données des testeurs car Ekylibre est déjà testé automatiquement en mode continue avec des données d'une exploitation (données du répertoire [demo](https://github.com/ekylibre/ekylibre/tree/master/db/first_runs/demo)).
+Cette fiche est une synthèse pour les personnes qui souhaitent être testeur dans le projet Ekylibre et ainsi participer à son développement.Les tests sont réalisés avec les données des testeurs car Ekylibre est déjà testé automatiquement en mode continue avec des données d'une exploitation (données du répertoire [demo](https://github.com/ekylibre/ekylibre/tree/master/db/first_runs/demo)).
 
 ## Avant de commencer
 
@@ -10,10 +10,10 @@ Vous devez avoir accès à internet avec un ordinateur qui dispose au moins d'un
 
 ## Objectifs
 
-* Réaliser un fisrt_run avec ses données
+* Réaliser un first_run avec ses données
 * Naviguer dans l'application et remonter les bugs et/ou améliorations
 
-## Compétences necessaires
+## Compétences nécessaires
 
 ### Niveau Base
 
@@ -30,19 +30,15 @@ En plus du niveau de base,
 
 ## Etapes
 
-### Partie 1 ‒ [Inscriptions sur la liste des testeurs](http://ekylibre.org/forum) 5 minutes (liste ouverte 2 mois avant chaque version)
+1. [Inscriptions sur la liste des testeurs](http://ekylibre.com/enterprise/#contact) et [Inscriptions sur le forum](http://forum.ekylibre.org)
 
-### Partie 2 ‒ [[ Rassembler vos données et préparer le first_run | First run n1]] 30 minutes minimum
+2. [[ Rassembler vos données et préparer le first_run | First run n1]] 30 minutes minimum
 
-### Partie 3 ‒ [[ Test de l'application et reporting | Test reporting]] pendant 1 mois à votre rythme
+3. [[ Test de l'application et reporting | Test reporting]] à votre rythme
 
 ## Liens utiles
 
-[Email pour l'envoi du first_run](mailto:first_run@ekylibre.org)
+* [Forum](https://ekylibre.org/forum/)
 
-[Forum](https://ekylibre.org/forum/)
-
-[Email pour le reporting des tests](mailto:test@ekylibre.org)
-
-[Chaine YouTube Ekylibre](http://www.youtube.com/channel/UC_yYJGkq-aqC-So8DlXtM5g)
+* [Chaine YouTube Ekylibre](http://www.youtube.com/channel/UC_yYJGkq-aqC-So8DlXtM5g)
 
