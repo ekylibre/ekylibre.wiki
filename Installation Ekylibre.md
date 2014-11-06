@@ -1,6 +1,6 @@
 ## 1. Installation des briques logicielles
 
-Pour ubuntu 14.04 amd64 ou i386:
+L'installation est obligatoirement sur une Ubuntu 14.04 (32 ou 64 bits):
 
 1) Installer la clé GPG publique du dépôt Ekylibre:
 ```bash
