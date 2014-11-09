@@ -60,7 +60,7 @@ devient
 ```ruby
   # Configure Nginx integration.
   require 'apartment/elevators/host_hash'
-  config.middleware.use 'Apartment::Elevators::HostHash', {'localhost' => 'public'}
+  config.middleware.use 'Apartment::Elevators::HostHash', {'localhost' => 'default'}
 ```
 Pour obtenir une instance nommée _public_ et accessible sur [http://localhost](http://localhost) 
 
