@@ -62,7 +62,7 @@ devient
   require 'apartment/elevators/host_hash'
   config.middleware.use 'Apartment::Elevators::HostHash', {'localhost' => 'default'}
 ```
-Pour obtenir une instance nommée _public_ et accessible sur [http://localhost](http://localhost) 
+Pour obtenir une instance nommée _default_ et accessible sur [http://localhost](http://localhost) 
 
 4) Lancer le service ekylibre et le service nginx:
 ```bash
