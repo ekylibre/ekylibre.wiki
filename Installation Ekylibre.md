@@ -32,29 +32,20 @@ sudo rm /etc/nginx/sites-enabled/default
 ```
 
 ## 3. Configuration du projet Ekylibre
-
+Il faut:
 1) Renseigner votre configuration de base de données (`/etc/ekylibre/database.yml`):
-```bash
-sudo cp /usr/share/doc/ekylibre/examples/database.yml /etc/ekylibre/
-```
-
 2) Charger le schéma de base de données, incluant les extensions postgis
-```bash
-cd /usr/share/ekylibre
-sudo -u www-data RAILS_ENV=production ./bin/rake db:schema:load
-```
-
 3) Initialiser l'instance par défaut:
-```bash
-cd /usr/share/ekylibre
-sudo -u www-data RAILS_ENV=production ./bin/rake first_run:default
-````
-
 4) Lancer le service ekylibre et le service nginx:
 ```bash
+sudo cp /usr/share/doc/ekylibre/examples/database.yml /etc/ekylibre/
+cd /usr/share/ekylibre
+sudo -u www-data RAILS_ENV=production ./bin/rake db:schema:load
+sudo -u www-data RAILS_ENV=production ./bin/rake first_run:default
 sudo service ekylibre start
 sudo service nginx restart
-````
+```
+
 5) Accéder à votre serveur:
 [http://localhost](http://localhost)
 
