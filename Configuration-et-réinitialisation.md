@@ -1,4 +1,5 @@
-1) La configuration initiale pse fait en ligne ou avec la méthode dite du _first_run_.
+1) La configuration initiale se fait en ligne ou avec la méthode dite du _first_run_.
+
 Si vous souhaitez avoir une instance initiale plus aboutie, il faut éditer le fichier **/var/ekylibre/db/first_runs/default/manifest.yml**. Voici un exemple simple de _first_run_ :
 ```yaml
 ---
@@ -33,7 +34,7 @@ catalogs:
 
 Il peut être complété en suivant [[ce guide|Base-first_run]]
 
-2) Pour réinitialiser son instance
+2) Pour appliquer cette configuration, il faut réinitialiser son instance
 ```bash
 cd /usr/share/ekylibre
 sudo -u www-data RAILS_ENV=production ./bin/rake tenant:drop TENANT=default
