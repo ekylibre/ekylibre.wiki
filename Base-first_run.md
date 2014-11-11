@@ -91,7 +91,7 @@ Ce fichier doit ensuite se trouver à la racine de votre dossier comme on peut l
 
 ### Dossier
 À ce stade, votre dossier doit être structuré comme ci-dessous :
-* gaecjoulin/
+* default/
   * alamano/
   * manifest.yml
 
