@@ -14,12 +14,12 @@ sudo bash install-ekylibre
 
 ## 2. Configurer ou Réinitialiser son instance:
 
-1) La configuration initiale se fait avec la méthode dite du _first_run_. 
+1) La configuration initiale pse fait en ligne ou avec la méthode dite du _first_run_.
 Si vous souhaitez avoir une instance initiale plus aboutie, il faut éditer le fichier **/var/ekylibre/db/first_runs/default/manifest.yml**. Voici un exemple simple de _first_run_ :
 ```yaml
-currency: EUR                                    # Code monnaie
-country: fr                                      # Code pays
-language: fra                                    # Code langue
+currency: EUR                                    # Code monnaie, cf http://open-nomenclature.org/nomenclatures/currencies
+country: fr                                      # Code pays, cf http://open-nomenclature.org/nomenclatures/countries
+language: fra                                    # Code langue, cf http://open-nomenclature.org/nomenclatures/languages
 company:
   last_name: EKYLIBRE SAS                        # Nom
   addresses:
@@ -31,10 +31,9 @@ users:
   admin@ekylibre.org:                            # Adresse e-mail qui sert d'identifiant
     first_name: Eky                              # Prénom
     last_name: LIBRE                             # Nom de famille
-    password: ekylibre                           # Mot de passe
+    password: 12345678                           # Mot de passe
     employed: true
-    password: ekylibre                           # Mot de passe
-chart_of_account: fr_pcga                        # Code plan comptable
+chart_of_account: fr_pcga                        # Code plan comptable, cf http://open-nomenclature.org/nomenclatures/charts_of_accounts
 catalogs:
   VENTE:                                         # Code d'un catalogue de prix
     name: Prix de vente                          # Nom d'un catalogue de prix
