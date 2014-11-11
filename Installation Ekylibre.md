@@ -17,6 +17,7 @@ sudo bash install-ekylibre
 1) La configuration initiale pse fait en ligne ou avec la méthode dite du _first_run_.
 Si vous souhaitez avoir une instance initiale plus aboutie, il faut éditer le fichier **/var/ekylibre/db/first_runs/default/manifest.yml**. Voici un exemple simple de _first_run_ :
 ```yaml
+---
 currency: EUR                                    # Code monnaie, cf http://open-nomenclature.org/nomenclatures/currencies
 country: fr                                      # Code pays, cf http://open-nomenclature.org/nomenclatures/countries
 language: fra                                    # Code langue, cf http://open-nomenclature.org/nomenclatures/languages
