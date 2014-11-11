@@ -20,7 +20,6 @@ Si vous souhaitez avoir une instance initiale plus aboutie, il faut éditer le f
 currency: EUR                                    # Code monnaie
 country: fr                                      # Code pays
 language: fra                                    # Code langue
-map_measure_srid: 2154                           # Code référentiel spatial
 company:
   last_name: EKYLIBRE SAS                        # Nom
   addresses:
