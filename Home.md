@@ -1,8 +1,8 @@
 ## Ekylibre ERP Wiki
 
 ### Specifications
-* [[Production]]
-* [[Production|Provisional budget]]
+* [[Provisional production management]]
+* [[Provisional budget|Provisional production management#budget]]
 
 ### Fonctionnalités
 
