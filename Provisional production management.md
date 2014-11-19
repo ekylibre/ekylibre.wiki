@@ -11,7 +11,7 @@ It must permit to define, at the beginning or during the campaign, all the expec
 
 ## Types
 Production types sets user on rails. It permits to define which support type are expected for a given production type. Example :
-```gv
+```
 digraph productions {
   rankdir=BT;
   AnimalGroupProduction -> Production;
@@ -23,30 +23,3 @@ digraph productions {
   WineProduction -> TransformationProduction;
 }
 ```
-
-```dot
-digraph productions {
-  rankdir=BT;
-  AnimalGroupProduction -> Production;
-  CattleProduction -> AnimalGroupProduction;
-  FishProduction -> AnimalGroupProduction;
-  PlantProduction -> Production;
-  MarketGardeningProduction -> PlantProduction;
-  TransformationProduction -> Production;
-  WineProduction -> TransformationProduction;
-}
-```
-
-<graphviz border='frame' format='svg' caption='Types de production'>
-digraph productions {
-  rankdir=BT
-
-  AnimalGroupProduction -> Production
-    CattleProduction -> AnimalGroupProduction
-    FishProduction -> AnimalGroupProduction
-  PlantProduction -> Production
-    MarketGardeningProduction -> PlantProduction
-  TransformationProduction -> Production
-    WineProduction -> TransformationProduction
-}
-</graphviz>
