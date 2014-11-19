@@ -1,4 +1,8 @@
-## Wiki français
+## Ekylibre ERP Wiki
+
+### Specifications
+* [[Production]]
+* [[Production|Provisional budget]]
 
 ### Fonctionnalités
 
