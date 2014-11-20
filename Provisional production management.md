@@ -3,14 +3,14 @@ This specification concerns provisional production management. It permits to use
 * Yield objectives (technical objectives)
 * Budget (economical objectives)
 
-## Supports
+# Supports
 Supports are objects which don't move in time during a campaign and can contains what we want to produce. So it can be a `ProductGroup` (through membership) or a `CultivableZone` (through localization).
 
-## Budget
+# Budget
 The provisional budget aims to give the economical point of reference to the farmer.
 It must permit to define, at the beginning or during the campaign, all the expected expenses and revenues for a given production.
 
-## Types
+# Types
 Production types sets user on rails. It permits to define which support type are expected for a given production type. Example :
 ```
 digraph productions {
