@@ -1,5 +1,5 @@
 ## Items
-Principal information of an item sale are:
+Principal information of a sale item are:
 * Catalog item/price
 * Unit pretax amount
 * Reduction (%)
