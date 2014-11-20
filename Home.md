@@ -3,6 +3,7 @@
 ### Specifications
 * [[Provisional production management]]
 * [[Provisional budget|Provisional production management#budget]]
+* [[Sales management]]
 
 ### Fonctionnalités
 
