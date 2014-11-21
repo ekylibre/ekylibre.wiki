@@ -1,15 +1,19 @@
-## Ekylibre ERP Wiki
+# Ekylibre ERP Wiki
 
-### Specifications
+## Specifications
+### Business
 * [[Provisional production management]]
 * [[Provisional budget|Provisional production management#budget]]
 * [[Sales management]]
 
-### Fonctionnalités
+### Technical
+* [[Vizualisations]]
+
+## Features
 
 * [Cartographie des fonctionnalités](http://www.mindmeister.com/233765234#)
 
-### Utilisateurs
+## Utilisateurs
 
 * [[Installation Ekylibre]]
 
@@ -17,11 +21,11 @@
 
 * [Présentation de la saisie d'une intervention d'amendement](http://www.youtube.com/watch?v=_NMZMo7FtAk)
 
-### Contributeurs
+## Contributeurs
 
 * [[Devenir testeur | Devenir_testeur_ekylibre]]
 
-### Développeurs
+## Développeurs
 
 * [[Conventions de développement]]
 
