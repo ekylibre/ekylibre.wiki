@@ -7,7 +7,7 @@
 * [[Sales management]]
 
 ### Technical
-* [[Vizualisations]]
+* [[Visualizations]]
 
 ## Features
 
