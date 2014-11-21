@@ -2,7 +2,7 @@ Ekylibre projects are based on one idea at every level: **Simplicity ⇒ Reliabi
 Ekylibre ERP follows a simple set of coding style conventions:
 
 * All programming code must be in English as possible
-* Follow Rails conventions
+* Follow Rails conventions:
   * Two spaces, no tabs (for indentation).
   * No trailing whitespace. Blank lines should not have any spaces.
   * ~~Indent after private/protected.~~
