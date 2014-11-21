@@ -1,9 +1,19 @@
 Ekylibre projects are based on one idea at every level: **Simplicity ⇒ Reliability ⇒ Adherence**.
-
-# Rules
+Ekylibre ERP follows a simple set of coding style conventions:
 
 * All programming code must be in English as possible
 * Follow Rails conventions
+  * Two spaces, no tabs (for indentation).
+  * No trailing whitespace. Blank lines should not have any spaces.
+  * ~~Indent after private/protected.~~
+  * Use Ruby ≥ 1.9 syntax for hashes. Prefer `{ a: :b }` over `{ :a => :b }`.
+  * Prefer `&&`/`||` over `and`/`or`.
+  * Prefer `class << self` over `self.method` for class methods.
+  * Use `MyClass.my_method(my_arg)` not `my_method( my_arg )` or `my_method my_arg`.
+  * Use `a = b` and not `a=b`.
+  * Use `assert_not` methods instead of `refute`.
+  * Prefer `method { do_stuff }` instead of `method{do_stuff}` for single-line blocks.
+  * Follow the conventions in the source you see used already.
 * No abbreviation
 * No ambiguity
 * Explain models methods in a comment in code
