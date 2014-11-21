@@ -18,8 +18,8 @@
 # Contributeurs
 * [[Devenir testeur | Devenir_testeur_ekylibre]]
 
-# Développeurs
-* [[Conventions de développement]]
+# Developers
+* [[Coding conventions]] ([[Conventions de développement]])
 * [[Une semaine en Ekylibre]] _(ou encore [[Ekylibre en une semaine|Une semaine en Ekylibre]])_
 * [Installation (English)](https://github.com/ekylibre/erp/blob/master/doc/guides/eng/installation.rdoc)
 * [[Installation d'un poste pour le developpement FRA | Jour 3 _ Apprendre l'environnement de développement]]
