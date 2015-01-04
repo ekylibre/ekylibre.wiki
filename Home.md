@@ -1,3 +1,9 @@
+# ⚠ Attention
+* The wiki is being [moved](https://wiki.ekylibre.com). Thank you for your understanding.
+* Le wiki est en cours de [déménagement](https://wiki.ekylibre.com). Merci de votre compréhension.
+
+***
+
 # Specifications
 ## Business
 * [[Provisional production management]]
