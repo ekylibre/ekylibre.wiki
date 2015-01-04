@@ -3,16 +3,6 @@
 * Le wiki est en cours de [déménagement](https://wiki.ekylibre.com). Merci de votre compréhension.
 
 ***
-
-# Specifications
-## Business
-* [[Provisional production management]]
-* [[Provisional budget|Provisional production management#budget]]
-* [[Sales management]]
-
-## Technical
-* [[Visualizations]]
-
 # Features
 * [Cartographie des fonctionnalités](http://www.mindmeister.com/233765234#)
 
