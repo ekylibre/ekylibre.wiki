@@ -1,5 +1,5 @@
 Ekylibre projects are based on one idea at every level: **Simplicity ⇒ Reliability ⇒ Adherence**.
-Ekylibre ERP follows a simple set of coding style conventions:
+Ekylibre follows a simple set of coding style conventions:
 
 * All programming code must be in English as possible
 * Follow Rails conventions:
@@ -21,6 +21,7 @@ Ekylibre ERP follows a simple set of coding style conventions:
   * _Type_ models are named as _Nature_ models. Example: If you need to manage foo types, use `FooNature` instead of `FooType`.
   * Use `by_default` expression in replacement of `default`
 * Always add `stamps` columns in all tables you create.
+* For GIS DB columns, use only Postgis columns: `st_point` in place of `point` and `st_polygon` in place of `polygon`
 * Use meaningful names everywhere.
 * Every decimal rate column must be `decimal(19,10)`
 * All other decimal column must be `decimal(19,4)`
