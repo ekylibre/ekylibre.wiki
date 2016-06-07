@@ -3,15 +3,7 @@
 * Le wiki est en cours de [déménagement](https://wiki.ekylibre.com). Merci de votre compréhension.
 
 ***
-# Features
-* [Cartographie des fonctionnalités](http://www.mindmeister.com/233765234#)
 
-# Utilisateurs
-* [[Installation Ekylibre]]
-* [[Comment préparer le chargement de ses données|First run n1]] (*First run*)
-* [Présentation de la saisie d'une intervention d'amendement](http://www.youtube.com/watch?v=_NMZMo7FtAk)
-
-# Developers
 * [[Coding conventions]] ([[Conventions de développement]])
 * [[Une semaine en Ekylibre]] _(ou encore [[Ekylibre en une semaine|Une semaine en Ekylibre]])_
 * [Installation (English)](https://github.com/ekylibre/erp/blob/master/doc/guides/installation.rdoc)
