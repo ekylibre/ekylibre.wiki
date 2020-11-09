@@ -31,7 +31,7 @@ export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || pr
 Then, install the latest LTS
 ``` bash
 nvm install --lts
-nvm alias default lts
+nvm alias default lts/*
 
 # Install yarn globally
 npm i -g yarn
