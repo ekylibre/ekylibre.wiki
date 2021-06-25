@@ -1,1 +1,1 @@
-* [[Base ubuntu 20 04]] ([[Ubuntu 20.04]])
+* [[Base ubuntu 20 04]]
