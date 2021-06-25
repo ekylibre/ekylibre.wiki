@@ -155,4 +155,4 @@ source ~/.bashrc
 source ~/.profile
 ```
 
-Go to [[Ekylibre installation]] ([[Ekylibre Installation]])
+Go to [[Ekylibre installation]]
