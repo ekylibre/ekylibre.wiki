@@ -1,5 +1,5 @@
 Welcome
 
-* [[Base isntallation]] ([[Installation de base]])
+* [Base installation](Prerequirement on your OS)
 
-* [[Coding conventions]] ([[Conventions de développement]])
+* [Coding conventions](Conventions de développement)
