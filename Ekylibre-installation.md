@@ -45,7 +45,18 @@ mkdir out
 mv .env.dist .env
 ```
 
-Edit .env to set correctly variables (credentials of your DB)
+Edit .env to set DB variables (credentials of your DB)
+
+``` yml
+# Database server configuration
+PRODUCTION_DATABASE_USER=ekylibre # DB user - look at ekylibre/config/database.yml
+PRODUCTION_DATABASE_PASSWORD=ekylibre # DB password - look at ekylibre/config/database.yml
+PRODUCTION_DATABASE_HOST=127.0.0.1 # DB host - default is 127.0.0.1
+PRODUCTION_DATABASE_PORT=5432 # DB port - default is 5432
+PRODUCTION_DATABASE_NAME=ekylibre_development # DB name - look at ekylibre/config/database.yml
+```
+
+Download and load the lexicon in your DB
 
 ``` bash
 # Check the available versions
