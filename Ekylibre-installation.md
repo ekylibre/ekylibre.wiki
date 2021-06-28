@@ -61,6 +61,9 @@ Download and load the lexicon in your DB
 ``` bash
 # Check the available versions
 bin/lexicon remote ls
+# return for example
+> 4.1.6-light
+> 4.1.7-light
 # Choose and Download the lexicon version in the out folder
 bin/lexicon remote download 4.1.7-light
 # Load the lexicon in your DB
