@@ -1,6 +1,8 @@
 ## A. Ekylibre repository & schema
 
-Go to your development repo (could be for example /home/ksauze/projects/)
+Go to your development repo (example: /home/ksauze/projects/)
+
+Assuming all command like bin/rake or rails s are under your ekylibre installation folder (example: /home/ksauze/projects/ekylibre)
 
 ``` bash
 # go to your development repo
