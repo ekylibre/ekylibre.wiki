@@ -1,4 +1,4 @@
-## A. Ekylibre repository & schema
+## A. Ekylibre & Lexicon
 
 Go to your development repo (example: /home/ksauze/projects/)
 
