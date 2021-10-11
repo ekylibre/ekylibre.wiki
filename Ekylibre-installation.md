@@ -1,6 +1,3 @@
-
-
-
 ## A. Ekylibre repository & schema
 
 Go to your development repo (could be for example /home/ksauze/projects/)
@@ -28,36 +25,40 @@ Edit .env to set correctly variables (GPG_EMAIL: EMAIL_USED_TO_GENERATE_THE_KEY 
 ``` bash
 # Create and migrate the database
 bin/rake db:create db:migrate
-# Configure your first tenant
-echo '127.0.0.1  demo.ekylibre.lan' | sudo tee --append /etc/hosts
-```
-
-## B. Lexicon schema
-
-``` bash
-# go to your development repo
+# Load the reference data from Lexicon
 bin/rake lexicon:load
 ```
 
-## C. Demo Data
+## B. Data
+
+### 1. Demo Data
 
 ``` bash
 # Go to ekylibre folder
 cd ~/projects/ekylibre
 # Create a folder for demo data
-mkdir db/first_runs/demo
+mkdir db/first_runs
 # Grab demo data in this folder
 git clone git@github.com:ekylibre/first_run-demo.git db/first_runs
 # Launch first run
-bundle exec rake first_run
+bin/rake first_run
+# Configure your first tenant
+echo '127.0.0.1  demo.ekylibre.lan' | sudo tee --append /etc/hosts
 ```
 
-## D. Launch your first farm !
+### 2. Your Data
 
 ``` bash
-# Go to ekylibre folder
-cd ~/projects/ekylibre
+# Init your farm, example: my-farm
+bin/rake first_run tenant:init TENANT=my-farm
+# Configure your first tenant
+echo '127.0.0.1  my-farm.ekylibre.lan' | sudo tee --append /etc/hosts
+```
+
+### 3. Launch !
+
+``` bash
 foreman s
 ```
 
-Go to demo.ekylibre.lan:3000
+Go to demo.ekylibre.lan:3000 or my-farm.ekylibre.lan:3000
