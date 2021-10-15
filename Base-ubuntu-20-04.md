@@ -107,11 +107,15 @@ Edit pg_hba.conf to use md5 password authentication instead of peer authenticati
 
 replace
 
-`local   all             postgres                                peer`
+```
+local   all             postgres                                peer
+```
 
 to
 
-`local   all             postgres                                md5`
+```
+local   all             postgres                                md5`
+```
 
 
 3. PgAdmin4
