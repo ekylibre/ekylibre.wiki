@@ -101,6 +101,19 @@ echo "ALTER USER ekylibre SUPERUSER;" | psql
 # set 'ekylibre' as password or remenber it for database.yml configuration
 ```
 
+Edit pg_hba.conf to use md5 password authentication instead of peer authentication for unix sockets
+
+`vim /etc/postgresql/<postgresql-version>/main/pg_hba.conf`
+
+replace
+
+`local   all             postgres                                peer`
+
+to
+
+`local   all             postgres                                md5`
+
+
 3. PgAdmin4
 
 ``` bash
