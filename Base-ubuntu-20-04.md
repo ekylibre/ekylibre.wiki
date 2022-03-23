@@ -59,7 +59,7 @@ gem install bundler
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
 ```
 
-If it does not works
+If it does not work
 
 ``` bash
 export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
@@ -111,10 +111,10 @@ replace
 local   all             postgres                                peer
 ```
 
-to
+with
 
 ```
-local   all             postgres                                md5`
+local   all             postgres                                md5
 ```
 
 
