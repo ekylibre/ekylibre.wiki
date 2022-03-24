@@ -18,11 +18,6 @@ sudo apt install git curl
 ``` bash
 git clone https://github.com/rbenv/rbenv.git ~/.rbenv
 git clone https://github.com/rbenv/ruby-build.git .rbenv/plugins/ruby-build
-```
-
-If you have an error with the git clone, then try this:
-
-``` bash
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
 echo 'eval "$(rbenv init -)"' >> ~/.bashrc
 ```
