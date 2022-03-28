@@ -155,7 +155,7 @@ sudo mv proj /opt/proj/share
 sudo add-apt-repository ppa:rock-core/qt4
 sudo apt-get update
 sudo apt-get install libqtcore4
-sudo apt install imagemagick graphicsmagick libproj-dev libgeos-dev libffi-dev libgeos++-dev openjdk-8-jdk libqtwebkit-dev libicu-dev libpq-dev tesseract-ocr pdftk
+sudo apt install imagemagick graphicsmagick libproj-dev libgeos-dev libffi-dev libgeos++-dev openjdk-8-jdk libqtwebkit-dev libicu-dev libpq-dev tesseract-ocr pdftk python2
 ```
 
 2.  Add JAVA_HOME in your .bashrc && .profile
