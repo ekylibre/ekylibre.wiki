@@ -97,7 +97,7 @@ sudo apt install postgresql postgis postgresql-contrib
 sudo -su postgres
 createuser -d -P -s ekylibre
 echo "ALTER USER ekylibre SUPERUSER;" | psql
-# set 'ekylibre' as password or remenber it for database.yml configuration
+# set 'ekylibre' as password or remember it for database.yml configuration
 ```
 
 Edit pg_hba.conf to use md5 password authentication instead of peer authentication for unix sockets
@@ -136,6 +136,8 @@ dpkg -l | grep proj
 2. If the version is greater (>) than 5.2.0 then
 
 - Download https://gitlab.com/ekylibre/docker-base-images/-/blob/feature/version-3/ruby/2.6/base/share/proj.tar.gz
+
+- (in case of failure, try this URL: https://drive.google.com/file/d/16F3NzqhNHnZ6tzlO39CPhpoUYXz0dVf1 )
 
 - Extract the content of proj.tar.gz
 
