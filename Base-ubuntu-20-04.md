@@ -64,13 +64,17 @@ export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || pr
 Then you can run
 
 ``` bash
-nvm install --lts
-> Installing latest LTS version.
-> v14.16.1 is already installed.
-# check your version
-> Now using node v14.16.1 (npm v6.14.12).
-# set your version as default
-nvm alias default 14.16.1
+#nvm install --lts
+#> Installing latest LTS version.
+#> v14.16.1 is already installed.
+## check your version
+#> Now using node v14.16.1 (npm v6.14.12).
+## set your version as default
+#nvm alias default 14.16.1
+
+# In March, 2022, it's apparently better to install an older version:
+nvm install 14.17.0
+nvm alias default 14.17.0
 ```
 
 2. YARN
