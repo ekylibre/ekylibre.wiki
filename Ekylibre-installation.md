@@ -52,7 +52,7 @@ echo '127.0.0.1  demo.ekylibre.lan' | sudo tee --append /etc/hosts
 
 ``` bash
 # Init your farm, example: my-farm
-bin/rake first_run tenant:init TENANT=my-farm
+bin/rake tenant:init TENANT=my-farm
 # Configure your first tenant
 echo '127.0.0.1  my-farm.ekylibre.lan' | sudo tee --append /etc/hosts
 ```
