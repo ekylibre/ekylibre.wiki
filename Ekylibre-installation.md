@@ -2,7 +2,7 @@
 
 Go to your development repo (example: /home/ksauze/projects/)
 
-Assuming all command like bin/rake or rails s are under your ekylibre installation folder (example: /home/ksauze/projects/ekylibre)
+Assuming all command like bin/rake or rails are under your ekylibre installation folder (example: /home/ksauze/projects/ekylibre)
 
 ``` bash
 # go to your development repo
@@ -20,7 +20,7 @@ cp .env.dist .env
 gpg --gen-key
 ```
 
-Edit config/database.yml to set correctly the connexion between Ekylibre and your Postgresql DB (username and password)
+Edit config/database.yml to set correctly the connection between Ekylibre and your PostgreSQL DB (username and password)
 
 Edit .env to set correctly variables (GPG_EMAIL: EMAIL_USED_TO_GENERATE_THE_KEY previously set)
 
