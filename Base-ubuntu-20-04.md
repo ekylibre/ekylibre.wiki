@@ -102,6 +102,12 @@ echo "ALTER USER ekylibre SUPERUSER;" | psql
 
 Edit pg_hba.conf to use md5 password authentication instead of peer authentication for unix sockets
 
+If you don't have vim, install it 
+```
+sudo apt install vim
+```
+You can also install pluma if you prefere
+
 `vim /etc/postgresql/<postgresql-version>/main/pg_hba.conf`
 
 replace
@@ -141,7 +147,7 @@ dpkg -l | grep proj
 
 - Extract the content of proj.tar.gz
 
-- Create a new directoy
+- Create a new directoy (be careful to the path of the file)
 
 ``` bash
 sudo mkdir -p /opt/proj/share
