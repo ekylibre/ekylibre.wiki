@@ -60,6 +60,7 @@ echo '127.0.0.1  my-farm.ekylibre.lan' | sudo tee --append /etc/hosts
 ### 3. Launch !
 
 ``` bash
+gem install foreman
 foreman s
 ```
 
