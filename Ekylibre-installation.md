@@ -50,6 +50,9 @@ Edit .env to set correctly variables (GPG_EMAIL: EMAIL_USED_TO_GENERATE_THE_KEY 
 # Create and migrate the database
 bin/rake db:create db:migrate
 # Load the reference data from Lexicon
+export MINIO_HOST=https://io.ekylibre.tech/
+export MINIO_ACCESS_KEY=ekylibre
+export MINIO_SECRET_KEY=Gandi2021%
 bin/rake lexicon:load
 ```
 
