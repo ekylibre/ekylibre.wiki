@@ -171,12 +171,12 @@ sudo apt-get install libqtcore4
 sudo apt install imagemagick graphicsmagick libproj-dev libgeos-dev libffi-dev libgeos++-dev openjdk-8-jdk libqtwebkit-dev libicu-dev libpq-dev tesseract-ocr pdftk python2
 ```
 
-2.  Add JAVA_HOME in your .bashrc && .profile
+2.  Add JAVA_HOME in your .zshrc && .profile
 
 ``` zsh
-echo 'export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64' >> ~/.bashrc
+echo 'export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64' >> ~/.zshrc
 echo 'export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64' >> ~/.profile
-source ~/.bashrc
+source ~/.zshrc
 source ~/.profile
 ```
 
