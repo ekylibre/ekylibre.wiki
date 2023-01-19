@@ -75,7 +75,7 @@ echo '127.0.0.1  demo.ekylibre.lan' | sudo tee --append /etc/hosts
 
 ### 2. Your Data
 
-``` bash
+``` zsh
 # Init your farm, example: my-farm
 bin/rake tenant:init TENANT=my-farm
 # Configure your first tenant
@@ -84,7 +84,7 @@ echo '127.0.0.1  my-farm.ekylibre.lan' | sudo tee --append /etc/hosts
 
 ### 3. Launch !
 
-``` bash
+``` zsh
 gem install foreman
 foreman s
 ```
