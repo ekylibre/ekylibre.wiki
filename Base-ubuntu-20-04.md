@@ -139,11 +139,12 @@ sudo apt install pgadmin4 pgadmin4-desktop
 dpkg -l | grep proj
 ```
 
-2. If the version is greater (>) than 5.2.0 then
+2. If the version is greater (>) than 5.2.0 then download `proj.tar.gz`
 
-- Download https://gitlab.com/ekylibre/docker-base-images/-/blob/feature/version-3/ruby/2.6/base/share/proj.tar.gz
 
-- (in case of failure, try this URL: https://drive.google.com/file/d/16F3NzqhNHnZ6tzlO39CPhpoUYXz0dVf1 )
+``` zsh
+wget --content-disposition "https://drive.google.com/u/0/uc?id=16F3NzqhNHnZ6tzlO39CPhpoUYXz0dVf1&export=download"
+```
 
 - Extract the content of proj.tar.gz
 
