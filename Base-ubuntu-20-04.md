@@ -106,7 +106,7 @@ If you don't have vim, install it
 ```
 sudo apt install vim
 ```
-You can also install pluma if you prefere
+You can also install pluma if you prefer
 
 `vim /etc/postgresql/<postgresql-version>/main/pg_hba.conf`
 
