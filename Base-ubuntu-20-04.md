@@ -35,13 +35,13 @@ sudo apt install git build-essential libreadline-dev libssl-dev zlib1g-dev redis
 ```
 
 ``` bash
-rbenv install 2.6.6
+rbenv install 2.7.7
 ```
 
 Then close and reopen your terminal and
 
 ``` bash
-rbenv global 2.6.6
+rbenv global 2.7.7
 rbenv rehash
 gem install bundler
 ```
