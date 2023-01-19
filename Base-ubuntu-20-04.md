@@ -66,15 +66,15 @@ Then you can run
 ``` bash
 #nvm install --lts
 #> Installing latest LTS version.
-#> v14.16.1 is already installed.
+#> v14.21.2 is already installed.
 ## check your version
-#> Now using node v14.16.1 (npm v6.14.12).
+#> Now using node v14.21.2 (npm v6.14.12).
 ## set your version as default
-#nvm alias default 14.16.1
+#nvm alias default 14.21.2
 
 # In March, 2022, it's apparently better to install an older version:
-nvm install 14.17.0
-nvm alias default 14.17.0
+nvm install 14.21.2
+nvm alias default 14.21.2
 ```
 
 2. YARN
