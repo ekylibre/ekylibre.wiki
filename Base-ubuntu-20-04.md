@@ -18,14 +18,14 @@ sudo apt install git curl
 ``` bash
 git clone https://github.com/rbenv/rbenv.git ~/.rbenv
 git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
-echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
-echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.zshrc
+echo 'eval "$(rbenv init -)"' >> ~/.zshrc
 ```
 
-3. Apply changes in your .bashrc
+3. Apply changes in your .zshrc
 
 ``` bash
-source ~/.bashrc
+source ~/.zshrc
 ```
 
 4. Ruby dependencies
