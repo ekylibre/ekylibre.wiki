@@ -8,8 +8,8 @@ Assuming all command like bin/rake or rails are under your ekylibre installation
 # go to your development repo
 cd ~/projects/
 # Clone the repo
-git clone git@github.com:ekylibre/ekylibre.git
-# go to the ekylibre folder created_at
+git clone https://github.com/ekylibre/ekylibre.git
+# go to the new ekylibre folder
 cd ekylibre
 # Install gems and yarn packages
 bundle install && yarn install
