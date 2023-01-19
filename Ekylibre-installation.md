@@ -35,7 +35,10 @@ development:
   postgis_extension: []
 :wq
 cp .env.dist .env
+# Exit the server and be sure to connect in SSH as the ekylibre user
+# The user ekylibre should have been created before
 # Add a local GPG key
+ssh ekylibre@example.com
 gpg --gen-key
 ```
 
