@@ -20,7 +20,7 @@ test:
   encoding: unicode
   database: ekylibre_test
   schema_search_path: public,postgis,lexicon
-  host: db # the docker alias db host
+  host: localhost
   username: ekylibre # change with your DB user if needed
   password: ekylibre # change with your DB password if needed
   postgis_extension: []
@@ -29,7 +29,7 @@ development:
   encoding: unicode
   database: ekylibre_development
   schema_search_path: public,postgis,lexicon
-  host: db # the docker alias db host
+  host: localhost
   username: ekylibre # change with your DB user if needed
   password: ekylibre # change with your DB password if needed
   postgis_extension: []
