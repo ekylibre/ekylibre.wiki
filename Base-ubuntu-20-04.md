@@ -8,14 +8,14 @@ Please don't use Windows, you are just hurting yourself. And if you are using Ma
 
 1. Git / Curl
 
-``` bash
+``` zsh
 # Base packages needed
 sudo apt install git curl
 ```
 
 2. Rbenv && Ruby-build
 
-``` bash
+``` zsh
 git clone https://github.com/rbenv/rbenv.git ~/.rbenv
 git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.zshrc
@@ -24,23 +24,23 @@ echo 'eval "$(rbenv init -)"' >> ~/.zshrc
 
 3. Apply changes in your .zshrc
 
-``` bash
+``` zsh
 source ~/.zshrc
 ```
 
 4. Ruby dependencies
 
-``` bash
+``` zsh
 sudo apt install git build-essential libreadline-dev libssl-dev zlib1g-dev redis-server
 ```
 
-``` bash
+``` zsh
 rbenv install 2.7.7
 ```
 
 Then close and reopen your terminal and
 
-``` bash
+``` zsh
 rbenv global 2.7.7
 rbenv rehash
 gem install bundler
@@ -50,20 +50,20 @@ gem install bundler
 
 1. NVM
 
-``` bash
+``` zsh
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 ```
 
 If it does not work
 
-``` bash
+``` zsh
 export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
 ```
 
 Then you can run
 
-``` bash
+``` zsh
 #nvm install --lts
 #> Installing latest LTS version.
 #> v14.21.2 is already installed.
@@ -79,7 +79,7 @@ nvm alias default 14.21.2
 
 2. YARN
 
-``` bash
+``` zsh
 npm i -g yarn
 ```
 
@@ -87,14 +87,14 @@ npm i -g yarn
 
 1. Install postgresql/postgis/contrib
 
-``` bash
+``` zsh
 sudo apt install postgresql postgis postgresql-contrib
 ```
 
 2. Configure Postgres
 
-``` bash
-sudo -su postgres
+``` zsh
+su - postgres
 createuser -d -P -s ekylibre
 echo "ALTER USER ekylibre SUPERUSER;" | psql
 # set 'ekylibre' as password or remember it for database.yml configuration
@@ -125,7 +125,7 @@ local   all             postgres                                md5
 
 3. PgAdmin4
 
-``` bash
+``` zsh
 sudo curl https://www.pgadmin.org/static/packages_pgadmin_org.pub | sudo apt-key add
 sudo sh -c 'echo "deb https://ftp.postgresql.org/pub/pgadmin/pgadmin4/apt/$(lsb_release -cs) pgadmin4 main" > /etc/apt/sources.list.d/pgadmin4.list && apt update'
 sudo apt install pgadmin4 pgadmin4-desktop
@@ -135,7 +135,7 @@ sudo apt install pgadmin4 pgadmin4-desktop
 
 1. Check your version of PROJ
 
-``` bash
+``` zsh
 dpkg -l | grep proj
 ```
 
@@ -155,7 +155,7 @@ sudo mkdir -p /opt/proj/share
 
 - Then move the extracted proj file into the new repo
 
-``` bash
+``` zsh
 sudo mv proj /opt/proj/share
 ```
 
@@ -163,7 +163,7 @@ sudo mv proj /opt/proj/share
 
 1. Install dependencies
 
-``` bash
+``` zsh
 sudo add-apt-repository ppa:rock-core/qt4
 sudo apt-get update
 sudo apt-get install libqtcore4
@@ -172,7 +172,7 @@ sudo apt install imagemagick graphicsmagick libproj-dev libgeos-dev libffi-dev l
 
 2.  Add JAVA_HOME in your .bashrc && .profile
 
-``` bash
+``` zsh
 echo 'export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64' >> ~/.bashrc
 echo 'export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64' >> ~/.profile
 source ~/.bashrc
