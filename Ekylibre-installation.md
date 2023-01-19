@@ -14,7 +14,26 @@ cd ekylibre
 # Install gems and yarn packages
 bundle install && yarn install
 # Copy of the necessary configuration files
-cp config/database.yml.sample config/database.yml
+vim config/database.yml
+test:
+  adapter: postgis
+  encoding: unicode
+  database: ekylibre_test
+  schema_search_path: public,postgis,lexicon
+  host: db # the docker alias db host
+  username: ekylibre # change with your DB user if needed
+  password: ekylibre # change with your DB password if needed
+  postgis_extension: []
+development:
+  adapter: postgis
+  encoding: unicode
+  database: ekylibre_development
+  schema_search_path: public,postgis,lexicon
+  host: db # the docker alias db host
+  username: ekylibre # change with your DB user if needed
+  password: ekylibre # change with your DB password if needed
+  postgis_extension: []
+:wq
 cp .env.dist .env
 # Add a local GPG key
 gpg --gen-key
