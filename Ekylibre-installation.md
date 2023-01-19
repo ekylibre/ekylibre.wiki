@@ -4,7 +4,7 @@ Go to your development repo (example: /home/ksauze/projects/)
 
 Assuming all command like bin/rake or rails are under your ekylibre installation folder (example: /home/ksauze/projects/ekylibre)
 
-``` bash
+``` zsh
 # go to your development repo
 cd ~/projects/
 # Clone the repo
@@ -46,7 +46,7 @@ Edit config/database.yml to set correctly the connection between Ekylibre and yo
 
 Edit .env to set correctly variables (GPG_EMAIL: EMAIL_USED_TO_GENERATE_THE_KEY previously set)
 
-``` bash
+``` zsh
 # Create and migrate the database
 bin/rake db:create db:migrate
 # Load the reference data from Lexicon
@@ -60,13 +60,13 @@ bin/rake lexicon:load
 
 ### 1. Demo Data
 
-``` bash
+``` zsh
 # Go to ekylibre folder
 cd ~/projects/ekylibre
 # Create a folder for demo data
 mkdir db/first_runs
 # Grab demo data in this folder
-git clone git@github.com:ekylibre/first_run-demo.git db/first_runs
+git clone https://github.com/ekylibre/first_run-demo.git db/first_runs
 # Launch first run
 bin/rake first_run
 # Configure your first tenant
