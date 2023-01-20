@@ -1,6 +1,6 @@
-# Ubuntu 20.04
+# Ubuntu 22.10
 
-This process is for Ubuntu 20.04
+This process is for Ubuntu 22.10.
 
 Please don't use Windows, you are just hurting yourself. And if you are using MacOS, you are on your own.
 
