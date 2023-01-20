@@ -43,7 +43,7 @@ Then close and reopen your terminal and
 ``` zsh
 rbenv global 3.0.5
 rbenv rehash
-gem install bundler:1.17.3
+gem install bundler
 ```
 
 ## B. Node.js
