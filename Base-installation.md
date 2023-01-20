@@ -1,6 +1,6 @@
 # Local dev mode
 
-* [[Base ubuntu 20 04]]
+* [[Base Ubuntu 22.10]]
 
 * [[Ekylibre installation]]
 
