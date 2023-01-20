@@ -11,32 +11,7 @@ cd ~/projects/
 git clone https://github.com/ekylibre/ekylibre.git
 # go to the new ekylibre folder
 cd ekylibre
-# Clean gems and install gems
-vim uninstall_gems.sh
-#!/usr/bin/env bash
-
-uninstall() {
-  list=`gem list --no-versions`
-  for gem in $list; do
-    gem uninstall $gem -aIx
-  done
-  gem list
-  gem install bundler
-}
-
-#rbenv versions --bare
-RBENVPATH=`rbenv root`
-echo $RBENVPATH
-RUBIES=`ls $RBENVPATH/versions`
-for ruby in $RUBIES; do
-  echo '---------------------------------------'
-  echo $ruby
-  rbenv local $ruby
-  uninstall
-done
-:wq
-chmod +x uninstall_gems.sh
-./uninstall_gems.sh
+# Make sure you have clean ruby environment, and install gems
 bundle install
 # Install yarn packages
  yarn install
