@@ -44,6 +44,7 @@ Then close and reopen your terminal and
 rbenv global 3.0.5
 rbenv rehash
 gem install bundler
+bundle update --bundler
 ```
 
 ## B. Node.js
