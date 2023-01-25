@@ -31,7 +31,7 @@ source ~/.zshrc
 4. Ruby dependencies
 
 ``` zsh
-sudo apt install git build-essential libreadline-dev libssl-dev zlib1g-dev redis-server libyaml-dev
+sudo apt install git build-essential libreadline-dev libssl-dev zlib1g-dev redis-server libyaml-dev libgpgme-dev
 ```
 
 ``` zsh
