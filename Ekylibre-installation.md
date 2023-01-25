@@ -13,7 +13,7 @@ git clone https://github.com/ekylibre/ekylibre.git
 cd ekylibre
 # Make sure you have clean ruby environment, and install gems
 apt install pkg-config
-gem install gpgme -- --use-system-libraries
+gem install gpgme:2.0.20 -- --use-system-libraries
 bundle install
 # Install yarn packages
  yarn install
