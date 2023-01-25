@@ -135,11 +135,10 @@ dpkg -l | grep proj
 
 ``` zsh
 wget --content-disposition "https://drive.google.com/u/0/uc?id=16F3NzqhNHnZ6tzlO39CPhpoUYXz0dVf1&export=download"
+tar -xvf proj.tar.gz
 ```
 
-- Extract the content of proj.tar.gz
-
-- Create a new directoy (be careful to the path of the file)
+- Create a new directory (be careful to the path of the file)
 
 ``` bash
 sudo mkdir -p /opt/proj/share
