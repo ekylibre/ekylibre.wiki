@@ -12,7 +12,7 @@ For ekylibre
 # go to your development repo
 cd ~/projects/
 # Clone the repo
-git clone git@github.com:ekylibre/ekylibre.git
+git clone https://github.com/ekylibre/ekylibre.git
 
 ```
 
