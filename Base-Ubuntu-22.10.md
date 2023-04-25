@@ -13,7 +13,12 @@ Please don't use Windows, you are just hurting yourself. And if you are using Ma
 sudo apt install git curl zsh
 ```
 
-2. Rbenv && Ruby-build
+2. User creation
+```zsh
+useradd ekylibre -md /srv/http/ekylibre -s /bin/zsh
+```
+
+3. Rbenv && Ruby-build
 
 ``` zsh
 git clone https://github.com/rbenv/rbenv.git ~/.rbenv
@@ -22,13 +27,13 @@ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.zshrc
 echo 'eval "$(rbenv init -)"' >> ~/.zshrc
 ```
 
-3. Apply changes in your .zshrc
+4. Apply changes in your .zshrc
 
 ``` zsh
 source ~/.zshrc
 ```
 
-4. Ruby dependencies
+5. Ruby dependencies
 
 ``` zsh
 sudo apt install git build-essential libreadline-dev libssl-dev zlib1g-dev redis-server libyaml-dev libgpgme-dev
