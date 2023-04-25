@@ -10,7 +10,7 @@ Please don't use Windows, you are just hurting yourself. And if you are using Ma
 
 ``` zsh
 # Base packages needed
-sudo apt install git curl
+sudo apt install git curl zsh
 ```
 
 2. Rbenv && Ruby-build
