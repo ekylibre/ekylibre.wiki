@@ -21,8 +21,8 @@ useradd ekylibre -md /srv/http/ekylibre -s /bin/zsh
 3. Rbenv && Ruby-build
 
 ``` zsh
+# set recommended zsh options during the first login, then install _Oh My Zsh_.
 su - ekylibre
-# set recommended zsh options
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 git clone https://github.com/rbenv/rbenv.git ~/.rbenv
 git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
