@@ -6,7 +6,7 @@ Please don't use Windows, you are just hurting yourself. And if you are using Ma
 
 ## A. Rbenv & Ruby
 
-1. Git / Curl
+1. Git / Curl / Zsh
 
 ``` zsh
 # Base packages needed
@@ -40,7 +40,7 @@ source ~/.zshrc
 5. Ruby dependencies
 
 ``` zsh
-sudo apt install git build-essential libreadline-dev libssl-dev zlib1g-dev redis-server libyaml-dev libgpgme-dev
+sudo apt install build-essential libreadline-dev libssl-dev zlib1g-dev redis-server libyaml-dev libgpgme-dev
 ```
 
 ``` zsh
