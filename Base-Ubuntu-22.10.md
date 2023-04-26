@@ -2,8 +2,6 @@
 
 This process is for Ubuntu 22.10.
 
-Please don't use Windows, you are just hurting yourself. And if you are using MacOS, you are on your own.
-
 ## A. Rbenv & Ruby
 
 1. Git / Curl / Zsh
